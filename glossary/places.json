@@ -171,6 +171,30 @@
           "localized": "Rochons"
         }
       ]
+    },
+    {
+      "forms": [
+        {
+          "original": "Zora",
+          "localized": "Crapet"
+        },
+        {
+          "original": "Zoras",
+          "localized": "Crapets"
+        },
+        {
+          "original": "Domaine Zora",
+          "localized": "Domaine des Crapets"
+        },
+        {
+          "original": "Rivière Zora",
+          "localized": "Rivière des Crapets"
+        },
+        {
+          "original": "Armure Zora",
+          "localized": "Armure de Crapet"
+        }
+      ]
     }
   ]
 }

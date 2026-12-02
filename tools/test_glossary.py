@@ -62,5 +62,20 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_crapets(self):
+        cases = {
+            "un Zora": "un Crapet",
+            "les Zoras": "les Crapets",
+            "Domaine Zora": "Domaine des Crapets",
+            "rivière Zora": "rivière des Crapets",
+            "Armure Zora": "Armure de Crapet",
+            "les Gorons et les Zoras": "les Rochons et les Crapets",
+            "ZORAS": "CRAPETS",
+            "Zorano": "Zorano",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
