@@ -109,5 +109,22 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_tadoussac(self):
+        cases = {
+            "Désert Gerudo": "Dunes de Tadoussac",
+            "dans le désert Gerudo": "dans les dunes de Tadoussac",
+            "du désert de Gerudo": "des dunes de Tadoussac",
+            "au désert Gerudo": "aux dunes de Tadoussac",
+            "Désert\nGerudo": "Dunes\nde Tadoussac",
+            "Gorge Gerudo": "Fjord de Tadoussac",
+            "dans la gorge Gerudo": "dans le fjord de Tadoussac",
+            "de la gorge Gerudo": "du fjord de Tadoussac",
+            "à la gorge de Gerudo": "au fjord de Tadoussac",
+            "Gerudo": "Gerudo",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

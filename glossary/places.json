@@ -253,6 +253,74 @@
           "localized": "vers le Saguenay"
         }
       ]
+    },
+    {
+      "original": "Désert Gerudo",
+      "localized": "Dunes de Tadoussac",
+      "terms": [
+        {
+          "original": "le désert Gerudo",
+          "localized": "les dunes de Tadoussac"
+        },
+        {
+          "original": "du désert Gerudo",
+          "localized": "des dunes de Tadoussac"
+        },
+        {
+          "original": "au désert Gerudo",
+          "localized": "aux dunes de Tadoussac"
+        },
+        {
+          "original": "désert de Gerudo",
+          "localized": "dunes de Tadoussac"
+        },
+        {
+          "original": "le désert de Gerudo",
+          "localized": "les dunes de Tadoussac"
+        },
+        {
+          "original": "du désert de Gerudo",
+          "localized": "des dunes de Tadoussac"
+        },
+        {
+          "original": "au désert de Gerudo",
+          "localized": "aux dunes de Tadoussac"
+        }
+      ]
+    },
+    {
+      "original": "Gorge Gerudo",
+      "localized": "Fjord de Tadoussac",
+      "terms": [
+        {
+          "original": "la gorge Gerudo",
+          "localized": "le fjord de Tadoussac"
+        },
+        {
+          "original": "de la gorge Gerudo",
+          "localized": "du fjord de Tadoussac"
+        },
+        {
+          "original": "à la gorge Gerudo",
+          "localized": "au fjord de Tadoussac"
+        },
+        {
+          "original": "gorge de Gerudo",
+          "localized": "fjord de Tadoussac"
+        },
+        {
+          "original": "la gorge de Gerudo",
+          "localized": "le fjord de Tadoussac"
+        },
+        {
+          "original": "de la gorge de Gerudo",
+          "localized": "du fjord de Tadoussac"
+        },
+        {
+          "original": "à la gorge de Gerudo",
+          "localized": "au fjord de Tadoussac"
+        }
+      ]
     }
   ],
   "peoples": [
