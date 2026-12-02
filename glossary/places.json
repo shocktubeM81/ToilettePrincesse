@@ -139,6 +139,24 @@
     {
       "original": "Cocorico",
       "localized": "Val-d'Or"
+    },
+    {
+      "original": "Montagne de la Mort",
+      "localized": "Mont Chaudron",
+      "terms": [
+        {
+          "original": "de la montagne de la Mort",
+          "localized": "du mont Chaudron"
+        },
+        {
+          "original": "à la montagne de la Mort",
+          "localized": "au mont Chaudron"
+        },
+        {
+          "original": "la montagne de la Mort",
+          "localized": "le mont Chaudron"
+        }
+      ]
     }
   ],
   "peoples": [

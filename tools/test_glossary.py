@@ -49,5 +49,18 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_mont_chaudron(self):
+        cases = {
+            "Montagne de la Mort": "Mont Chaudron",
+            "la montagne de la Mort": "le mont Chaudron",
+            "au pied de la montagne de la Mort": "au pied du mont Chaudron",
+            "aller à la montagne de la Mort": "aller au mont Chaudron",
+            "sur la montagne de la Mort": "sur le mont Chaudron",
+            "MONTAGNE DE LA MORT": "MONT CHAUDRON",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
