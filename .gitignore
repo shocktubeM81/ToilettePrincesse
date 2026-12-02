@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+@'
+
+# Ressources originales du jeu
+/original/
+*.iso
+*.rvz
+*.gcm
+*.wbfs
+
+# Ressources generees
+/overlay/
+/dist/
+*.dusk
+*.bmg
+*.arc
+
+# Environnement local
+/.vscode/
+'@ | Add-Content .gitignore
