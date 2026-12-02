@@ -126,5 +126,20 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_appalaches(self):
+        cases = {
+            "Pics Blancs": "Appalaches",
+            "dans les Pics Blancs": "dans les Appalaches",
+            "aux Pics Blancs": "aux Appalaches",
+            "Sommet des Pics Blancs": "Sommet des Appalaches",
+            "Ruines des Pics Blancs": "Ruines des Appalaches",
+            "Montagnes des Pics Blancs": "Montagnes appalachiennes",
+            "PICS BLANCS": "APPALACHES",
+            "Tour du Jugement": "Tour du Jugement",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

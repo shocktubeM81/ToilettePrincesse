@@ -321,6 +321,24 @@
           "localized": "au fjord de Tadoussac"
         }
       ]
+    },
+    {
+      "original": "Pics Blancs",
+      "localized": "Appalaches",
+      "terms": [
+        {
+          "original": "Sommet des Pics Blancs",
+          "localized": "Sommet des Appalaches"
+        },
+        {
+          "original": "Ruines des Pics Blancs",
+          "localized": "Ruines des Appalaches"
+        },
+        {
+          "original": "Montagnes des Pics Blancs",
+          "localized": "Montagnes appalachiennes"
+        }
+      ]
     }
   ],
   "peoples": [
