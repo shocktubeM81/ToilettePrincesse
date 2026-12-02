@@ -163,7 +163,21 @@ class GlossaryTests(unittest.TestCase):
             "de Célestia": "de Sept-Îles",
             "en Célestia": "à Sept-Îles",
             "CÉLESTIA": "SEPT-ÎLES",
-            "Célestiens": "Célestiens",
+            "Célestiens": "P'tits poulets",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
+    def test_ptits_poulets(self):
+        cases = {
+            "un Célestien": "un P'tit poulet",
+            "les Célestiens": "les P'tits poulets",
+            "une Célestienne": "une P'tite poulette",
+            "les Célestiennes": "les P'tites poulettes",
+            "célestiens": "p'tits poulets",
+            "CÉLESTIENS": "P'TITS POULETS",
+            "Célestia": "Sept-Îles",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):

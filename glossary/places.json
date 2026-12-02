@@ -414,6 +414,26 @@
           "localized": "Armure de Crapet"
         }
       ]
+    },
+    {
+      "forms": [
+        {
+          "original": "Célestien",
+          "localized": "P'tit poulet"
+        },
+        {
+          "original": "Célestiens",
+          "localized": "P'tits poulets"
+        },
+        {
+          "original": "Célestienne",
+          "localized": "P'tite poulette"
+        },
+        {
+          "original": "Célestiennes",
+          "localized": "P'tites poulettes"
+        }
+      ]
     }
   ]
 }
