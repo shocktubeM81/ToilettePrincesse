@@ -183,5 +183,17 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_feux_follets(self):
+        cases = {
+            "un Twili": "un Feu follet",
+            "les Twilis": "les Feux follets",
+            "twilis": "feux follets",
+            "TWILIS": "FEUX FOLLETS",
+            "Royaume du Crépuscule": "Royaume du Crépuscule",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

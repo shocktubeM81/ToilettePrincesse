@@ -434,6 +434,18 @@
           "localized": "P'tites poulettes"
         }
       ]
+    },
+    {
+      "forms": [
+        {
+          "original": "Twili",
+          "localized": "Feu follet"
+        },
+        {
+          "original": "Twilis",
+          "localized": "Feux follets"
+        }
+      ]
     }
   ]
 }
