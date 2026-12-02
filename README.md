@@ -4,7 +4,7 @@ Un projet de localisation en français québécois de Twilight Princess pour Dus
 
 ## État du projet
 
-Prototype de mod constitué uniquement de ressources (asset-only). Aucun C++, CMake ni DLL. La conversion des messages BMG et les chemins d'overlay exacts restent à valider sur le jeu original.
+Prototype de mod constitué uniquement de ressources (asset-only). Aucun C++, CMake ni DLL. Les dix BMG français ont été exportés localement. La reconstruction des BMG et le chargement des overlays restent à valider en jeu.
 
 ## Organisation
 
@@ -37,3 +37,27 @@ Extraire les archives de messages françaises de sa propre copie du jeu, par exe
 La licence MIT s'applique au code et aux contributions originales du projet, pas aux ressources de Nintendo. Ne pas publier les images disque, archives extraites, transcriptions intégrales originales ou fichiers générés contenant ces ressources.
 
 [Documentation des mods Dusklight](https://github.com/TwilitRealm/dusklight/blob/main/docs/modding.md)
+
+## Localisation (prototype)
+
+```powershell
+python tools/extract.py
+python tools/export.py
+python tools/test_bmg.py
+python tools/patch.py find "Toal"
+```
+
+Enregistrer une adaptation par nom de BMG et index INF1 affiché par la recherche :
+`python tools/patch.py set zel_00.bmg INDEX "Nouveau texte"` (remplacer INDEX par un entier réel).
+Les codes entre accolades doivent rester identiques. Les adaptations seules sont enregistrées
+dans `translations/patches.json`, avec l'empreinte SHA-256 du BMG de référence.
+
+```powershell
+python tools/patch.py apply
+python tools/build.py
+```
+
+`apply` régénère le dossier réservé `overlay/res/Msgfr/` ; ne pas y placer de fichiers manuels.
+Le lecteur garde les fichiers originaux intacts. Les messages d'unités (STR1) ne sont pas
+modifiables pour le moment. Ne publier que les contributions originales et les scripts,
+pas les BMG reconstruits ni les exports intégraux.

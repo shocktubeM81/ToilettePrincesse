@@ -1,7 +1,6 @@
 """Lecture des BMG de Twilight Princess (messages occidentaux à un octet).
 
-Ne reconstruit pas encore les fichiers : préserve les sections et les octets
-originaux afin de préparer une écriture sans perte.
+Préserve les sections originales et ajoute les textes modifiés à DAT1.
 """
 import re
 import struct
@@ -135,3 +134,69 @@ def read_bmg(data):
         messages.append({"index": index, "id": ids[index], "offset": offset, "text": text})
     return {"encoding_flag": encoding, "codec": "cp1252", "group": group,
             "entry_size": stride, "sections": layout, "messages": messages}
+
+def control_codes(raw):
+    codes = []
+    pos = 0
+    while pos < len(raw):
+        if raw[pos] == 0:
+            break
+        if raw[pos] == 0x1A:
+            size = raw[pos + 1]
+            codes.append(raw[pos:pos + size])
+            pos += size
+        else:
+            pos += 1
+    return codes
+
+def patch_bmg(data, replacements):
+    """Remplacer des messages par index INF1, sans déplacer les textes d'origine."""
+    parsed = read_bmg(data)
+    if not replacements:
+        return data
+    # STR1 carries separate string attributes. Unit messages are read-only for now.
+    if parsed["entry_size"] != 20 or any(s["name"] == "STR1" for s in parsed["sections"]):
+        raise ValueError("Seuls les BMG de dialogues avec INF1 de 20 octets sont modifiables")
+    layout = {s["name"]: s for s in parsed["sections"]}
+    inf = layout["INF1"]
+    dat = layout["DAT1"]
+    start, end = dat["offset"], dat["offset"] + dat["size"]
+    original_pool = data[start + 8:end]
+    result = bytearray(data)
+    extra = bytearray()
+    for index, text in sorted(replacements.items()):
+        if type(index) is not int or not 0 <= index < len(parsed["messages"]):
+            raise ValueError(f"Index INF1 invalide : {index}")
+        message = parsed["messages"][index]
+        original = encode_message(message["text"])
+        replacement = encode_message(text)
+        if original == replacement:
+            continue
+        if control_codes(original) != control_codes(replacement):
+            raise ValueError(f"Message {index} : codes de contrôle modifiés")
+        new_offset = len(original_pool) + len(extra)
+        struct.pack_into(">I", result, inf["offset"] + 16 + index * parsed["entry_size"], new_offset)
+        extra.extend(replacement)
+    if not extra:
+        return data
+    extra.extend(bytes((-len(extra)) % 32))
+    delta = len(extra)
+    struct.pack_into(">I", result, start + 4, dat["size"] + delta)
+    struct.pack_into(">I", result, 8, u32(data, 8) + delta)
+    result[end:end] = extra
+    rebuilt = bytes(result)
+    checked = read_bmg(rebuilt)
+    for old, new in zip(parsed["messages"], checked["messages"]):
+        expected = replacements.get(old["index"], old["text"])
+        if new["id"] != old["id"] or new["text"] != expected:
+            raise ValueError(f"Validation de reconstruction échouée : {old['index']}")
+    for section in parsed["sections"]:
+        name = section["name"]
+        if name in ("INF1", "DAT1"):
+            continue
+        updated = next(s for s in checked["sections"] if s["name"] == name)
+        before = data[section["offset"]:section["offset"] + section["actual_size"]]
+        after = rebuilt[updated["offset"]:updated["offset"] + updated["actual_size"]]
+        if before != after:
+            raise ValueError(f"Section {name} modifiée")
+    return rebuilt

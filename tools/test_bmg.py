@@ -1,6 +1,6 @@
 import struct
 import unittest
-from bmg import decode_message, encode_message, read_bmg
+from bmg import decode_message, encode_message, read_bmg, patch_bmg
 
 class BmgTests(unittest.TestCase):
     def test_roundtrip(self):
@@ -36,6 +36,24 @@ class BmgTests(unittest.TestCase):
         self.assertEqual(result["sections"][-1]["missing_padding"], 8)
         with self.assertRaises(ValueError):
             read_bmg(header + inf + dat + fli[:-1])
+
+    def test_patch_preserves_original_pool_and_flow(self):
+        inf = b"INF1" + struct.pack(">IHHH", 64, 2, 20, 0) + bytes(2) + struct.pack(">I", 1) + bytes(16) + struct.pack(">I", 1) + bytes(16) + bytes(8)
+        raw = b"\0Salut!{".replace(b"{", b"\x1a\x05\0\0\0") + b"\0"
+        dat = b"DAT1" + struct.pack(">I", 32) + raw + bytes(24 - len(raw))
+        fli = b"FLI1" + struct.pack(">IH", 32, 1) + bytes(6) + bytes(8)
+        header = b"MESGbmg1" + struct.pack(">II", 160, 3) + b"\x01" + bytes(15)
+        original = header + inf + dat + fli
+        self.assertEqual(patch_bmg(original, {}), original)
+        rebuilt = patch_bmg(original, {0: "Allô, ça va?{1a05000000}"})
+        result = read_bmg(rebuilt)
+        self.assertEqual(result["messages"][0]["text"], "Allô, ça va?{1a05000000}")
+        self.assertEqual(result["messages"][1]["text"], "Salut!{1a05000000}")
+        self.assertEqual(rebuilt[104:128], original[104:128])
+        self.assertTrue(rebuilt.endswith(fli))
+        self.assertEqual(result["sections"][-1]["missing_padding"], 8)
+        with self.assertRaises(ValueError):
+            patch_bmg(original, {0: "Salut sans code"})
 
 if __name__ == "__main__":
     unittest.main()
