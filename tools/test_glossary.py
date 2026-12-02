@@ -189,7 +189,24 @@ class GlossaryTests(unittest.TestCase):
             "les Twilis": "les Feux follets",
             "twilis": "feux follets",
             "TWILIS": "FEUX FOLLETS",
-            "Royaume du Crépuscule": "Royaume du Crépuscule",
+            "Royaume du Crépuscule": "L'Autre Bord",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
+    def test_autre_bord(self):
+        cases = {
+            "Royaume du Crépuscule": "L'Autre Bord",
+            "le royaume du Crépuscule": "L'Autre Bord",
+            "princesse du royaume du Crépuscule": "princesse de l'Autre Bord",
+            "aller au royaume du Crépuscule": "aller de l'Autre Bord",
+            "vivre dans le monde du Crépuscule": "vivre de l'Autre Bord",
+            "vers le royaume du Crépuscule": "vers l'Autre Bord",
+            "Monde du Crépuscule": "L'Autre Bord",
+            "ROYAUME DU CRÉPUSCULE": "L'AUTRE BORD",
+            "au crépuscule": "au crépuscule",
+            "les Twilis": "les Feux follets",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):

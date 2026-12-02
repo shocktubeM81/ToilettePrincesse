@@ -376,6 +376,59 @@
           "localized": "à Sept-Îles"
         }
       ]
+    },
+    {
+      "original": "Royaume du Crépuscule",
+      "localized": "L'Autre Bord",
+      "terms": [
+        {
+          "original": "le royaume du Crépuscule",
+          "localized": "L'Autre Bord",
+          "proper": true
+        },
+        {
+          "original": "du royaume du Crépuscule",
+          "localized": "de l'Autre Bord"
+        },
+        {
+          "original": "au royaume du Crépuscule",
+          "localized": "de l'Autre Bord"
+        },
+        {
+          "original": "dans le royaume du Crépuscule",
+          "localized": "de l'Autre Bord"
+        },
+        {
+          "original": "vers le royaume du Crépuscule",
+          "localized": "vers l'Autre Bord"
+        },
+        {
+          "original": "le monde du Crépuscule",
+          "localized": "L'Autre Bord",
+          "proper": true
+        },
+        {
+          "original": "du monde du Crépuscule",
+          "localized": "de l'Autre Bord"
+        },
+        {
+          "original": "au monde du Crépuscule",
+          "localized": "de l'Autre Bord"
+        },
+        {
+          "original": "dans le monde du Crépuscule",
+          "localized": "de l'Autre Bord"
+        },
+        {
+          "original": "vers le monde du Crépuscule",
+          "localized": "vers l'Autre Bord"
+        },
+        {
+          "original": "Monde du Crépuscule",
+          "localized": "L'Autre Bord",
+          "proper": true
+        }
+      ]
     }
   ],
   "peoples": [
