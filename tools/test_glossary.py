@@ -36,5 +36,18 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_valdor_rochons(self):
+        cases = {
+            "Village Cocorico": "Village Val-d'Or",
+            "les Gorons de Cocorico": "les Rochons de Val-d'Or",
+            "un Goron": "un Rochon",
+            "un guerrier goron": "un guerrier rochon",
+            "GORONS": "ROCHONS",
+            "Antigoron": "Antigoron",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

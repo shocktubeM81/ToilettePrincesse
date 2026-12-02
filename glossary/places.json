@@ -135,6 +135,24 @@
         "masculine_plural": "Hyruliens",
         "feminine_plural": "Hyruliennes"
       }
+    },
+    {
+      "original": "Cocorico",
+      "localized": "Val-d'Or"
+    }
+  ],
+  "peoples": [
+    {
+      "forms": [
+        {
+          "original": "Goron",
+          "localized": "Rochon"
+        },
+        {
+          "original": "Gorons",
+          "localized": "Rochons"
+        }
+      ]
     }
   ]
 }

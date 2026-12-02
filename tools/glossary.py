@@ -22,6 +22,9 @@ def compile_rules(document):
             add(old, place["demonym"][key])
         for term in place.get("terms", []):
             add(term["original"], term["localized"])
+    for people in document.get("peoples", []):
+        for form in people["forms"]:
+            add(form["original"], form["localized"])
     if not rules:
         raise ValueError("Glossaire vide")
     # Longer expressions take precedence. Match across ordinary spaces/newlines,
