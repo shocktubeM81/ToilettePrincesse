@@ -43,8 +43,11 @@ def substitute(text, compiled):
             new = new[:1].upper() + new[1:] if original[0].isupper() else new[:1].lower() + new[1:]
         separators = re.findall(r"[ \n]+", original)
         words = new.split()
-        if len(words) == len(separators) + 1:
+        if len(words) >= len(separators) + 1:
             new = words[0] + "".join(sep + word for sep, word in zip(separators, words[1:]))
+            remaining = words[len(separators) + 1:]
+            if remaining:
+                new += " " + " ".join(remaining)
         elif "\n" in original:
             # Do not remove a line break automatically.
             return original

@@ -45,6 +45,96 @@
         "masculine_plural": "Toaliens",
         "feminine_plural": "Toaliennes"
       }
+    },
+    {
+      "original": "Hyrule",
+      "localized": "Kébec",
+      "demonym": {
+        "masculine": "Kébécois",
+        "feminine": "Kébécoise",
+        "masculine_plural": "Kébécois",
+        "feminine_plural": "Kébécoises"
+      },
+      "terms": [
+        {
+          "original": "Royaume d'Hyrule",
+          "localized": "Royaume du Kébec"
+        },
+        {
+          "original": "Royaume d’Hyrule",
+          "localized": "Royaume du Kébec"
+        },
+        {
+          "original": "Château d'Hyrule",
+          "localized": "Château de Kébec"
+        },
+        {
+          "original": "Château d’Hyrule",
+          "localized": "Château de Kébec"
+        },
+        {
+          "original": "Citadelle d'Hyrule",
+          "localized": "Citadelle de Kébec"
+        },
+        {
+          "original": "Citadelle d’Hyrule",
+          "localized": "Citadelle de Kébec"
+        },
+        {
+          "original": "Plaine d'Hyrule",
+          "localized": "Plaine du Kébec"
+        },
+        {
+          "original": "Plaine d’Hyrule",
+          "localized": "Plaine du Kébec"
+        },
+        {
+          "original": "Famille royale d'Hyrule",
+          "localized": "Famille royale du Kébec"
+        },
+        {
+          "original": "Famille royale d’Hyrule",
+          "localized": "Famille royale du Kébec"
+        },
+        {
+          "original": "ville d'Hyrule",
+          "localized": "ville de Kébec"
+        },
+        {
+          "original": "ville d’Hyrule",
+          "localized": "ville de Kébec"
+        },
+        {
+          "original": "roi d'Hyrule",
+          "localized": "roi du Kébec"
+        },
+        {
+          "original": "roi d’Hyrule",
+          "localized": "roi du Kébec"
+        },
+        {
+          "original": "en Hyrule",
+          "localized": "au Kébec"
+        },
+        {
+          "original": "à Hyrule",
+          "localized": "à Kébec"
+        },
+        {
+          "original": "d'Hyrule",
+          "localized": "du Kébec"
+        },
+        {
+          "original": "d’Hyrule",
+          "localized": "du Kébec"
+        }
+      ],
+      "original_demonym": {
+        "masculine": "Hyrulien",
+        "feminine": "Hyrulienne",
+        "masculine_plural": "Hyruliens",
+        "feminine_plural": "Hyruliennes"
+      }
     }
   ]
 }

@@ -18,5 +18,23 @@ class GlossaryTests(unittest.TestCase):
     def test_control_codes(self):
         self.assertEqual(substitute("{1a05000001}Toal{1a05000002}", self.rules), "{1a05000001}St-Lin{1a05000002}")
 
+    def test_kebec_context(self):
+        cases = {
+            "Hyrule": "Kébec",
+            "Château d'Hyrule": "Château de Kébec",
+            "le château\nd'Hyrule": "le château\nde Kébec",
+            "Citadelle d’Hyrule": "Citadelle de Kébec",
+            "royaume d'Hyrule": "royaume du Kébec",
+            "Famille royale d'Hyrule": "Famille royale du Kébec",
+            "plaine d'Hyrule": "plaine du Kébec",
+            "en Hyrule": "au Kébec",
+            "à Hyrule": "à Kébec",
+            "les Hyruliens et les Hyruliennes": "les Kébécois et les Kébécoises",
+            "Hyrule et Toal": "Kébec et St-Lin",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
