@@ -1,0 +1,30 @@
+import struct
+import unittest
+from bmg import decode_message, encode_message, read_bmg
+
+class BmgTests(unittest.TestCase):
+    def test_roundtrip(self):
+        raw = b"\xe9\x1a\x05\x00\x00\x00\n{}\x81\x00"
+        text, actual = decode_message(raw, 0)
+        self.assertEqual(actual, raw)
+        self.assertEqual(text, "é{1a05000000}\n{{}}{byte:81}")
+        self.assertEqual(encode_message(text), raw)
+
+    def test_bad_tag(self):
+        with self.assertRaises(ValueError):
+            decode_message(b"\x1a\x01\x00", 0)
+
+    def test_sections(self):
+        def section(name, content):
+            return name + struct.pack(">I", len(content) + 8) + content
+        inf = section(b"INF1", struct.pack(">HHH", 1, 20, 2) + b"\0\0" + struct.pack(">I", 1) + bytes(16))
+        dat = section(b"DAT1", b"\0Salut!\0")
+        mid = section(b"MID1", struct.pack(">H", 1) + bytes(6) + struct.pack(">I", 1234))
+        header = b"MESGbmg1" + struct.pack(">II", 32 + len(inf+dat+mid), 3) + b"\x01" + bytes(15)
+        result = read_bmg(header+inf+dat+mid)
+        self.assertEqual(result["group"], 2)
+        self.assertEqual(result["messages"][0]["id"], 1234)
+        self.assertEqual(result["messages"][0]["text"], "Salut!")
+
+if __name__ == "__main__":
+    unittest.main()
