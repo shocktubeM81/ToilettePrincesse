@@ -21,6 +21,9 @@ def main():
             destination.parent.mkdir(parents=True, exist_ok=True)
             decoded["source"] = entry
             destination.write_text(json.dumps(decoded, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            for section in decoded["sections"]:
+                if section["missing_padding"]:
+                    print(f"{source.name}: {section['name']} — {section['missing_padding']} octets de padding absents, table complète")
             count = len(decoded["messages"])
             total += count
             print(f"{source.name}: {count} messages | groupe {decoded['group']} | encodage {decoded['encoding_flag']} | INF1 {decoded['entry_size']} octets | " + ", ".join(s["name"] for s in decoded["sections"]))

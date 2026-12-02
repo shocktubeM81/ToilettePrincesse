@@ -85,17 +85,32 @@ def read_bmg(data):
     sections = {}
     layout = []
     pos = 32
-    for _ in range(u32(data, 12)):
+    section_count = u32(data, 12)
+    for section_index in range(section_count):
         if pos + 8 > len(data):
             raise ValueError("En-tête de section tronqué")
         name = data[pos:pos + 4].decode("ascii")
         size = u32(data, pos + 4)
-        if size < 8 or pos + size > len(data):
-            raise ValueError(f"Taille invalide pour {name}")
+        available = len(data) - pos
+        missing = max(0, size - available)
+        if size < 8:
+            raise ValueError(f"Taille invalide pour {name}: {size}")
+        if missing:
+            # Some original TP BMGs omit the final alignment padding of FLI1.
+            # Accept only the last FLI1, with every 8-byte label entry present.
+            # Never ignore a truncated text, message or flow table.
+            final_fli = name == "FLI1" and section_index == section_count - 1
+            complete_labels = available >= 16 and 16 + 8 * u16(data, pos + 8) <= available
+            if not (final_fli and complete_labels and missing <= 31
+                    and (pos + size) % 32 == 0):
+                raise ValueError(f"Taille invalide pour {name}: offset={pos}, "
+                                 f"annonce={size}, disponible={available}, manque={missing}")
+
         if name in sections:
             raise ValueError(f"Section dupliquée : {name}")
         sections[name] = data[pos:pos + size]
-        layout.append({"name": name, "offset": pos, "size": size})
+        layout.append({"name": name, "offset": pos, "size": size,
+                       "actual_size": min(size, available), "missing_padding": missing})
         pos += size
 
     if not {"INF1", "DAT1"} <= sections.keys():

@@ -26,5 +26,16 @@ class BmgTests(unittest.TestCase):
         self.assertEqual(result["messages"][0]["id"], 1234)
         self.assertEqual(result["messages"][0]["text"], "Salut!")
 
+    def test_final_fli_padding(self):
+        inf = b"INF1" + struct.pack(">IHHH", 32, 1, 16, 0) + bytes(2) + struct.pack(">I", 1) + bytes(12)
+        dat = b"DAT1" + struct.pack(">I", 32) + b"\0Salut!\0" + bytes(16)
+        fli = b"FLI1" + struct.pack(">IH", 32, 1) + bytes(6) + bytes(8)
+        header = b"MESGbmg1" + struct.pack(">II", 128, 3) + b"\x01" + bytes(15)
+        result = read_bmg(header + inf + dat + fli)
+        self.assertEqual(result["messages"][0]["text"], "Salut!")
+        self.assertEqual(result["sections"][-1]["missing_padding"], 8)
+        with self.assertRaises(ValueError):
+            read_bmg(header + inf + dat + fli[:-1])
+
 if __name__ == "__main__":
     unittest.main()
