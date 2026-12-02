@@ -156,5 +156,18 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_sept_iles(self):
+        cases = {
+            "Célestia": "Sept-Îles",
+            "à Célestia": "à Sept-Îles",
+            "de Célestia": "de Sept-Îles",
+            "en Célestia": "à Sept-Îles",
+            "CÉLESTIA": "SEPT-ÎLES",
+            "Célestiens": "Célestiens",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
