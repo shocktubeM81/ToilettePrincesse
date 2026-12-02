@@ -339,6 +339,33 @@
           "localized": "Montagnes appalachiennes"
         }
       ]
+    },
+    {
+      "original": "Village oublié",
+      "localized": "Val-Jalbert",
+      "terms": [
+        {
+          "original": "du village oublié",
+          "localized": "de Val-Jalbert"
+        },
+        {
+          "original": "au village oublié",
+          "localized": "à Val-Jalbert"
+        },
+        {
+          "original": "dans le village oublié",
+          "localized": "à Val-Jalbert"
+        },
+        {
+          "original": "vers le village oublié",
+          "localized": "vers Val-Jalbert"
+        },
+        {
+          "original": "le village oublié",
+          "localized": "Val-Jalbert",
+          "proper": true
+        }
+      ]
     }
   ],
   "peoples": [

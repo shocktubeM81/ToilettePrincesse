@@ -141,5 +141,20 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_val_jalbert(self):
+        cases = {
+            "Village oublié": "Val-Jalbert",
+            "le village oublié": "Val-Jalbert",
+            "du village oublié": "de Val-Jalbert",
+            "au village oublié": "à Val-Jalbert",
+            "dans le village oublié": "à Val-Jalbert",
+            "vers le village oublié": "vers Val-Jalbert",
+            "VILLAGE OUBLIÉ": "VAL-JALBERT",
+            "Tour du Jugement": "Tour du Jugement",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

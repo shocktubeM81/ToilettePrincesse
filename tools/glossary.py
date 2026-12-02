@@ -21,7 +21,7 @@ def compile_rules(document):
         for key, old in place.get("original_demonym", {}).items():
             add(old, place["demonym"][key])
         for term in place.get("terms", []):
-            add(term["original"], term["localized"])
+            add(term["original"], term["localized"], term.get("proper", False))
     for people in document.get("peoples", []):
         for form in people["forms"]:
             add(form["original"], form["localized"])
