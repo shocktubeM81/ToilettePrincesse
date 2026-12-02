@@ -1,0 +1,42 @@
+{
+  "places": [
+    {
+      "original": "Toal",
+      "localized": "St-Carpin",
+      "demonym": {
+        "masculine": "Carpinois",
+        "feminine": "Carpinoise"
+      },
+      "terms": [
+        {
+          "original": "Forêt de Toal",
+          "localized": "Forêt de St-Carpin"
+        },
+        {
+          "original": "Source de Toal",
+          "localized": "Source de St-Carpin"
+        },
+        {
+          "original": "Épée de Toal",
+          "localized": "Épée de St-Carpin"
+        },
+        {
+          "original": "Bouclier de Toal",
+          "localized": "Bouclier de St-Carpin"
+        },
+        {
+          "original": "Potiron toalien",
+          "localized": "Citrouille carpinoise"
+        },
+        {
+          "original": "Fromage toalien",
+          "localized": "Fromage carpinois"
+        },
+        {
+          "original": "Silure de Toal",
+          "localized": "Silure de St-Carpin"
+        }
+      ]
+    }
+  ]
+}
