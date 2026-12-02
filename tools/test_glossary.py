@@ -89,5 +89,25 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_provinces(self):
+        cases = {
+            "Latouane": "Lanaudière",
+            "Firone": "Laurentides",
+            "Ordinn": "Abitibi",
+            "Lanelle": "Saguenay",
+            "Toal, en Latouane": "St-Lin, dans Lanaudière",
+            "Forêt de Firone": "Forêt des Laurentides",
+            "en Firone": "dans les Laurentides",
+            "en\nFirone": "dans\nles Laurentides",
+            "Province d'Ordinn": "Province de l'Abitibi",
+            "en Ordinn": "en Abitibi",
+            "Province de Lanelle": "Province du Saguenay",
+            "en Lanelle": "au Saguenay",
+            "LAC HYLIA": "LAC ST-JEAN",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

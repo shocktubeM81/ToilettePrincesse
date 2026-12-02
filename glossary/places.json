@@ -161,6 +161,98 @@
     {
       "original": "Lac Hylia",
       "localized": "Lac St-Jean"
+    },
+    {
+      "original": "Latouane",
+      "localized": "Lanaudière",
+      "terms": [
+        {
+          "original": "à Latouane",
+          "localized": "dans Lanaudière"
+        },
+        {
+          "original": "en Latouane",
+          "localized": "dans Lanaudière"
+        }
+      ]
+    },
+    {
+      "original": "Firone",
+      "localized": "Laurentides",
+      "terms": [
+        {
+          "original": "de Firone",
+          "localized": "des Laurentides"
+        },
+        {
+          "original": "en Firone",
+          "localized": "dans les Laurentides"
+        },
+        {
+          "original": "à Firone",
+          "localized": "dans les Laurentides"
+        },
+        {
+          "original": "dans Firone",
+          "localized": "dans les Laurentides"
+        },
+        {
+          "original": "vers Firone",
+          "localized": "vers les Laurentides"
+        }
+      ]
+    },
+    {
+      "original": "Ordinn",
+      "localized": "Abitibi",
+      "terms": [
+        {
+          "original": "d'Ordinn",
+          "localized": "de l'Abitibi"
+        },
+        {
+          "original": "d’Ordinn",
+          "localized": "de l'Abitibi"
+        },
+        {
+          "original": "de Ordinn",
+          "localized": "de l'Abitibi"
+        },
+        {
+          "original": "à Ordinn",
+          "localized": "en Abitibi"
+        },
+        {
+          "original": "dans Ordinn",
+          "localized": "en Abitibi"
+        }
+      ]
+    },
+    {
+      "original": "Lanelle",
+      "localized": "Saguenay",
+      "terms": [
+        {
+          "original": "de Lanelle",
+          "localized": "du Saguenay"
+        },
+        {
+          "original": "en Lanelle",
+          "localized": "au Saguenay"
+        },
+        {
+          "original": "à Lanelle",
+          "localized": "au Saguenay"
+        },
+        {
+          "original": "dans Lanelle",
+          "localized": "au Saguenay"
+        },
+        {
+          "original": "vers Lanelle",
+          "localized": "vers le Saguenay"
+        }
+      ]
     }
   ],
   "peoples": [
