@@ -77,5 +77,17 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_lac_st_jean(self):
+        cases = {
+            "Lac Hylia": "Lac St-Jean",
+            "lac Hylia": "Lac St-Jean",
+            "Lac\nHylia": "Lac\nSt-Jean",
+            "LAC HYLIA": "LAC ST-JEAN",
+            "Hylia": "Hylia",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
