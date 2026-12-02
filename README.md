@@ -61,3 +61,23 @@ python tools/build.py
 Le lecteur garde les fichiers originaux intacts. Les messages d'unités (STR1) ne sont pas
 modifiables pour le moment. Ne publier que les contributions originales et les scripts,
 pas les BMG reconstruits ni les exports intégraux.
+
+## Glossaire
+
+Le fichier `glossary/places.json` contient les conventions géographiques.
+Prévisualiser sans écrire de fichiers :
+
+```powershell
+python tools/patch.py preview-glossary
+```
+
+Générer les overlays en combinant le glossaire et les adaptations manuelles :
+
+```powershell
+python tools/patch.py apply --glossary
+python tools/build.py
+```
+
+Les adaptations manuelles ont priorité. Les remplacements automatiques ne sont pas
+enregistrés dans patches.json : ils sont calculés localement à chaque génération.
+Vérifier les accords, les retours à la ligne et la largeur des textes en jeu.

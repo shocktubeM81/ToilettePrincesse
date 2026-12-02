@@ -5,7 +5,9 @@
       "localized": "St-Lin",
       "demonym": {
         "masculine": "Linois",
-        "feminine": "Linoise"
+        "feminine": "Linoise",
+        "masculine_plural": "Linois",
+        "feminine_plural": "Linoises"
       },
       "terms": [
         {
@@ -36,7 +38,13 @@
           "original": "Silure de Toal",
           "localized": "Silure de St-Lin"
         }
-      ]
+      ],
+      "original_demonym": {
+        "masculine": "Toalien",
+        "feminine": "Toalienne",
+        "masculine_plural": "Toaliens",
+        "feminine_plural": "Toaliennes"
+      }
     }
   ]
 }

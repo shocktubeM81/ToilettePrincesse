@@ -56,8 +56,21 @@ def set_patch(name, index, text):
     PATCHES.write_text(json.dumps(patches, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Adaptation enregistrée : {name}, index {index}")
 
-def apply():
+def apply(use_glossary=False):
     patches = load_patches()
+    if use_glossary:
+        from glossary import generate
+        for name, data, changes in generate(inventory(), source):
+            record = patches.setdefault(name, {"sha256": digest(data), "messages": {}})
+            if record["sha256"] != digest(data):
+                raise ValueError(f"Version du BMG différente : {name}")
+            manual = record["messages"]
+            for index, (_, new) in changes.items():
+                if str(index) in manual and manual[str(index)] != new:
+                    print(f"Priorité à l'adaptation manuelle : {name} index={index}")
+                manual.setdefault(str(index), new)
+            print(f"Glossaire : {name}, {len(changes)} message(s) concerné(s)")
+
     if not patches:
         raise ValueError("Aucune adaptation enregistrée")
     pending = []
@@ -97,15 +110,28 @@ def main():
     set_cmd.add_argument("file")
     set_cmd.add_argument("index", type=int)
     set_cmd.add_argument("text")
-    sub.add_parser("apply")
+    apply_cmd = sub.add_parser("apply")
+    apply_cmd.add_argument("--glossary", action="store_true", help="Appliquer également le glossaire")
+    preview_cmd = sub.add_parser("preview-glossary")
+    preview_cmd.add_argument("--limit", type=int, default=30)
     args = parser.parse_args()
     try:
         if args.command == "find":
             find(args.query, args.limit)
         elif args.command == "set":
             set_patch(args.file, args.index, args.text)
+        elif args.command == "preview-glossary":
+            from glossary import generate
+            total = shown = 0
+            for name, _, changes in generate(inventory(), source):
+                total += len(changes)
+                for index, (old, new) in changes.items():
+                    if shown < args.limit:
+                        print(f"{name} | index={index}\n  - {old!r}\n  + {new!r}")
+                        shown += 1
+            print(f"{total} message(s) concernés; {shown} affichés. Aucun fichier modifié.")
         else:
-            apply()
+            apply(args.glossary)
     except (OSError, ValueError, KeyError) as error:
         parser.exit(1, f"Erreur : {error}\n")
 
