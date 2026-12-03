@@ -66,11 +66,11 @@
         },
         {
           "original": "Château d'Hyrule",
-          "localized": "Château de Kébec"
+          "localized": "Château Frontenac"
         },
         {
           "original": "Château d’Hyrule",
-          "localized": "Château de Kébec"
+          "localized": "Château Frontenac"
         },
         {
           "original": "Citadelle d'Hyrule",
@@ -598,6 +598,29 @@
       "english": "Palace of Twilight",
       "original": "Palais du Crépuscule",
       "localized": "Palais de l'Autre Bord"
+    },
+    {
+      "english": "Arbiter's Grounds",
+      "original": "Tour du Jugement",
+      "localized": "Prison de Bordeaux",
+      "terms": [
+        {
+          "original": "la tour du Jugement",
+          "localized": "la Prison de Bordeaux"
+        },
+        {
+          "original": "de la tour du Jugement",
+          "localized": "de la Prison de Bordeaux"
+        },
+        {
+          "original": "à la tour du Jugement",
+          "localized": "à la Prison de Bordeaux"
+        },
+        {
+          "original": "dans la tour du Jugement",
+          "localized": "dans la Prison de Bordeaux"
+        }
+      ]
     }
   ],
   "peoples": [

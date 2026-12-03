@@ -21,8 +21,8 @@ class GlossaryTests(unittest.TestCase):
     def test_kebec_context(self):
         cases = {
             "Hyrule": "Kébec",
-            "Château d'Hyrule": "Château de Kébec",
-            "le château\nd'Hyrule": "le château\nde Kébec",
+            "Château d'Hyrule": "Château Frontenac",
+            "le château\nd'Hyrule": "le château\nFrontenac",
             "Citadelle d’Hyrule": "Citadelle de Kébec",
             "royaume d'Hyrule": "royaume du Kébec",
             "Famille royale d'Hyrule": "Famille royale du Kébec",
@@ -137,7 +137,7 @@ class GlossaryTests(unittest.TestCase):
             "dans les ruines des Pics Blancs": "dans le Chalet des Appalaches",
             "Montagnes des Pics Blancs": "Montagnes appalachiennes",
             "PICS BLANCS": "APPALACHES",
-            "Tour du Jugement": "Tour du Jugement",
+            "Tour du Jugement": "Prison de Bordeaux",
             "Mine Goron": "Mine Noranda",
             "Mines Goron": "Mine Noranda",
             "aux mines Goron": "à la Mine Noranda",
@@ -156,7 +156,7 @@ class GlossaryTests(unittest.TestCase):
             "dans le village oublié": "à Val-Jalbert",
             "vers le village oublié": "vers Val-Jalbert",
             "VILLAGE OUBLIÉ": "VAL-JALBERT",
-            "Tour du Jugement": "Tour du Jugement",
+            "Tour du Jugement": "Prison de Bordeaux",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
@@ -326,6 +326,8 @@ class GlossaryTests(unittest.TestCase):
 
     def test_dungeon_names(self):
         cases = {
+            "à la tour du Jugement": "à la Prison de Bordeaux",
+            "dans la tour du Jugement": "dans la Prison de Bordeaux",
             "Caverne de l'Ordalie": "Trou du Yable",
             "Caverne de l’Ordalie": "Trou du Yable",
             "dans la caverne de l'Ordalie": "dans le Trou du Yable",
@@ -333,7 +335,7 @@ class GlossaryTests(unittest.TestCase):
             "Sanctuaire de la Forêt": "Forêt enchantée",
             "du sanctuaire de la forêt": "de la Forêt enchantée",
             "dans le sanctuaire de la forêt": "dans la Forêt enchantée",
-            "Tour du Jugement": "Tour du Jugement",
+            "Tour du Jugement": "Prison de Bordeaux",
             "Temple Sylvestre": "Cabane dans les arbres",
             "le temple sylvestre": "la Cabane dans les arbres",
             "du temple sylvestre": "de la Cabane dans les arbres",
