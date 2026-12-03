@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 from bmg import read_bmg, patch_bmg
@@ -155,6 +156,59 @@ def preview_glossary(limit, output=None, readable=False, revised_only=False, pre
         print(report, end="")
 
 
+def term_report_filename(group):
+    category, original, localized = group
+    label = original + " - " + localized
+    ascii_label = unicodedata.normalize("NFKD", label).encode("ascii", "ignore").decode()
+    slug = re.sub(r"[^A-Za-z0-9_-]+", "-", ascii_label).strip("-")[:100] or "terme"
+    suffix = hashlib.sha256(json.dumps(group, ensure_ascii=False).encode("utf-8")).hexdigest()[:10]
+    return f"{slug}-{suffix}.txt"
+
+
+def write_term_reports(directory, entries, source_fn, document, by_rule=False, preserve_lines=False):
+    from glossary import compile_rules, generate, rule_groups
+    directory = Path(directory)
+    if directory.exists() and (not directory.is_dir() or any(directory.iterdir())):
+        raise ValueError(f"Dossier non vide : {directory}. Choisissez un autre dossier pour conserver vos notes.")
+    rules, _ = compile_rules(document)
+    owners = rule_groups(document)
+    grouped = {}
+    for name, _, changes in generate(entries, source_fn, document=document, include_matches=True):
+        for index, (old, new, matches) in changes.items():
+            per_group = {}
+            for key, original, localized in matches:
+                entry_original, entry_localized, _ = rules[key]
+                groups = owners.get(key, {("autres", entry_original, entry_localized)})
+                if by_rule:
+                    groups = {("regles", entry_original, entry_localized)}
+                for group in groups:
+                    per_group.setdefault(group, []).append((original, localized))
+            for group, occurrences in per_group.items():
+                grouped.setdefault(group, []).append((name, index, old, new, occurrences))
+    directory.mkdir(parents=True, exist_ok=True)
+    index_lines = ["RÉVISION DU GLOSSAIRE — INDEX", "", "Un même message peut figurer dans plusieurs rapports.", ""]
+    for group, messages in sorted(grouped.items(), key=lambda pair: tuple(x.casefold() for x in pair[0])):
+        category, original, localized = group
+        filename = term_report_filename(group)
+        relative = Path(category) / filename
+        destination = directory / relative
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        occurrences = sum(len(msg[4]) for msg in messages)
+        lines = [f"{original} -> {localized}", f"{len(messages)} message(s) | {occurrences} remplacement(s)", "",
+                 "Les textes APRÈS incluent tous les remplacements du glossaire.", ""]
+        for name, index, old, new, matches in messages:
+            lines.append(f"{name} | index={index}")
+            lines.append("Remplacements de ce terme :")
+            for before, after in matches:
+                lines.append(f"  {readable_text(before)} -> {readable_text(after)}")
+            lines.extend(["", "AVANT", readable_text(old, preserve_lines), "", "APRÈS",
+                          readable_text(new, preserve_lines), "", "-" * 72, ""])
+        destination.write_text("\n".join(lines) + "\n", encoding="utf-8-sig")
+        index_lines.append(f"{original} -> {localized} | {len(messages)} message(s) | {relative.as_posix()}")
+    (directory / "INDEX.txt").write_text("\n".join(index_lines) + "\n", encoding="utf-8-sig")
+    return len(grouped)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -173,6 +227,10 @@ def main():
     preview_cmd.add_argument("--revised-only", action="store_true", help="Seulement le texte adapté, sans codes")
     preview_cmd.add_argument("--preserve-lines", action="store_true", help="Conserver les retours à la ligne du jeu en mode lisible")
     preview_cmd.add_argument("--output", type=Path, help="Écrire directement un fichier UTF-8 avec BOM")
+    terms_cmd = sub.add_parser("preview-terms", help="Un rapport comparatif par terme du glossaire")
+    terms_cmd.add_argument("--output-dir", type=Path, default=Path("preview-par-terme"))
+    terms_cmd.add_argument("--by-rule", action="store_true", help="Un rapport par règle exacte plutôt que par entrée")
+    terms_cmd.add_argument("--preserve-lines", action="store_true")
     args = parser.parse_args()
     try:
         if args.command == "find":
@@ -181,6 +239,11 @@ def main():
             set_patch(args.file, args.index, args.text)
         elif args.command == "preview-glossary":
             preview_glossary(args.limit, args.output, args.readable, args.revised_only, args.preserve_lines)
+        elif args.command == "preview-terms":
+            from glossary import GLOSSARY
+            document = json.loads(GLOSSARY.read_text(encoding="utf-8"))
+            count = write_term_reports(args.output_dir, inventory(), source, document, args.by_rule, args.preserve_lines)
+            print(f"{count} rapport(s) dans {args.output_dir}. Aucun BMG modifié.")
         else:
             apply(args.glossary)
     except (OSError, ValueError, KeyError) as error:

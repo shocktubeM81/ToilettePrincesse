@@ -50,7 +50,31 @@ def compile_rules(document):
     expression = re.compile(r"(?<!\w)(?:" + "|".join(patterns) + r")(?!\w)", re.IGNORECASE)
     return rules, expression
 
-def substitute(text, compiled):
+def rule_groups(document):
+    """Associer les variantes grammaticales à leur entrée du glossaire."""
+    groups = {}
+    def register(category, entry, terms):
+        group = (category, entry["original"], entry["localized"])
+        for old in terms:
+            key = old.casefold()
+            groups.setdefault(key, set()).add(group)
+    for entry in document["places"]:
+        register("lieux", entry, [entry["original"],
+            *entry.get("original_demonym", {}).values(),
+            *(term["original"] for term in entry.get("terms", []))])
+    for entry in document.get("peoples", []):
+        forms = entry["forms"]
+        if forms:
+            register("peuples", forms[0], [form["original"] for form in forms])
+    for section, category in (("characters", "personnages"),
+                              ("enemies", "monstres"), ("items", "objets")):
+        for entry in document.get(section, []):
+            register(category, entry, [entry["original"],
+                *(term["original"] for term in entry.get("terms", []))])
+    return groups
+
+
+def substitute(text, compiled, matched=None):
     rules, expression = compiled
     def replace(match):
         original = match.group()
@@ -70,14 +94,18 @@ def substitute(text, compiled):
         elif "\n" in original:
             # Do not remove a line break automatically.
             return original
+        if matched is not None and new != original:
+            matched.append((key, original, new))
         return new
     # Never substitute inside encoded control tokens.
     chunks = re.split(r"(\{1a[0-9a-fA-F]*\}|\{byte:[0-9a-fA-F]{2}\})", text)
     return "".join(chunk if i % 2 else expression.sub(replace, chunk)
                    for i, chunk in enumerate(chunks))
 
-def generate(entries, source):
-    compiled = compile_rules(json.loads(GLOSSARY.read_text(encoding="utf-8")))
+def generate(entries, source, *, document=None, include_matches=False):
+    if document is None:
+        document = json.loads(GLOSSARY.read_text(encoding="utf-8"))
+    compiled = compile_rules(document)
     for entry in entries:
         name = Path(entry["entry"]).name
         data = source(entry)
@@ -87,8 +115,9 @@ def generate(entries, source):
         changes = {}
         for message in parsed["messages"]:
             old = message["text"]
-            new = substitute(old, compiled)
+            matched = [] if include_matches else None
+            new = substitute(old, compiled, matched)
             if new != old:
-                changes[message["index"]] = (old, new)
+                changes[message["index"]] = (old, new, matched) if include_matches else (old, new)
         if changes:
             yield name, data, changes

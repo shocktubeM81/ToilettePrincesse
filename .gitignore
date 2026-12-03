@@ -246,3 +246,5 @@ __marimo__/
 
 # Rapports locaux contenant les dialogues originaux
 preview*.txt
+
+/preview-par-terme*/
