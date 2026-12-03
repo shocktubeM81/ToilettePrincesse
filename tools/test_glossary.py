@@ -326,6 +326,11 @@ class GlossaryTests(unittest.TestCase):
 
     def test_dungeon_names(self):
         cases = {
+            "Temple Abyssal": "Fond du lac",
+            "le temple abyssal": "le fond du lac",
+            "au temple abyssal": "au fond du lac",
+            "dans le temple abyssal": "au fond du lac",
+            "du temple abyssal": "du fond du lac",
             "Temple du Temps": "Notre-Dame-d'Antan",
             "le temple du Temps": "Notre-Dame-d'Antan",
             "du temple du Temps": "de Notre-Dame-d'Antan",

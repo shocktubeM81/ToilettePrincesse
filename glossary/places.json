@@ -649,6 +649,33 @@
           "localized": "vers Notre-Dame-d'Antan"
         }
       ]
+    },
+    {
+      "english": "Lakebed Temple",
+      "original": "Temple Abyssal",
+      "localized": "Fond du lac",
+      "terms": [
+        {
+          "original": "le temple abyssal",
+          "localized": "le fond du lac"
+        },
+        {
+          "original": "du temple abyssal",
+          "localized": "du fond du lac"
+        },
+        {
+          "original": "au temple abyssal",
+          "localized": "au fond du lac"
+        },
+        {
+          "original": "dans le temple abyssal",
+          "localized": "au fond du lac"
+        },
+        {
+          "original": "vers le temple abyssal",
+          "localized": "vers le fond du lac"
+        }
+      ]
     }
   ],
   "peoples": [
