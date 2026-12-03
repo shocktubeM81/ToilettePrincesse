@@ -360,5 +360,23 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_item_names(self):
+        for item in json.loads(GLOSSARY.read_text(encoding="utf-8"))["items"]:
+            with self.subTest(name=item["original"]):
+                self.assertEqual(substitute(item["original"], self.rules), item["localized"])
+        cases = {
+            "une épée de bois": "un bout de bois",
+            "l'épée de bois": "le bout de bois",
+            "à l’aérouage": "à la toupie",
+            "un oeil du faucon": "une longue-vue",
+            "huile à lanterne": "huile à fanale",
+            "Lien de l’Amitié": "Sifflet à joual",
+            "Épée de Toal": "Épée de St-Lin",
+            "un bout de bois": "un bout de bois",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

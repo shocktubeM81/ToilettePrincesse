@@ -1510,5 +1510,390 @@
         }
       ]
     }
+  ],
+  "items": [
+    {
+      "english": "Slingshot",
+      "original": "Lance-pierres",
+      "localized": "Tire-pois",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "Lance-pierre",
+          "localized": "Tire-pois"
+        }
+      ]
+    },
+    {
+      "english": "Lantern",
+      "original": "Lanterne",
+      "localized": "Fanale",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "huile à lanterne",
+          "localized": "huile à fanale"
+        },
+        {
+          "original": "huile pour lanterne",
+          "localized": "huile pour fanale"
+        },
+        {
+          "original": "lanternes",
+          "localized": "fanales"
+        }
+      ]
+    },
+    {
+      "english": "Fishing Rod",
+      "original": "Canne à pêche",
+      "localized": "Canne à pêche",
+      "automatic": false,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Iron Boots",
+      "original": "Bottes de fer",
+      "localized": "Bottes à cap",
+      "automatic": true,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Hero's Bow",
+      "original": "Arc du Héros",
+      "localized": "Arc à flèches",
+      "automatic": true,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Spinner",
+      "original": "Aérouage",
+      "localized": "Toupie",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "l'aérouage",
+          "localized": "la toupie"
+        },
+        {
+          "original": "l’aérouage",
+          "localized": "la toupie"
+        },
+        {
+          "original": "un aérouage",
+          "localized": "une toupie"
+        },
+        {
+          "original": "cet aérouage",
+          "localized": "cette toupie"
+        },
+        {
+          "original": "de l'aérouage",
+          "localized": "de la toupie"
+        },
+        {
+          "original": "de l’aérouage",
+          "localized": "de la toupie"
+        },
+        {
+          "original": "à l'aérouage",
+          "localized": "à la toupie"
+        },
+        {
+          "original": "à l’aérouage",
+          "localized": "à la toupie"
+        },
+        {
+          "original": "ton aérouage",
+          "localized": "ta toupie"
+        },
+        {
+          "original": "mon aérouage",
+          "localized": "ma toupie"
+        }
+      ]
+    },
+    {
+      "english": "Hawkeye",
+      "original": "Œil de faucon",
+      "localized": "Longue-vue",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "Oeil de faucon",
+          "localized": "Longue-vue"
+        },
+        {
+          "original": "Œil du faucon",
+          "localized": "Longue-vue"
+        },
+        {
+          "original": "Oeil du faucon",
+          "localized": "Longue-vue"
+        },
+        {
+          "original": "l'œil de faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "l’œil de faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "un œil de faucon",
+          "localized": "une longue-vue"
+        },
+        {
+          "original": "cet œil de faucon",
+          "localized": "cette longue-vue"
+        },
+        {
+          "original": "de l'œil de faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "de l’œil de faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "à l'œil de faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "à l’œil de faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "ton œil de faucon",
+          "localized": "ta longue-vue"
+        },
+        {
+          "original": "mon œil de faucon",
+          "localized": "ma longue-vue"
+        },
+        {
+          "original": "l'oeil de faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "l’oeil de faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "un oeil de faucon",
+          "localized": "une longue-vue"
+        },
+        {
+          "original": "cet oeil de faucon",
+          "localized": "cette longue-vue"
+        },
+        {
+          "original": "de l'oeil de faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "de l’oeil de faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "à l'oeil de faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "à l’oeil de faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "ton oeil de faucon",
+          "localized": "ta longue-vue"
+        },
+        {
+          "original": "mon oeil de faucon",
+          "localized": "ma longue-vue"
+        },
+        {
+          "original": "l'œil du faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "l’œil du faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "un œil du faucon",
+          "localized": "une longue-vue"
+        },
+        {
+          "original": "cet œil du faucon",
+          "localized": "cette longue-vue"
+        },
+        {
+          "original": "de l'œil du faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "de l’œil du faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "à l'œil du faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "à l’œil du faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "ton œil du faucon",
+          "localized": "ta longue-vue"
+        },
+        {
+          "original": "mon œil du faucon",
+          "localized": "ma longue-vue"
+        },
+        {
+          "original": "l'oeil du faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "l’oeil du faucon",
+          "localized": "la longue-vue"
+        },
+        {
+          "original": "un oeil du faucon",
+          "localized": "une longue-vue"
+        },
+        {
+          "original": "cet oeil du faucon",
+          "localized": "cette longue-vue"
+        },
+        {
+          "original": "de l'oeil du faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "de l’oeil du faucon",
+          "localized": "de la longue-vue"
+        },
+        {
+          "original": "à l'oeil du faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "à l’oeil du faucon",
+          "localized": "à la longue-vue"
+        },
+        {
+          "original": "ton oeil du faucon",
+          "localized": "ta longue-vue"
+        },
+        {
+          "original": "mon oeil du faucon",
+          "localized": "ma longue-vue"
+        }
+      ]
+    },
+    {
+      "english": "Horse Call",
+      "original": "Lien de l'Amitié",
+      "localized": "Sifflet à joual",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "Lien de l’Amitié",
+          "localized": "Sifflet à joual"
+        }
+      ]
+    },
+    {
+      "english": "Wooden Sword",
+      "original": "Épée de bois",
+      "localized": "Bout de bois",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "l'épée de bois",
+          "localized": "le bout de bois"
+        },
+        {
+          "original": "l’épée de bois",
+          "localized": "le bout de bois"
+        },
+        {
+          "original": "une épée de bois",
+          "localized": "un bout de bois"
+        },
+        {
+          "original": "cette épée de bois",
+          "localized": "ce bout de bois"
+        },
+        {
+          "original": "de l'épée de bois",
+          "localized": "du bout de bois"
+        },
+        {
+          "original": "de l’épée de bois",
+          "localized": "du bout de bois"
+        },
+        {
+          "original": "à l'épée de bois",
+          "localized": "au bout de bois"
+        },
+        {
+          "original": "à l’épée de bois",
+          "localized": "au bout de bois"
+        },
+        {
+          "original": "ton épée de bois",
+          "localized": "ton bout de bois"
+        },
+        {
+          "original": "mon épée de bois",
+          "localized": "mon bout de bois"
+        }
+      ]
+    },
+    {
+      "english": "Wooden Shield",
+      "original": "Bouclier de bois",
+      "localized": "Bouclier en bois",
+      "automatic": true,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Hero's Clothes",
+      "original": "Tenue du héros",
+      "localized": "Soute verte",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "Tenue du héros de légende",
+          "localized": "Soute verte"
+        },
+        {
+          "original": "vêtements du héros",
+          "localized": "soute verte"
+        }
+      ]
+    },
+    {
+      "english": "Magic Armor",
+      "original": "Armure magique",
+      "localized": "Armure de riche",
+      "automatic": true,
+      "proper": false,
+      "terms": []
+    }
   ]
 }
