@@ -922,18 +922,21 @@
     {
       "english": "Death Sword",
       "original": "Faucheur",
-      "localized": "Le yable",
+      "localized": "Épée du Yable",
       "automatic": true,
       "case_sensitive": true
-    }
-  ],
-  "enemy_names_pending_assignment": [
+    },
     {
+      "english": "Deku Baba",
+      "original": "Mojo Baba",
       "localized": "Herbe à poux",
-      "candidates": [
-        "Diababa",
-        "Deku Baba"
-      ]
+      "automatic": true
+    },
+    {
+      "english": "Diababa",
+      "original": "Dionéa",
+      "localized": "Maudite Herbe à poux",
+      "automatic": true
     }
   ]
 }

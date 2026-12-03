@@ -289,10 +289,10 @@ class GlossaryTests(unittest.TestCase):
             "Roi Bulblin": "Chef des bums",
             "Dangoross": "Roch Balboa",
             "Crapaud Mojo": "Gros Ouaouaron",
-            "Faucheur": "Le yable",
+            "Faucheur": "Épée du Yable",
             "alpha et faucheur": "alpha et faucheur",
-            "Dionéa": "Dionéa",
-            "Mojo Baba": "Mojo Baba",
+            "Dionéa": "Maudite Herbe à poux",
+            "Mojo Baba": "Herbe à poux",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
