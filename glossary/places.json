@@ -719,6 +719,92 @@
       "original": "Gor Syéni",
       "localized": "Roch Émile",
       "automatic": true
+    },
+    {
+      "english": "Colin",
+      "original": "Colin",
+      "localized": "Ti-Co",
+      "automatic": true,
+      "case_sensitive": true
+    },
+    {
+      "english": "Beth",
+      "original": "Anaïs",
+      "localized": "Béatrice",
+      "automatic": true
+    },
+    {
+      "english": "Fyer",
+      "original": "Tobi",
+      "localized": "Roger",
+      "automatic": true
+    },
+    {
+      "english": "Ashei",
+      "original": "Ash",
+      "localized": "Audrey",
+      "automatic": true
+    },
+    {
+      "english": "Jovani",
+      "original": "Giovanni",
+      "localized": "Jean-Guy",
+      "automatic": true
+    },
+    {
+      "english": "Impaz",
+      "original": "Impa",
+      "localized": "Bernadette",
+      "automatic": true
+    },
+    {
+      "english": "Trill",
+      "original": "Trille",
+      "localized": "Ti-Pit",
+      "automatic": true,
+      "case_sensitive": true
+    },
+    {
+      "english": "Purdy",
+      "original": "Pirolo",
+      "localized": "Ti-Paul",
+      "automatic": true
+    },
+    {
+      "english": "Ooccoo",
+      "original": "Baba",
+      "localized": "Matante Coucou",
+      "automatic": true,
+      "case_sensitive": true
+    },
+    {
+      "english": "Ooccoo Jr.",
+      "original": "Baba Junior",
+      "localized": "Ti-Coucou",
+      "automatic": true,
+      "terms": [
+        {
+          "original": "Fils de Baba",
+          "localized": "Ti-Coucou",
+          "proper": true
+        },
+        {
+          "original": "Baba Jr.",
+          "localized": "Ti-Coucou",
+          "proper": true
+        },
+        {
+          "original": "Baba Jr",
+          "localized": "Ti-Coucou",
+          "proper": true
+        }
+      ]
+    },
+    {
+      "english": "Epona",
+      "original": "Epona",
+      "localized": "Epona",
+      "automatic": false
     }
   ]
 }

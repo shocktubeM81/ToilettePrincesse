@@ -227,13 +227,30 @@ class GlossaryTests(unittest.TestCase):
             "une prune, un yéti, un ami loyal": "une prune, un yéti, un ami loyal",
             "que je lise": "que je lise",
             "un papillon Machaon": "un papillon Machaon",
-            "Baba et Baba Junior": "Baba et Baba Junior",
+            "Baba et Baba Junior": "Matante Coucou et Ti-Coucou",
             "Louise": "Louise",
             "Gor Granit": "Roch Aumont",
             "Gor Cobalt": "Roch Lamothe",
             "Gor Syéni": "Roch Émile",
             "Gor Liggs": "Gor Liggs",
             "Morrock": "Morrock",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
+    def test_new_character_names(self):
+        cases = {
+            "Colin et Anaïs": "Ti-Co et Béatrice",
+            "Tobi et Ash": "Roger et Audrey",
+            "Giovanni et Impa": "Jean-Guy et Bernadette",
+            "Trille et Pirolo": "Ti-Pit et Ti-Paul",
+            "Baba Junior": "Ti-Coucou",
+            "Fils de Baba": "Ti-Coucou",
+            "Baba Jr.": "Ti-Coucou",
+            "un baba, un colin, un trille": "un baba, un colin, un trille",
+            "COLIN": "TI-CO",
+            "Link et Epona": "Link et Epona",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):

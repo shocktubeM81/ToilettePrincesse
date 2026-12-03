@@ -10,6 +10,7 @@ GLOSSARY = ROOT / "glossary" / "places.json"
 
 def compile_rules(document):
     rules = {}
+    case_sensitive = set()
     def add(old, new, proper=False):
         key = old.casefold()
         value = (old, new, proper)
@@ -28,13 +29,21 @@ def compile_rules(document):
     for character in document.get("characters", []):
         if character.get("automatic", True):
             add(character["original"], character["localized"], True)
+            if character.get("case_sensitive", False):
+                case_sensitive.add(character["original"].casefold())
         for term in character.get("terms", []):
             add(term["original"], term["localized"], term.get("proper", False))
     if not rules:
         raise ValueError("Glossaire vide")
     # Longer expressions take precedence. Match across ordinary spaces/newlines,
     # but keep original separators when the replacement has the same word count.
-    patterns = [r"[ \n]+".join(re.escape(word) for word in old.split())
+    def pattern(old):
+        exact = r"[ \n]+".join(re.escape(word) for word in old.split())
+        if old.casefold() in case_sensitive:
+            upper = r"[ \n]+".join(re.escape(word) for word in old.upper().split())
+            return "(?-i:" + exact + "|" + upper + ")"
+        return exact
+    patterns = [pattern(old)
                 for old, _, _ in sorted(rules.values(), key=lambda r: -len(r[0]))]
     expression = re.compile(r"(?<!\w)(?:" + "|".join(patterns) + r")(?!\w)", re.IGNORECASE)
     return rules, expression
