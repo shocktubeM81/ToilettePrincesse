@@ -546,7 +546,13 @@
       "terms": [
         {
           "original": "Maire Bohdan",
-          "localized": "Maire Bob"
+          "localized": "Bob le maire",
+          "proper": true
+        },
+        {
+          "original": "le maire Bohdan",
+          "localized": "Bob le maire",
+          "proper": true
         }
       ]
     },
@@ -695,11 +701,24 @@
       "original": "Matornia",
       "localized": "Yvette",
       "automatic": true
+    },
+    {
+      "english": "Gor Coron",
+      "original": "Gor Cobalt",
+      "localized": "Roch Lamothe",
+      "automatic": true
+    },
+    {
+      "english": "Gor Amoto",
+      "original": "Gor Granit",
+      "localized": "Roch Aumont",
+      "automatic": true
+    },
+    {
+      "english": "Gor Ebizo",
+      "original": "Gor Syéni",
+      "localized": "Roch Émile",
+      "automatic": true
     }
-  ],
-  "character_names_pending_assignment": [
-    "Roch Lamothe",
-    "Rock Aumont",
-    "Rock Émile"
   ]
 }

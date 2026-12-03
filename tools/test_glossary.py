@@ -219,7 +219,8 @@ class GlossaryTests(unittest.TestCase):
                     self.assertEqual(substitute(character["original"], self.rules), character["localized"])
         cases = {
             "Midona et Moï": "Mélina et Roussel",
-            "Maire Bohdan": "Maire Bob",
+            "Maire Bohdan": "Bob le maire",
+            "le maire Bohdan": "Bob le maire",
             "Princesse Machaon": "Princesse Agathe",
             "Dr. Borville": "Dr. Boisvert",
             "Matornia": "Yvette",
@@ -228,7 +229,11 @@ class GlossaryTests(unittest.TestCase):
             "un papillon Machaon": "un papillon Machaon",
             "Baba et Baba Junior": "Baba et Baba Junior",
             "Louise": "Louise",
-            "Gor Granit": "Gor Granit",
+            "Gor Granit": "Roch Aumont",
+            "Gor Cobalt": "Roch Lamothe",
+            "Gor Syéni": "Roch Émile",
+            "Gor Liggs": "Gor Liggs",
+            "Morrock": "Morrock",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
