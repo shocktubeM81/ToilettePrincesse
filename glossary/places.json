@@ -830,6 +830,55 @@
       "original": "Ganondorf",
       "localized": "Gagnondorf",
       "automatic": true
+    },
+    {
+      "english": "Prince Ralis",
+      "original": "Lars",
+      "localized": "Léopold",
+      "automatic": true
+    },
+    {
+      "english": "Charlo",
+      "original": "Charlo",
+      "localized": "Honoré",
+      "automatic": true
+    },
+    {
+      "english": "Darbus",
+      "original": "Morock",
+      "localized": "Roch Hercules",
+      "automatic": true,
+      "terms": [
+        {
+          "original": "Morrock",
+          "localized": "Roch Hercules",
+          "proper": true
+        }
+      ]
+    },
+    {
+      "english": "Gengle",
+      "original": "Isidore",
+      "localized": "Ti-Mine",
+      "automatic": true
+    },
+    {
+      "english": "Luda",
+      "original": "Louda",
+      "localized": "Délima",
+      "automatic": true
+    },
+    {
+      "english": "Queen Rutela",
+      "original": "Luterra",
+      "localized": "Victoria",
+      "automatic": true
+    },
+    {
+      "english": "Coro",
+      "original": "Kikolou",
+      "localized": "Séraphin",
+      "automatic": true
     }
   ]
 }

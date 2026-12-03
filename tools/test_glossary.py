@@ -233,7 +233,7 @@ class GlossaryTests(unittest.TestCase):
             "Gor Cobalt": "Roch Lamothe",
             "Gor Syéni": "Roch Émile",
             "Gor Liggs": "Gor Liggs",
-            "Morrock": "Morrock",
+            "Morrock": "Roch Hercules",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
@@ -263,6 +263,21 @@ class GlossaryTests(unittest.TestCase):
             "Ganon et Ganondorf": "Gagnon et Gagnondorf",
             "GANONDORF": "GAGNONDORF",
             "Gagnon": "Gagnon",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
+    def test_traditional_names(self):
+        cases = {
+            "Prince Lars": "Prince Léopold",
+            "Reine Luterra": "Reine Victoria",
+            "Charlo et Isidore": "Honoré et Ti-Mine",
+            "Morock": "Roch Hercules",
+            "Morrock": "Roch Hercules",
+            "Louda et Kikolou": "Délima et Séraphin",
+            "Chudley": "Chudley",
+            "Gor Liggs": "Gor Liggs",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
