@@ -621,6 +621,34 @@
           "localized": "dans la Prison de Bordeaux"
         }
       ]
+    },
+    {
+      "english": "Temple of Time",
+      "original": "Temple du Temps",
+      "localized": "Notre-Dame-d'Antan",
+      "terms": [
+        {
+          "original": "le temple du Temps",
+          "localized": "Notre-Dame-d'Antan",
+          "proper": true
+        },
+        {
+          "original": "du temple du Temps",
+          "localized": "de Notre-Dame-d'Antan"
+        },
+        {
+          "original": "au temple du Temps",
+          "localized": "à Notre-Dame-d'Antan"
+        },
+        {
+          "original": "dans le temple du Temps",
+          "localized": "dans Notre-Dame-d'Antan"
+        },
+        {
+          "original": "vers le temple du Temps",
+          "localized": "vers Notre-Dame-d'Antan"
+        }
+      ]
     }
   ],
   "peoples": [

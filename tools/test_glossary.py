@@ -326,6 +326,11 @@ class GlossaryTests(unittest.TestCase):
 
     def test_dungeon_names(self):
         cases = {
+            "Temple du Temps": "Notre-Dame-d'Antan",
+            "le temple du Temps": "Notre-Dame-d'Antan",
+            "du temple du Temps": "de Notre-Dame-d'Antan",
+            "au temple du Temps": "à Notre-Dame-d'Antan",
+            "dans le temple du Temps": "dans Notre-Dame-d'Antan",
             "à la tour du Jugement": "à la Prison de Bordeaux",
             "dans la tour du Jugement": "dans la Prison de Bordeaux",
             "Caverne de l'Ordalie": "Trou du Yable",
