@@ -519,6 +519,29 @@
           "localized": "dans la Pourvoirie du Lac Perdu"
         }
       ]
+    },
+    {
+      "english": "Forest Temple",
+      "original": "Temple Sylvestre",
+      "localized": "Cabane dans les arbres",
+      "terms": [
+        {
+          "original": "le temple sylvestre",
+          "localized": "la Cabane dans les arbres"
+        },
+        {
+          "original": "du temple sylvestre",
+          "localized": "de la Cabane dans les arbres"
+        },
+        {
+          "original": "au temple sylvestre",
+          "localized": "à la Cabane dans les arbres"
+        },
+        {
+          "original": "dans le temple sylvestre",
+          "localized": "dans la Cabane dans les arbres"
+        }
+      ]
     }
   ],
   "peoples": [
