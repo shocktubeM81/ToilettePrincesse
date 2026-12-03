@@ -937,6 +937,24 @@
       "original": "Dionéa",
       "localized": "Maudite Herbe à poux",
       "automatic": true
+    },
+    {
+      "english": "Stallord",
+      "original": "Humbaba",
+      "localized": "Bonhomme Sept-Heures",
+      "automatic": true
+    },
+    {
+      "english": "Blizzeta",
+      "original": "Blizzarnia",
+      "localized": "Reine des neiges",
+      "automatic": true
+    },
+    {
+      "english": "Morpheel",
+      "original": "Octolacanthe",
+      "localized": "Monstre du lac St-Jean",
+      "automatic": true
     }
   ]
 }

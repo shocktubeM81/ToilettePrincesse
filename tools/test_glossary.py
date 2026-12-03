@@ -293,6 +293,9 @@ class GlossaryTests(unittest.TestCase):
             "alpha et faucheur": "alpha et faucheur",
             "Dionéa": "Maudite Herbe à poux",
             "Mojo Baba": "Herbe à poux",
+            "Humbaba": "Bonhomme Sept-Heures",
+            "Blizzarnia": "Reine des neiges",
+            "Octolacanthe": "Monstre du lac St-Jean",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
