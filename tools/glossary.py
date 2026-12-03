@@ -25,6 +25,11 @@ def compile_rules(document):
     for people in document.get("peoples", []):
         for form in people["forms"]:
             add(form["original"], form["localized"])
+    for character in document.get("characters", []):
+        if character.get("automatic", True):
+            add(character["original"], character["localized"], True)
+        for term in character.get("terms", []):
+            add(term["original"], term["localized"], term.get("proper", False))
     if not rules:
         raise ValueError("Glossaire vide")
     # Longer expressions take precedence. Match across ordinary spaces/newlines,

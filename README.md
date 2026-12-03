@@ -64,7 +64,11 @@ pas les BMG reconstruits ni les exports intégraux.
 
 ## Glossaire
 
-Le fichier `glossary/places.json` contient les conventions géographiques.
+Le fichier `glossary/places.json` contient les conventions géographiques, les peuples et les personnages.
+Les personnages sont répertoriés par nom anglais, nom français et nom localisé. Les entrées
+`automatic: false` nécessitent une adaptation manuelle en contexte (sauf leurs expressions
+explicites dans `terms`), afin de ne pas remplacer des mots ordinaires comme « loyal »,
+« prune », « lise » ou « yéti ». Les noms en attente d'attribution ne génèrent aucun remplacement.
 Prévisualiser sans écrire de fichiers :
 
 ```powershell

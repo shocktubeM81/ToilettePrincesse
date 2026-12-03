@@ -212,5 +212,27 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_characters(self):
+        for character in json.loads(GLOSSARY.read_text(encoding="utf-8"))["characters"]:
+            if character["automatic"]:
+                with self.subTest(name=character["original"]):
+                    self.assertEqual(substitute(character["original"], self.rules), character["localized"])
+        cases = {
+            "Midona et Moï": "Mélina et Roussel",
+            "Maire Bohdan": "Maire Bob",
+            "Princesse Machaon": "Princesse Agathe",
+            "Dr. Borville": "Dr. Boisvert",
+            "Matornia": "Yvette",
+            "une prune, un yéti, un ami loyal": "une prune, un yéti, un ami loyal",
+            "que je lise": "que je lise",
+            "un papillon Machaon": "un papillon Machaon",
+            "Baba et Baba Junior": "Baba et Baba Junior",
+            "Louise": "Louise",
+            "Gor Granit": "Gor Granit",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
