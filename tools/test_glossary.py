@@ -256,5 +256,17 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_ginette_gagnon(self):
+        cases = {
+            "Madame Irimpa": "Madame Ginette",
+            "Irimpa": "Ginette",
+            "Ganon et Ganondorf": "Gagnon et Gagnondorf",
+            "GANONDORF": "GAGNONDORF",
+            "Gagnon": "Gagnon",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()

@@ -805,6 +805,31 @@
       "original": "Epona",
       "localized": "Epona",
       "automatic": false
+    },
+    {
+      "english": "Madame Fanadi",
+      "original": "Irimpa",
+      "localized": "Ginette",
+      "automatic": true,
+      "terms": [
+        {
+          "original": "Madame Irimpa",
+          "localized": "Madame Ginette",
+          "proper": true
+        }
+      ]
+    },
+    {
+      "english": "Ganon",
+      "original": "Ganon",
+      "localized": "Gagnon",
+      "automatic": true
+    },
+    {
+      "english": "Ganondorf",
+      "original": "Ganondorf",
+      "localized": "Gagnondorf",
+      "automatic": true
     }
   ]
 }
