@@ -243,3 +243,6 @@ __marimo__/
 *.wia
 *.nkit
 /extracted/
+
+# Rapports locaux contenant les dialogues originaux
+preview*.txt

@@ -2,6 +2,8 @@
 import argparse
 import hashlib
 import json
+import re
+import sys
 from pathlib import Path
 
 from bmg import read_bmg, patch_bmg
@@ -100,6 +102,59 @@ def apply(use_glossary=False):
         dest.write_bytes(data)
         print(f"overlay/{relative.as_posix()} ({len(data)} octets)")
 
+def readable_text(text, preserve_lines=False):
+    """Vue de lecture seulement : les données BMG ne sont pas modifiées."""
+    def render(match):
+        token = match.group()
+        if token == "{{":
+            return "{"
+        if token == "}}":
+            return "}"
+        if token.startswith("{byte:"):
+            return "\ufffd"
+        # Séparateurs de pages observés dans les dialogues.
+        if token.startswith("{1a07000007"):
+            return "\n\n"
+        # Indications de boutons observées ; ne pas inventer leur identité.
+        if token in ("{1a05000010}", "{1a0500000f}"):
+            return "[bouton]"
+        return ""
+    text = re.sub(r"\{\{|\}\}|\{1a[0-9a-fA-F]*\}|\{byte:[0-9a-fA-F]{2}\}", render, text)
+    if preserve_lines:
+        return text.strip()
+    paragraphs = re.split(r"\n\s*\n", text)
+    return "\n\n".join(" ".join(p.split()) for p in paragraphs if p.strip())
+
+
+def preview_glossary(limit, output=None, readable=False, revised_only=False, preserve_lines=False):
+    from glossary import generate
+    total = shown = 0
+    lines = []
+    for name, _, changes in generate(inventory(), source):
+        total += len(changes)
+        for index, (old, new) in changes.items():
+            if shown >= limit:
+                continue
+            lines.append(f"{name} | index={index}")
+            if readable or revised_only:
+                if not revised_only:
+                    lines.extend(["AVANT", readable_text(old, preserve_lines), "", "APRÈS"])
+                lines.extend([readable_text(new, preserve_lines), "", "-" * 72, ""])
+            else:
+                lines.extend([f"  - {old!r}", f"  + {new!r}"])
+            shown += 1
+    summary = f"{total} message(s) concernés; {shown} affichés. Aucun BMG modifié."
+    lines.append(summary)
+    report = "\n".join(lines) + "\n"
+    if output:
+        Path(output).write_text(report, encoding="utf-8-sig")
+        print(f"Rapport : {output}\n{summary}")
+    else:
+        if hasattr(sys.stdout, "reconfigure") and not sys.stdout.isatty():
+            sys.stdout.reconfigure(encoding="utf-8")
+        print(report, end="")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -114,6 +169,10 @@ def main():
     apply_cmd.add_argument("--glossary", action="store_true", help="Appliquer également le glossaire")
     preview_cmd = sub.add_parser("preview-glossary")
     preview_cmd.add_argument("--limit", type=int, default=30)
+    preview_cmd.add_argument("--readable", action="store_true", help="Texte clair avant/après")
+    preview_cmd.add_argument("--revised-only", action="store_true", help="Seulement le texte adapté, sans codes")
+    preview_cmd.add_argument("--preserve-lines", action="store_true", help="Conserver les retours à la ligne du jeu en mode lisible")
+    preview_cmd.add_argument("--output", type=Path, help="Écrire directement un fichier UTF-8 avec BOM")
     args = parser.parse_args()
     try:
         if args.command == "find":
@@ -121,15 +180,7 @@ def main():
         elif args.command == "set":
             set_patch(args.file, args.index, args.text)
         elif args.command == "preview-glossary":
-            from glossary import generate
-            total = shown = 0
-            for name, _, changes in generate(inventory(), source):
-                total += len(changes)
-                for index, (old, new) in changes.items():
-                    if shown < args.limit:
-                        print(f"{name} | index={index}\n  - {old!r}\n  + {new!r}")
-                        shown += 1
-            print(f"{total} message(s) concernés; {shown} affichés. Aucun fichier modifié.")
+            preview_glossary(args.limit, args.output, args.readable, args.revised_only, args.preserve_lines)
         else:
             apply(args.glossary)
     except (OSError, ValueError, KeyError) as error:
