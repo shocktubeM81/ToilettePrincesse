@@ -306,5 +306,17 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_all_enemy_names(self):
+        for enemy in json.loads(GLOSSARY.read_text(encoding="utf-8"))["enemies"]:
+            if enemy["automatic"]:
+                with self.subTest(name=enemy["original"]):
+                    self.assertEqual(substitute(enemy["original"], self.rules), enemy["localized"])
+            for term in enemy.get("terms", []):
+                with self.subTest(term=term["original"]):
+                    self.assertEqual(substitute(term["original"], self.rules), term["localized"])
+        self.assertEqual(substitute("un sentiment d’effroi et un spectre de fréquences", self.rules), "un sentiment d’effroi et un spectre de fréquences")
+        self.assertEqual(substitute("Roi Bulblin et Bulblins", self.rules), "Chef des bums et Bums")
+        self.assertEqual(substitute("Chauve-souris", self.rules), "Chauve-souris")
+
 if __name__ == "__main__":
     unittest.main()

@@ -33,6 +33,8 @@ def compile_rules(document):
                 case_sensitive.add(character["original"].casefold())
         for term in character.get("terms", []):
             add(term["original"], term["localized"], term.get("proper", False))
+            if term.get("case_sensitive", False):
+                case_sensitive.add(term["original"].casefold())
     if not rules:
         raise ValueError("Glossaire vide")
     # Longer expressions take precedence. Match across ordinary spaces/newlines,
