@@ -496,6 +496,29 @@
           "localized": "dans la Forêt enchantée"
         }
       ]
+    },
+    {
+      "english": "Fishing Hole",
+      "original": "Paradis du Pêcheur",
+      "localized": "Pourvoirie du Lac Perdu",
+      "terms": [
+        {
+          "original": "le paradis du pêcheur",
+          "localized": "la Pourvoirie du Lac Perdu"
+        },
+        {
+          "original": "du paradis du pêcheur",
+          "localized": "de la Pourvoirie du Lac Perdu"
+        },
+        {
+          "original": "au paradis du pêcheur",
+          "localized": "à la Pourvoirie du Lac Perdu"
+        },
+        {
+          "original": "dans le paradis du pêcheur",
+          "localized": "dans la Pourvoirie du Lac Perdu"
+        }
+      ]
     }
   ],
   "peoples": [

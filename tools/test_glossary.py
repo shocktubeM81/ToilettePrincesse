@@ -329,6 +329,10 @@ class GlossaryTests(unittest.TestCase):
             "dans le sanctuaire de la forêt": "dans la Forêt enchantée",
             "Tour du Jugement": "Tour du Jugement",
             "Temple Sylvestre": "Temple Sylvestre",
+            "Paradis du Pêcheur": "Pourvoirie du Lac Perdu",
+            "au paradis du pêcheur": "à la Pourvoirie du Lac Perdu",
+            "du paradis du pêcheur": "de la Pourvoirie du Lac Perdu",
+            "dans le paradis du pêcheur": "dans la Pourvoirie du Lac Perdu",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
