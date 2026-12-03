@@ -429,6 +429,73 @@
           "proper": true
         }
       ]
+    },
+    {
+      "english": "Cave of Ordeals",
+      "original": "Caverne de l'Ordalie",
+      "localized": "Trou du Yable",
+      "terms": [
+        {
+          "original": "Caverne de l’Ordalie",
+          "localized": "Trou du Yable",
+          "proper": true
+        },
+        {
+          "original": "la caverne de l'Ordalie",
+          "localized": "le Trou du Yable"
+        },
+        {
+          "original": "de la caverne de l'Ordalie",
+          "localized": "du Trou du Yable"
+        },
+        {
+          "original": "à la caverne de l'Ordalie",
+          "localized": "au Trou du Yable"
+        },
+        {
+          "original": "dans la caverne de l'Ordalie",
+          "localized": "dans le Trou du Yable"
+        },
+        {
+          "original": "la caverne de l’Ordalie",
+          "localized": "le Trou du Yable"
+        },
+        {
+          "original": "de la caverne de l’Ordalie",
+          "localized": "du Trou du Yable"
+        },
+        {
+          "original": "à la caverne de l’Ordalie",
+          "localized": "au Trou du Yable"
+        },
+        {
+          "original": "dans la caverne de l’Ordalie",
+          "localized": "dans le Trou du Yable"
+        }
+      ]
+    },
+    {
+      "english": "Sacred Grove",
+      "original": "Sanctuaire de la Forêt",
+      "localized": "Forêt enchantée",
+      "terms": [
+        {
+          "original": "le sanctuaire de la forêt",
+          "localized": "la Forêt enchantée"
+        },
+        {
+          "original": "du sanctuaire de la forêt",
+          "localized": "de la Forêt enchantée"
+        },
+        {
+          "original": "au sanctuaire de la forêt",
+          "localized": "à la Forêt enchantée"
+        },
+        {
+          "original": "dans le sanctuaire de la forêt",
+          "localized": "dans la Forêt enchantée"
+        }
+      ]
     }
   ],
   "peoples": [

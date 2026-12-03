@@ -318,5 +318,21 @@ class GlossaryTests(unittest.TestCase):
         self.assertEqual(substitute("Roi Bulblin et Bulblins", self.rules), "Chef des bums et Bums")
         self.assertEqual(substitute("Chauve-souris", self.rules), "Chauve-souris")
 
+    def test_dungeon_names(self):
+        cases = {
+            "Caverne de l'Ordalie": "Trou du Yable",
+            "Caverne de l’Ordalie": "Trou du Yable",
+            "dans la caverne de l'Ordalie": "dans le Trou du Yable",
+            "à la caverne de l’Ordalie": "au Trou du Yable",
+            "Sanctuaire de la Forêt": "Forêt enchantée",
+            "du sanctuaire de la forêt": "de la Forêt enchantée",
+            "dans le sanctuaire de la forêt": "dans la Forêt enchantée",
+            "Tour du Jugement": "Tour du Jugement",
+            "Temple Sylvestre": "Temple Sylvestre",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
