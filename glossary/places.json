@@ -1894,6 +1894,448 @@
       "automatic": true,
       "proper": false,
       "terms": []
+    },
+    {
+      "english": "Rupee",
+      "original": "Rubis",
+      "localized": "Piastre",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "un rubis",
+          "localized": "une piastre"
+        },
+        {
+          "original": "le rubis",
+          "localized": "la piastre"
+        },
+        {
+          "original": "ce rubis",
+          "localized": "cette piastre"
+        },
+        {
+          "original": "du rubis",
+          "localized": "de la piastre"
+        },
+        {
+          "original": "rubis vert",
+          "localized": "piastre verte"
+        },
+        {
+          "original": "rubis bleu",
+          "localized": "piastre bleue"
+        },
+        {
+          "original": "rubis rouge",
+          "localized": "piastre rouge"
+        },
+        {
+          "original": "rubis jaune",
+          "localized": "piastre jaune"
+        },
+        {
+          "original": "rubis violet",
+          "localized": "piastre violette"
+        },
+        {
+          "original": "rubis orange",
+          "localized": "piastre orange"
+        },
+        {
+          "original": "rubis argenté",
+          "localized": "piastre argentée"
+        },
+        {
+          "original": "des rubis",
+          "localized": "des piastres"
+        },
+        {
+          "original": "les rubis",
+          "localized": "les piastres"
+        },
+        {
+          "original": "2 rubis",
+          "localized": "2 piastres"
+        },
+        {
+          "original": "3 rubis",
+          "localized": "3 piastres"
+        },
+        {
+          "original": "4 rubis",
+          "localized": "4 piastres"
+        },
+        {
+          "original": "5 rubis",
+          "localized": "5 piastres"
+        },
+        {
+          "original": "6 rubis",
+          "localized": "6 piastres"
+        },
+        {
+          "original": "7 rubis",
+          "localized": "7 piastres"
+        },
+        {
+          "original": "8 rubis",
+          "localized": "8 piastres"
+        },
+        {
+          "original": "9 rubis",
+          "localized": "9 piastres"
+        },
+        {
+          "original": "10 rubis",
+          "localized": "10 piastres"
+        },
+        {
+          "original": "10 rubis",
+          "localized": "10 piastres"
+        },
+        {
+          "original": "20 rubis",
+          "localized": "20 piastres"
+        },
+        {
+          "original": "30 rubis",
+          "localized": "30 piastres"
+        },
+        {
+          "original": "50 rubis",
+          "localized": "50 piastres"
+        },
+        {
+          "original": "100 rubis",
+          "localized": "100 piastres"
+        },
+        {
+          "original": "200 rubis",
+          "localized": "200 piastres"
+        },
+        {
+          "original": "300 rubis",
+          "localized": "300 piastres"
+        },
+        {
+          "original": "500 rubis",
+          "localized": "500 piastres"
+        },
+        {
+          "original": "600 rubis",
+          "localized": "600 piastres"
+        },
+        {
+          "original": "1000 rubis",
+          "localized": "1000 piastres"
+        },
+        {
+          "original": "1 rubis",
+          "localized": "1 piastre"
+        },
+        {
+          "original": "un rubis vert",
+          "localized": "une piastre verte"
+        }
+      ]
+    },
+    {
+      "english": "Red Potion",
+      "original": "Potion rouge",
+      "localized": "Sirop rouge",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "une potion rouge",
+          "localized": "un sirop rouge"
+        },
+        {
+          "original": "la potion rouge",
+          "localized": "le sirop rouge"
+        },
+        {
+          "original": "de la potion rouge",
+          "localized": "du sirop rouge"
+        },
+        {
+          "original": "cette potion rouge",
+          "localized": "ce sirop rouge"
+        },
+        {
+          "original": "potions rouges",
+          "localized": "sirops rouges"
+        }
+      ]
+    },
+    {
+      "english": "Blue Potion",
+      "original": "Potion bleue",
+      "localized": "Sirop bleu",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "une potion bleue",
+          "localized": "un sirop bleu"
+        },
+        {
+          "original": "la potion bleue",
+          "localized": "le sirop bleu"
+        },
+        {
+          "original": "de la potion bleue",
+          "localized": "du sirop bleu"
+        },
+        {
+          "original": "cette potion bleue",
+          "localized": "ce sirop bleu"
+        },
+        {
+          "original": "potions bleues",
+          "localized": "sirops bleus"
+        }
+      ]
+    },
+    {
+      "english": "Bee Larva",
+      "original": "Larve d'abeille",
+      "localized": "Ver blanc",
+      "automatic": false,
+      "proper": false,
+      "note": "Appellation française à confirmer dans les BMG avant activation.",
+      "terms": []
+    },
+    {
+      "english": "Worm",
+      "original": "Ver de terre",
+      "localized": "Ver de terre",
+      "automatic": false,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Lantern Oil",
+      "original": "Huile de lanterne",
+      "localized": "Huile à fanale",
+      "automatic": true,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Chu Jelly",
+      "original": "Gelée de Blob",
+      "localized": "Sloche",
+      "automatic": false,
+      "proper": false,
+      "note": "Appellation française à confirmer dans les BMG avant activation.",
+      "terms": []
+    },
+    {
+      "english": "Empty Bottle",
+      "original": "Bouteille vide",
+      "localized": "Bouteille vide",
+      "automatic": false,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Wallet",
+      "original": "Bourse",
+      "localized": "Porte-piasses",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "une bourse",
+          "localized": "un porte-piasses"
+        },
+        {
+          "original": "la bourse",
+          "localized": "le porte-piasses"
+        },
+        {
+          "original": "de la bourse",
+          "localized": "du porte-piasses"
+        }
+      ]
+    },
+    {
+      "english": "Quiver",
+      "original": "Carquois",
+      "localized": "Carquois",
+      "automatic": false,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Water Bomb",
+      "original": "Bombe aquatique",
+      "localized": "Torpille",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "bombes aquatiques",
+          "localized": "torpilles"
+        }
+      ]
+    },
+    {
+      "english": "Bombling",
+      "original": "Bombinsecte",
+      "localized": "Bebitte explosive",
+      "automatic": false,
+      "proper": false,
+      "note": "Appellation française à confirmer dans les BMG avant activation.",
+      "terms": []
+    },
+    {
+      "english": "Hot Spring Water",
+      "original": "Eau thermale",
+      "localized": "Eau de spa",
+      "automatic": true,
+      "proper": false,
+      "terms": []
+    },
+    {
+      "english": "Fused Shadow",
+      "original": "Cristal d'ombre",
+      "localized": "Masque du Yable",
+      "automatic": false,
+      "proper": false,
+      "note": "Appellation française à confirmer dans les BMG avant activation.",
+      "terms": []
+    },
+    {
+      "english": "Mirror of Twilight",
+      "original": "Miroir des Ombres",
+      "localized": "Miroir de l'Autre Bord",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "Miroir du Crépuscule",
+          "localized": "Miroir de l'Autre Bord"
+        }
+      ]
+    },
+    {
+      "english": "Shadow Crystal",
+      "original": "Cristal noir",
+      "localized": "Roche du Yable",
+      "automatic": false,
+      "proper": false,
+      "note": "Appellation française à confirmer dans les BMG avant activation.",
+      "terms": []
+    },
+    {
+      "english": "Tears of Light",
+      "original": "Perle de lumière",
+      "localized": "Goutte de lumière",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "perles de lumière",
+          "localized": "gouttes de lumière"
+        }
+      ]
+    },
+    {
+      "english": "Piece of Heart",
+      "original": "Fragment de cœur",
+      "localized": "Morceau de cœur",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "fragments de cœur",
+          "localized": "morceaux de cœur"
+        },
+        {
+          "original": "fragment de coeur",
+          "localized": "morceau de coeur"
+        },
+        {
+          "original": "fragments de coeur",
+          "localized": "morceaux de coeur"
+        }
+      ]
+    },
+    {
+      "english": "Heart Container",
+      "original": "Réceptacle de cœur",
+      "localized": "Gros cœur",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "réceptacles de cœur",
+          "localized": "gros cœurs"
+        },
+        {
+          "original": "réceptacle de coeur",
+          "localized": "gros coeur"
+        }
+      ]
+    },
+    {
+      "english": "Golden Bugs",
+      "original": "Insecte doré",
+      "localized": "Bebitte en or",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "insectes dorés",
+          "localized": "bebittes en or"
+        },
+        {
+          "original": "un insecte doré",
+          "localized": "une bebitte en or"
+        },
+        {
+          "original": "l'insecte doré",
+          "localized": "la bebitte en or"
+        },
+        {
+          "original": "l’insecte doré",
+          "localized": "la bebitte en or"
+        }
+      ]
+    },
+    {
+      "english": "Poe Soul",
+      "original": "Âme de spectre",
+      "localized": "Âme de revenant",
+      "automatic": true,
+      "proper": false,
+      "terms": [
+        {
+          "original": "âmes de spectre",
+          "localized": "âmes de revenant"
+        }
+      ]
+    },
+    {
+      "english": "Horse Grass",
+      "original": "Herbe à cheval",
+      "localized": "Herbe à joual",
+      "automatic": false,
+      "proper": false,
+      "note": "Appellation française à confirmer dans les BMG avant activation.",
+      "terms": []
+    },
+    {
+      "english": "Hawk Grass",
+      "original": "Herbe à faucon",
+      "localized": "Herbe à faucon",
+      "automatic": false,
+      "proper": false,
+      "note": "Appellation française à confirmer dans les BMG avant activation.",
+      "terms": []
     }
   ]
 }

@@ -362,6 +362,8 @@ class GlossaryTests(unittest.TestCase):
 
     def test_item_names(self):
         for item in json.loads(GLOSSARY.read_text(encoding="utf-8"))["items"]:
+            if not item.get("automatic", True) and item["original"] != item["localized"]:
+                continue
             with self.subTest(name=item["original"]):
                 self.assertEqual(substitute(item["original"], self.rules), item["localized"])
         cases = {
@@ -373,6 +375,22 @@ class GlossaryTests(unittest.TestCase):
             "Lien de l’Amitié": "Sifflet à joual",
             "Épée de Toal": "Épée de St-Lin",
             "un bout de bois": "un bout de bois",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
+    def test_consumables_and_quest_items(self):
+        cases = {
+            "rubis vert": "piastre verte",
+            "20 rubis": "20 piastres",
+            "une potion bleue": "un sirop bleu",
+            "une bourse": "un porte-piasses",
+            "bombes aquatiques": "torpilles",
+            "insectes dorés": "bebittes en or",
+            "perles de lumière": "gouttes de lumière",
+            "âme de Spectre": "âme de revenant",
+            "Miroir du Crépuscule": "Miroir de l'Autre Bord",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
