@@ -892,5 +892,48 @@
       "localized": "Roch Lépine",
       "automatic": true
     }
+  ],
+  "enemies": [
+    {
+      "english": "Ook",
+      "original": "Alpha",
+      "localized": "Face de pet",
+      "automatic": true,
+      "case_sensitive": true
+    },
+    {
+      "english": "King Bulblin",
+      "original": "Roi Bulblin",
+      "localized": "Chef des bums",
+      "automatic": true
+    },
+    {
+      "english": "Dangoro",
+      "original": "Dangoross",
+      "localized": "Roch Balboa",
+      "automatic": true
+    },
+    {
+      "english": "Deku Toad",
+      "original": "Crapaud Mojo",
+      "localized": "Gros Ouaouaron",
+      "automatic": true
+    },
+    {
+      "english": "Death Sword",
+      "original": "Faucheur",
+      "localized": "Le yable",
+      "automatic": true,
+      "case_sensitive": true
+    }
+  ],
+  "enemy_names_pending_assignment": [
+    {
+      "localized": "Herbe à poux",
+      "candidates": [
+        "Diababa",
+        "Deku Baba"
+      ]
+    }
   ]
 }

@@ -26,7 +26,7 @@ def compile_rules(document):
     for people in document.get("peoples", []):
         for form in people["forms"]:
             add(form["original"], form["localized"])
-    for character in document.get("characters", []):
+    for character in document.get("characters", []) + document.get("enemies", []):
         if character.get("automatic", True):
             add(character["original"], character["localized"], True)
             if character.get("case_sensitive", False):

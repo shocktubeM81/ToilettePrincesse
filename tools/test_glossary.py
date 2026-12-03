@@ -283,5 +283,20 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_enemy_names(self):
+        cases = {
+            "Alpha": "Face de pet",
+            "Roi Bulblin": "Chef des bums",
+            "Dangoross": "Roch Balboa",
+            "Crapaud Mojo": "Gros Ouaouaron",
+            "Faucheur": "Le yable",
+            "alpha et faucheur": "alpha et faucheur",
+            "Dionéa": "Dionéa",
+            "Mojo Baba": "Mojo Baba",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
 if __name__ == "__main__":
     unittest.main()
