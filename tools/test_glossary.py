@@ -232,7 +232,7 @@ class GlossaryTests(unittest.TestCase):
             "Gor Granit": "Roch Aumont",
             "Gor Cobalt": "Roch Lamothe",
             "Gor Syéni": "Roch Émile",
-            "Gor Liggs": "Gor Liggs",
+            "Gor Liggs": "Roch Lépine",
             "Morrock": "Roch Hercules",
         }
         for old, expected in cases.items():
@@ -276,8 +276,8 @@ class GlossaryTests(unittest.TestCase):
             "Morock": "Roch Hercules",
             "Morrock": "Roch Hercules",
             "Louda et Kikolou": "Délima et Séraphin",
-            "Chudley": "Chudley",
-            "Gor Liggs": "Gor Liggs",
+            "Chudley": "Charles",
+            "Gor Liggs": "Roch Lépine",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):

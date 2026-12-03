@@ -879,6 +879,18 @@
       "original": "Kikolou",
       "localized": "Séraphin",
       "automatic": true
+    },
+    {
+      "english": "Chudley",
+      "original": "Chudley",
+      "localized": "Charles",
+      "automatic": true
+    },
+    {
+      "english": "Gor Liggs",
+      "original": "Gor Liggs",
+      "localized": "Roch Lépine",
+      "automatic": true
     }
   ]
 }
