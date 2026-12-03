@@ -332,11 +332,27 @@
         },
         {
           "original": "Ruines des Pics Blancs",
-          "localized": "Ruines des Appalaches"
+          "localized": "Chalet des Appalaches"
         },
         {
           "original": "Montagnes des Pics Blancs",
           "localized": "Montagnes appalachiennes"
+        },
+        {
+          "original": "les ruines des Pics Blancs",
+          "localized": "le Chalet des Appalaches"
+        },
+        {
+          "original": "des ruines des Pics Blancs",
+          "localized": "du Chalet des Appalaches"
+        },
+        {
+          "original": "aux ruines des Pics Blancs",
+          "localized": "au Chalet des Appalaches"
+        },
+        {
+          "original": "dans les ruines des Pics Blancs",
+          "localized": "dans le Chalet des Appalaches"
         }
       ]
     },
@@ -542,6 +558,46 @@
           "localized": "dans la Cabane dans les arbres"
         }
       ]
+    },
+    {
+      "english": "Goron Mines",
+      "original": "Mine Goron",
+      "localized": "Mine Noranda",
+      "terms": [
+        {
+          "original": "Mines Goron",
+          "localized": "Mine Noranda"
+        },
+        {
+          "original": "Mines des Gorons",
+          "localized": "Mine Noranda"
+        },
+        {
+          "original": "Mine des Gorons",
+          "localized": "Mine Noranda"
+        },
+        {
+          "original": "les mines Goron",
+          "localized": "la Mine Noranda"
+        },
+        {
+          "original": "des mines Goron",
+          "localized": "de la Mine Noranda"
+        },
+        {
+          "original": "aux mines Goron",
+          "localized": "à la Mine Noranda"
+        },
+        {
+          "original": "dans les mines Goron",
+          "localized": "dans la Mine Noranda"
+        }
+      ]
+    },
+    {
+      "english": "Palace of Twilight",
+      "original": "Palais du Crépuscule",
+      "localized": "Palais de l'Autre Bord"
     }
   ],
   "peoples": [

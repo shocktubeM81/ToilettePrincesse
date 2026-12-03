@@ -132,10 +132,16 @@ class GlossaryTests(unittest.TestCase):
             "dans les Pics Blancs": "dans les Appalaches",
             "aux Pics Blancs": "aux Appalaches",
             "Sommet des Pics Blancs": "Sommet des Appalaches",
-            "Ruines des Pics Blancs": "Ruines des Appalaches",
+            "Ruines des Pics Blancs": "Chalet des Appalaches",
+            "aux ruines des Pics Blancs": "au Chalet des Appalaches",
+            "dans les ruines des Pics Blancs": "dans le Chalet des Appalaches",
             "Montagnes des Pics Blancs": "Montagnes appalachiennes",
             "PICS BLANCS": "APPALACHES",
             "Tour du Jugement": "Tour du Jugement",
+            "Mine Goron": "Mine Noranda",
+            "Mines Goron": "Mine Noranda",
+            "aux mines Goron": "à la Mine Noranda",
+            "Palais du Crépuscule": "Palais de l'Autre Bord",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):
