@@ -296,6 +296,11 @@ class GlossaryTests(unittest.TestCase):
             "Humbaba": "Bonhomme Sept-Heures",
             "Blizzarnia": "Reine des neiges",
             "Octolacanthe": "Monstre du lac St-Jean",
+            "Skull Kid": "Ti-Coune",
+            "Golgohma": "Grosse Bebitte",
+            "Aéralfos": "Couleuvre Volante",
+            "Xanto spectral": "Jean-Fantôme",
+            "Xanto Spectral et Xanto": "Jean-Fantôme et Jean",
         }
         for old, expected in cases.items():
             with self.subTest(old=old):

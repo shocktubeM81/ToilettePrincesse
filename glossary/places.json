@@ -955,6 +955,30 @@
       "original": "Octolacanthe",
       "localized": "Monstre du lac St-Jean",
       "automatic": true
+    },
+    {
+      "english": "Skull Kid",
+      "original": "Skull Kid",
+      "localized": "Ti-Coune",
+      "automatic": true
+    },
+    {
+      "english": "Armogohma",
+      "original": "Golgohma",
+      "localized": "Grosse Bebitte",
+      "automatic": true
+    },
+    {
+      "english": "Aeralfos",
+      "original": "Aéralfos",
+      "localized": "Couleuvre Volante",
+      "automatic": true
+    },
+    {
+      "english": "Phantom Zant",
+      "original": "Xanto spectral",
+      "localized": "Jean-Fantôme",
+      "automatic": true
     }
   ]
 }
