@@ -2257,5 +2257,43 @@
     "automatic": false,
     "proper": false,
     "terms": []
+  },
+  {
+    "original": "Fretin",
+    "localized": "P'tit poisson",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "fretins",
+        "localized": "p'tits poissons",
+        "proper": false
+      },
+      {
+        "original": "du fretin",
+        "localized": "du p'tit poisson",
+        "proper": false
+      },
+      {
+        "original": "des fretins",
+        "localized": "des p'tits poissons",
+        "proper": false
+      },
+      {
+        "original": "les fretins",
+        "localized": "les p'tits poissons",
+        "proper": false
+      },
+      {
+        "original": "Du fretin que l'on trouve partout.",
+        "localized": "Un p'tit poisson ben commun.",
+        "proper": false
+      },
+      {
+        "original": "Du fretin que l’on trouve partout.",
+        "localized": "Un p'tit poisson ben commun.",
+        "proper": false
+      }
+    ]
   }
 ]

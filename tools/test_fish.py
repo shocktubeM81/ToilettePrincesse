@@ -63,6 +63,12 @@ class FishingTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_fretin(self):
+        self.assertEqual(substitute("Du fretin que l'on trouve partout.", self.rules),
+                         "Un p'tit poisson ben commun.")
+        self.assertEqual(substitute("FRETIN", self.rules), "P'TIT POISSON")
+        self.assertEqual(substitute("des fretins", self.rules), "des p'tits poissons")
+
     def test_unique_ownership(self):
         groups = rule_groups(self.document)
         self.assertEqual(groups["silure de toal"], {("peche", "Silure de Toal", "Barbotte de St-Lin")})
