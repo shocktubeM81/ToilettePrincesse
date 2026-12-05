@@ -170,14 +170,6 @@
     ]
   },
   {
-    "english": "Fishing Rod",
-    "original": "Canne à pêche",
-    "localized": "Canne à pêche",
-    "automatic": false,
-    "proper": false,
-    "terms": []
-  },
-  {
     "english": "Iron Boots",
     "original": "Bottes de fer",
     "localized": "Bottes à cap",
@@ -1809,23 +1801,6 @@
         "localized": "sirops bleus"
       }
     ]
-  },
-  {
-    "english": "Bee Larva",
-    "original": "Larve d'abeille",
-    "localized": "Ver blanc",
-    "automatic": false,
-    "proper": false,
-    "note": "Appellation française à confirmer dans les BMG avant activation.",
-    "terms": []
-  },
-  {
-    "english": "Worm",
-    "original": "Ver de terre",
-    "localized": "Ver de terre",
-    "automatic": false,
-    "proper": false,
-    "terms": []
   },
   {
     "english": "Lantern Oil",

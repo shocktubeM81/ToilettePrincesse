@@ -64,7 +64,7 @@ pas les BMG reconstruits ni les exports intégraux.
 
 ## Glossaire
 
-Le glossaire est réparti en huit fichiers JSON, chacun contenant une liste d’entrées :
+Le glossaire est réparti en neuf fichiers JSON, chacun contenant une liste d’entrées :
 
 - `glossary/places.json` : lieux et gentilés.
 - `glossary/peoples.json` : peuples et espèces.
@@ -74,6 +74,7 @@ Le glossaire est réparti en huit fichiers JSON, chacun contenant une liste d’
 - `glossary/expressions.json` : expressions et tournures québécoises.
 - `glossary/vocabulary.json` : vocabulaire courant et variantes grammaticales.
 - `glossary/syntax.json` : contractions, négations, pronoms et interjections.
+- `glossary/fish.json` : poissons, appâts, matériel et termes de pêche.
 
 Les outils chargent automatiquement toutes ces catégories.
 Les personnages sont répertoriés par nom anglais, nom français et nom localisé. Les entrées

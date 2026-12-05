@@ -7,7 +7,7 @@ from bmg import read_bmg
 
 ROOT = Path(__file__).resolve().parents[1]
 GLOSSARY_DIR = ROOT / "glossary"
-GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions", "vocabulary", "syntax")
+GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions", "vocabulary", "syntax", "fish")
 LINGUISTIC_SECTIONS = ("expressions", "vocabulary", "syntax")
 
 
@@ -66,7 +66,7 @@ def compile_rules(document, *, protect_context=True):
     for people in document.get("peoples", []):
         for form in people["forms"]:
             add(form["original"], form["localized"])
-    for character in document.get("characters", []) + document.get("enemies", []) + document.get("items", []):
+    for character in document.get("characters", []) + document.get("enemies", []) + document.get("items", []) + document.get("fish", []):
         if character.get("automatic", True):
             add(character["original"], character["localized"], character.get("proper", True))
             if character.get("case_sensitive", False):
@@ -129,7 +129,7 @@ def rule_groups(document):
     for section, category in (("characters", "personnages"),
                               ("enemies", "monstres"), ("items", "objets"),
                               ("expressions", "expressions"), ("vocabulary", "vocabulaire"),
-                              ("syntax", "syntaxe")):
+                              ("syntax", "syntaxe"), ("fish", "peche")):
         for entry in document.get(section, []):
             register(category, entry, [entry["original"],
                 *(term["original"] for term in entry.get("terms", []))])
