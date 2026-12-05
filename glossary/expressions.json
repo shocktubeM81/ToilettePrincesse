@@ -173,5 +173,220 @@
       }
     ],
     "note": "Vérifier si l'expression est une invocation ou une interjection."
+  },
+  {
+    "original": "Pas du tout",
+    "localized": "Pantoute",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Vérifier la place de la négation : pantoute se place souvent après le verbe ou le complément."
+  },
+  {
+    "original": "Maintenant",
+    "localized": "À c't'heure",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Vérifier la valeur temporelle et le registre."
+  },
+  {
+    "original": "En avoir assez",
+    "localized": "Être tanné",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Accorder tanné avec le sujet (tannée, tannés, tannées) lors de la révision manuelle."
+  },
+  {
+    "original": "Avoir du mal",
+    "localized": "Avoir de la misère",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "J'ai du mal",
+        "localized": "J'ai de la misère",
+        "proper": false
+      },
+      {
+        "original": "Tu as du mal",
+        "localized": "Tu as de la misère",
+        "proper": false
+      },
+      {
+        "original": "Il a du mal",
+        "localized": "Il a de la misère",
+        "proper": false
+      },
+      {
+        "original": "Elle a du mal",
+        "localized": "Elle a de la misère",
+        "proper": false
+      },
+      {
+        "original": "On a du mal",
+        "localized": "On a de la misère",
+        "proper": false
+      },
+      {
+        "original": "Nous avons du mal",
+        "localized": "Nous avons de la misère",
+        "proper": false
+      },
+      {
+        "original": "Vous avez du mal",
+        "localized": "Vous avez de la misère",
+        "proper": false
+      },
+      {
+        "original": "Ils ont du mal",
+        "localized": "Ils ont de la misère",
+        "proper": false
+      },
+      {
+        "original": "Elles ont du mal",
+        "localized": "Elles ont de la misère",
+        "proper": false
+      },
+      {
+        "original": "J’ai du mal",
+        "localized": "J'ai de la misère",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le sens, notamment en présence d'un complément."
+  },
+  {
+    "original": "C'est dommage",
+    "localized": "C'est de valeur",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "C’est dommage",
+        "localized": "C'est de valeur",
+        "proper": false
+      }
+    ],
+    "note": "Expression familière ; vérifier le contexte."
+  },
+  {
+    "original": "Pas mal",
+    "localized": "Pas pire",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Peut désigner une quantité importante plutôt qu'une appréciation."
+  },
+  {
+    "original": "Tout de suite",
+    "localized": "Drette là",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Peut désigner l'immédiateté ou une succession temporelle."
+  },
+  {
+    "original": "Bien sûr",
+    "localized": "Ben oui",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Vérifier la fonction affirmative et le ton."
+  },
+  {
+    "original": "Peut-être",
+    "localized": "P't'être",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Registre populaire ; vérifier les constructions avec inversion."
+  },
+  {
+    "original": "Ne t'inquiète pas",
+    "localized": "Inquiète-toi pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ne t’inquiète pas",
+        "localized": "Inquiète-toi pas",
+        "proper": false
+      }
+    ],
+    "note": "Impératif négatif familier à la deuxième personne du singulier."
+  },
+  {
+    "original": "Laisse tomber",
+    "localized": "Laisse faire",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Peut désigner une action physique ou un abandon."
+  },
+  {
+    "original": "Ça m'énerve",
+    "localized": "Ça m'énarve",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ça m’énerve",
+        "localized": "Ça m'énarve",
+        "proper": false
+      }
+    ],
+    "note": "Registre populaire ; vérifier le personnage."
+  },
+  {
+    "original": "Quoi de neuf ?",
+    "localized": "Quoi de bon?",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Quoi de neuf?",
+        "localized": "Quoi de bon?",
+        "proper": false
+      }
+    ],
+    "note": "Salutation familière ; vérifier si la question vise des nouvelles précises."
+  },
+  {
+    "original": "Tu as raison",
+    "localized": "T'as raison",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction familière sans changement de sens."
+  },
+  {
+    "original": "Je suis désolé",
+    "localized": "J'suis désolé",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Je suis désolée",
+        "localized": "J'suis désolée",
+        "proper": false
+      }
+    ],
+    "note": "Contraction familière ; conserver l'accord avec le locuteur."
+  },
+  {
+    "original": "Ça alors !",
+    "localized": "Ben voyons!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ça alors!",
+        "localized": "Ben voyons!",
+        "proper": false
+      }
+    ],
+    "note": "Interjection ; vérifier si elle exprime la surprise ou l'incrédulité."
   }
 ]
