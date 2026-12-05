@@ -1990,6 +1990,10 @@
       {
         "original": "l’insecte doré",
         "localized": "la bebitte en or"
+      },
+      {
+        "original": "cet insecte doré",
+        "localized": "cette bebitte en or"
       }
     ]
   },

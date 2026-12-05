@@ -49,6 +49,11 @@
         "original": "sur l’{1a06ff000001}écran de quête",
         "localized": "dans le menu {1a06ff000001}Aventure",
         "proper": false
+      },
+      {
+        "original": "Ecran de quête",
+        "localized": "Aventure",
+        "proper": false
       }
     ]
   },

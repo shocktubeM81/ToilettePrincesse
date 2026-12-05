@@ -1,14 +1,31 @@
 # ToilettePrincesse
 
+Correctifs et procédure du prochain essai : [v0.1.0-alpha.2](docs/alpha-2.md).
+
 Un projet de localisation en français québécois de Twilight Princess pour Dusklight. La même maudite belle aventure, mais avec du monde qui jase comme chez nous.
+
+## Ce que vous téléchargez
+
+**Ce dépôt et ses releases fournissent les outils et les instructions pour générer le mod. Ils ne fournissent pas un mod prêt à importer dans Dusklight.**
+
+Vous devez disposer de votre propre copie du jeu, en extraire les ressources françaises, puis exécuter les outils du projet. Ils appliquent les adaptations et produisent localement le fichier `dist/ToilettePrincesse.dusk`, que vous pouvez ensuite importer dans Dusklight.
+
+| Élément | Utilisation |
+|---|---|
+| Dépôt GitHub ou archive source d’une release | Scripts Python, glossaire et adaptations originales pour générer le mod. |
+| `dist/ToilettePrincesse.dusk` généré sur votre ordinateur | Mod à importer dans Dusklight pour jouer avec l’adaptation. |
+
+Les ressources originales du jeu ne sont pas fournies. Les BMG reconstruits et le `.dusk` qui les contient doivent rester locaux et ne doivent pas être joints aux releases publiques.
+
+Une release marquée **Pre-release** identifie une version préliminaire des outils et des adaptations. Elle ne signifie pas que le mod est approuvé ou directement disponible dans le catalogue de Dusklight.
 
 ## État du projet
 
-Prototype de mod constitué uniquement de ressources (asset-only). Aucun C++, CMake ni DLL. Les dix BMG français ont été exportés localement. La reconstruction des BMG et le chargement des overlays restent à valider en jeu.
+L’adaptation est expérimentale et incomplète. Le mod généré remplace des ressources de texte ; il ne nécessite aucune compilation C++ ni DLL. Les corrections préparées pour le deuxième essai doivent encore être vérifiées en jeu.
 
 ## Phase d'essai alpha
 
-Objectif : première préversion jouable `v0.1.0-alpha.1`. Voir le [plan d'essai](docs/alpha-1.md) et le [suivi GitHub #1](https://github.com/shocktubeM81/ToilettePrincesse/issues/1). La traduction est expérimentale et incomplète ; la publication dépend des résultats en jeu.
+Essai en cours de préparation : `v0.1.0-alpha.2`. Voir le [plan d’essai alpha 2](docs/alpha-2.md) et le [suivi GitHub #1](https://github.com/shocktubeM81/ToilettePrincesse/issues/1).
 
 ## Organisation
 
@@ -18,21 +35,81 @@ Objectif : première préversion jouable `v0.1.0-alpha.1`. Voir le [plan d'essai
 - `overlay/` : fichiers de remplacement générés localement, ignorés par Git.
 - `dist/` : paquets générés localement, ignorés par Git.
 
-## Premier test sous Windows
+## Générer le mod sous Windows
 
-Python 3.9 ou plus récent suffit pour empaqueter le mod.
+### 1. Préparer les outils et les ressources
+
+- Télécharger et décompresser le code source de la version souhaitée, ou cloner le dépôt.
+- Installer Python 3.9 ou plus récent et Git, requis pour installer la dépendance déclarée dans `requirements.txt`.
+- Disposer de Dusklight et des ressources françaises extraites de sa propre copie du jeu, par exemple avec Dolphin.
+- Placer les archives `bmgres*.arc` sous `original/res/Msgfr/`, en conservant leur arborescence.
+
+Ouvrir PowerShell à la racine de cette copie du dépôt, à côté du README, puis installer les dépendances :
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+### 2. Extraire les ressources et générer les adaptations
+
+```powershell
+python tools/extract.py
+python tools/export.py
+python tools/test_bmg.py
+python tools/patch.py apply --glossary
+```
+
+Arrêter la procédure et examiner le message si une commande échoue. Les adaptations ciblées et les autorisations d’interface vérifient les empreintes des BMG : des ressources différentes de celles attendues peuvent empêcher la génération.
+
+### 3. Construire le paquet
+
+Seulement si les étapes précédentes réussissent :
+
+```powershell
+python tools/build.py
+python -m zipfile -t dist/ToilettePrincesse.dusk
+```
+
+Le résultat est `dist/ToilettePrincesse.dusk`. Les ressources originales restent intactes ; les fichiers de remplacement sont générés dans `overlay/`.
+
+### 4. Installer et tester dans Dusklight
+
+Fermer le jeu et Dusklight. Importer le nouveau `.dusk` dans Dusklight, ou le copier dans `%APPDATA%\TwilitRealm\Dusklight\mods`. Remplacer l’ancienne copie du mod ou la déplacer hors du dossier des mods. Relancer Dusklight, activer ToilettePrincesse et vérifier la version affichée.
+
+Utiliser une sauvegarde de test ou conserver une copie de secours. Suivre le [plan alpha 2](docs/alpha-2.md) pour vérifier les corrections, les textes et la sauvegarde/rechargement.
+
+### Mettre à jour le mod depuis une copie locale
+
+Une copie locale du dépôt peut générer le mod dès qu’elle contient les ressources de votre propre jeu. Git synchronise le code, le glossaire et les adaptations ; il ne récupère pas les ressources du jeu ni les fichiers générés dans `extracted/`, `overlay/` ou `dist/`. **Un pull ne met pas à jour le mod déjà installé dans Dusklight.**
+
+Dans GitHub Desktop, sélectionner le dépôt et la branche souhaitée, puis récupérer les changements avec **Fetch origin** et **Pull origin** si proposé. Ouvrir PowerShell dans cette même copie du dépôt. Si vous avez plusieurs copies locales, chacune possède ses propres ressources et paquets générés.
+
+Si les ressources sont déjà extraites et que seuls le glossaire ou les adaptations ont changé :
+
+```powershell
+python tools/patch.py apply --glossary
+```
+
+**Seulement si cette commande réussit**, reconstruire et vérifier le paquet :
+
+```powershell
+python tools/build.py
+python -m zipfile -t dist/ToilettePrincesse.dusk
+```
+
+Si les ressources n’ont pas encore été extraites dans cette copie, suivre d’abord la procédure complète ci-dessus. Réinstaller les dépendances si `requirements.txt` a changé. Remplacer ensuite le mod installé par le nouveau paquet provenant de cette même copie, puis vérifier les corrections en jeu.
+
+Modifier seulement `mod.json`, télécharger les derniers scripts ou relancer uniquement `build.py` ne réapplique pas les nouvelles adaptations. En cas d’erreur de génération, ne pas installer le paquet : un ancien `.dusk` peut encore être présent dans `dist/`. Une archive ZIP valide et un numéro de version correct ne suffisent pas à confirmer que son contenu est à jour.
+
+### Test facultatif du manifeste
+
+Sans ressources du jeu ni overlay, cette commande permet seulement de tester la reconnaissance du paquet :
 
 ```powershell
 python tools/build.py --manifest-only
 ```
 
-Le fichier `dist/ToilettePrincesse.dusk` ne contient alors que le manifeste si aucun overlay n'existe. Il sert à tester la reconnaissance du mod, pas la traduction. Importez-le dans Dusklight, ou copiez-le dans `%APPDATA%\TwilitRealm\Dusklight\mods`.
-
-Lorsque des fichiers de remplacement sont disponibles dans `overlay/` :
-
-```powershell
-python tools/build.py
-```
+Un paquet ne contenant que le manifeste ne traduit aucun texte. Si `overlay/` contient déjà des fichiers, la commande les inclut également.
 
 ## Ressources originales
 
