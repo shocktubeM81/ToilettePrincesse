@@ -64,7 +64,7 @@ pas les BMG reconstruits ni les exports intégraux.
 
 ## Glossaire
 
-Le glossaire est réparti en sept fichiers JSON, chacun contenant une liste d’entrées :
+Le glossaire est réparti en huit fichiers JSON, chacun contenant une liste d’entrées :
 
 - `glossary/places.json` : lieux et gentilés.
 - `glossary/peoples.json` : peuples et espèces.
@@ -73,6 +73,7 @@ Le glossaire est réparti en sept fichiers JSON, chacun contenant une liste d’
 - `glossary/items.json` : objets et équipements.
 - `glossary/expressions.json` : expressions et tournures québécoises.
 - `glossary/vocabulary.json` : vocabulaire courant et variantes grammaticales.
+- `glossary/syntax.json` : contractions, négations, pronoms et interjections.
 
 Les outils chargent automatiquement toutes ces catégories.
 Les personnages sont répertoriés par nom anglais, nom français et nom localisé. Les entrées
@@ -98,9 +99,9 @@ Vérifier les accords, les retours à la ligne et la largeur des textes en jeu.
 
 ### Expressions et registre
 
-Dans `expressions.json` et `vocabulary.json`, `automatic: true` autorise une substitution et ses variantes
+Dans `expressions.json`, `vocabulary.json` et `syntax.json`, `automatic: true` autorise une substitution et ses variantes
 dans le glossaire automatique. `automatic: false` exclut aussi toutes ses variantes
-de l'application automatique. Cette règle est propre aux expressions et au vocabulaire ; les autres
+de l'application automatique. Cette règle est propre aux trois catégories linguistiques ; les autres
 catégories conservent leur comportement historique.
 
 Pour consulter uniquement les propositions contextuelles (sans toucher aux BMG) :
@@ -115,6 +116,9 @@ sont à valider selon le personnage et le sens du dialogue, puis à enregistrer 
 par `apply --glossary` tant que leur entrée reste contextuelle.
 
 Les substitutions se font en une seule passe, sans réappliquer les règles au texte produit.
+Une expression plus longue d'un autre mode est protégée si elle commence par une règle
+plus courte du mode actif (par exemple « Tu as du mal » face à « Tu as »).
+Les conflits exacts entre traductions actives ou entre modes déclenchent une erreur.
 Les repas, les changements de genre et les termes ambigus restent contextuels afin de
 préserver le sens et les accords. Les variantes couvrent les formes courantes, mais ne
 constituent pas un analyseur grammatical complet.

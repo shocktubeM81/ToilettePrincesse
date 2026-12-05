@@ -279,7 +279,7 @@ def main():
     terms_cmd.add_argument("--output-dir", type=Path, default=Path("preview-par-terme"))
     terms_cmd.add_argument("--by-rule", action="store_true", help="Un rapport par règle exacte plutôt que par entrée")
     terms_cmd.add_argument("--preserve-lines", action="store_true")
-    terms_cmd.add_argument("--contextual", action="store_true", help="Prévisualiser uniquement les expressions et le vocabulaire contextuels, sans les appliquer")
+    terms_cmd.add_argument("--contextual", action="store_true", help="Prévisualiser uniquement les entrées linguistiques contextuelles, sans les appliquer")
     args = parser.parse_args()
     try:
         if args.command == "find":

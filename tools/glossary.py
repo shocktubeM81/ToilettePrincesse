@@ -7,7 +7,8 @@ from bmg import read_bmg
 
 ROOT = Path(__file__).resolve().parents[1]
 GLOSSARY_DIR = ROOT / "glossary"
-GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions", "vocabulary")
+GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions", "vocabulary", "syntax")
+LINGUISTIC_SECTIONS = ("expressions", "vocabulary", "syntax")
 
 
 def load_glossary(directory=GLOSSARY_DIR):
@@ -21,6 +22,16 @@ def load_glossary(directory=GLOSSARY_DIR):
         document[section] = entries
     return document
 
+def linguistic_forms(document, automatic):
+    """Retourner les formes linguistiques du mode choisi."""
+    for section in LINGUISTIC_SECTIONS:
+        for entry in document.get(section, []):
+            if bool(entry.get("automatic", False)) != automatic:
+                continue
+            for form in (entry, *entry.get("terms", [])):
+                yield (form["original"], form["localized"], form.get("proper", False))
+
+
 def contextual_document(document):
     """Vue réservée aux aperçus : activer uniquement les entrées contextuelles."""
     return {
@@ -31,12 +42,13 @@ def contextual_document(document):
                 for entry in document.get(section, [])
                 if not entry.get("automatic", False)
             ]
-            for section in ("expressions", "vocabulary")
+            for section in LINGUISTIC_SECTIONS
         },
+        "_protected": list(compile_rules(document, protect_context=False)[0].values()),
     }
 
 
-def compile_rules(document):
+def compile_rules(document, *, protect_context=True):
     rules = {}
     case_sensitive = set()
     def add(old, new, proper=False):
@@ -64,12 +76,25 @@ def compile_rules(document):
             if term.get("case_sensitive", False):
                 case_sensitive.add(term["original"].casefold())
     # Les variantes contextuelles restent elles aussi manuelles.
-    for entry in document.get("expressions", []) + document.get("vocabulary", []):
-        if not entry.get("automatic", False):
-            continue
-        add(entry["original"], entry["localized"], entry.get("proper", False))
-        for term in entry.get("terms", []):
-            add(term["original"], term["localized"], term.get("proper", False))
+    for old, new, proper in linguistic_forms(document, True):
+        add(old, new, proper)
+    if protect_context:
+        # Une forme plus longue du mode opposé ne doit pas être absorbée par
+        # une contraction plus courte qui commence au même endroit.
+        # Les gardes sont des règles d'identité, jamais des modifications.
+        active = tuple(rules)
+        protected = document.get("_protected")
+        if protected is None:
+            protected = linguistic_forms(document, False)
+        for old, new, proper in protected:
+            key = old.casefold()
+            if key in rules:
+                if rules[key][1:] != (new, proper):
+                    raise ValueError(f"Règle en conflit entre les modes : {old}")
+                continue
+            if any(key.startswith(prefix) and len(key) > len(prefix)
+                   and not re.match(r"\w", key[len(prefix)]) for prefix in active):
+                rules[key] = (old, old, False)
     if not rules:
         raise ValueError("Glossaire vide")
     # Longer expressions take precedence. Match across ordinary spaces/newlines,
@@ -103,7 +128,8 @@ def rule_groups(document):
             register("peuples", forms[0], [form["original"] for form in forms])
     for section, category in (("characters", "personnages"),
                               ("enemies", "monstres"), ("items", "objets"),
-                              ("expressions", "expressions"), ("vocabulary", "vocabulaire")):
+                              ("expressions", "expressions"), ("vocabulary", "vocabulaire"),
+                              ("syntax", "syntaxe")):
         for entry in document.get(section, []):
             register(category, entry, [entry["original"],
                 *(term["original"] for term in entry.get("terms", []))])
@@ -115,7 +141,9 @@ def substitute(text, compiled, matched=None):
     def replace(match):
         original = match.group()
         key = re.sub(r"[ \n]+", " ", original).casefold()
-        _, new, proper = rules[key]
+        old, new, proper = rules[key]
+        if old == new:
+            return original
         if original.isupper():
             new = new.upper()
         elif not proper:
