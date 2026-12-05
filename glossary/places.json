@@ -1,0 +1,675 @@
+[
+  {
+    "original": "Toal",
+    "localized": "St-Lin",
+    "demonym": {
+      "masculine": "Linois",
+      "feminine": "Linoise",
+      "masculine_plural": "Linois",
+      "feminine_plural": "Linoises"
+    },
+    "terms": [
+      {
+        "original": "Forêt de Toal",
+        "localized": "Bois de St-Lin"
+      },
+      {
+        "original": "Source de Toal",
+        "localized": "Source de St-Lin"
+      },
+      {
+        "original": "Épée de Toal",
+        "localized": "Épée de St-Lin"
+      },
+      {
+        "original": "Bouclier de Toal",
+        "localized": "Bouclier de St-Lin"
+      },
+      {
+        "original": "Potiron toalien",
+        "localized": "Citrouille linoise"
+      },
+      {
+        "original": "Fromage toalien",
+        "localized": "Fromage linois"
+      }
+    ],
+    "original_demonym": {
+      "masculine": "Toalien",
+      "feminine": "Toalienne",
+      "masculine_plural": "Toaliens",
+      "feminine_plural": "Toaliennes"
+    }
+  },
+  {
+    "original": "Hyrule",
+    "localized": "Kébec",
+    "demonym": {
+      "masculine": "Kébécois",
+      "feminine": "Kébécoise",
+      "masculine_plural": "Kébécois",
+      "feminine_plural": "Kébécoises"
+    },
+    "terms": [
+      {
+        "original": "Royaume d'Hyrule",
+        "localized": "Royaume du Kébec"
+      },
+      {
+        "original": "Royaume d’Hyrule",
+        "localized": "Royaume du Kébec"
+      },
+      {
+        "original": "Château d'Hyrule",
+        "localized": "Château Frontenac"
+      },
+      {
+        "original": "Château d’Hyrule",
+        "localized": "Château Frontenac"
+      },
+      {
+        "original": "Citadelle d'Hyrule",
+        "localized": "Citadelle de Kébec"
+      },
+      {
+        "original": "Citadelle d’Hyrule",
+        "localized": "Citadelle de Kébec"
+      },
+      {
+        "original": "Plaine d'Hyrule",
+        "localized": "Plaine du Kébec"
+      },
+      {
+        "original": "Plaine d’Hyrule",
+        "localized": "Plaine du Kébec"
+      },
+      {
+        "original": "Famille royale d'Hyrule",
+        "localized": "Famille royale du Kébec"
+      },
+      {
+        "original": "Famille royale d’Hyrule",
+        "localized": "Famille royale du Kébec"
+      },
+      {
+        "original": "ville d'Hyrule",
+        "localized": "ville de Kébec"
+      },
+      {
+        "original": "ville d’Hyrule",
+        "localized": "ville de Kébec"
+      },
+      {
+        "original": "roi d'Hyrule",
+        "localized": "roi du Kébec"
+      },
+      {
+        "original": "roi d’Hyrule",
+        "localized": "roi du Kébec"
+      },
+      {
+        "original": "en Hyrule",
+        "localized": "au Kébec"
+      },
+      {
+        "original": "à Hyrule",
+        "localized": "à Kébec"
+      },
+      {
+        "original": "d'Hyrule",
+        "localized": "du Kébec"
+      },
+      {
+        "original": "d’Hyrule",
+        "localized": "du Kébec"
+      }
+    ],
+    "original_demonym": {
+      "masculine": "Hyrulien",
+      "feminine": "Hyrulienne",
+      "masculine_plural": "Hyruliens",
+      "feminine_plural": "Hyruliennes"
+    }
+  },
+  {
+    "original": "Cocorico",
+    "localized": "Val-d'Or"
+  },
+  {
+    "original": "Montagne de la Mort",
+    "localized": "Mont Chaudron",
+    "terms": [
+      {
+        "original": "de la montagne de la Mort",
+        "localized": "du mont Chaudron"
+      },
+      {
+        "original": "à la montagne de la Mort",
+        "localized": "au mont Chaudron"
+      },
+      {
+        "original": "la montagne de la Mort",
+        "localized": "le mont Chaudron"
+      }
+    ]
+  },
+  {
+    "original": "Lac Hylia",
+    "localized": "Lac St-Jean"
+  },
+  {
+    "original": "Latouane",
+    "localized": "Lanaudière",
+    "terms": [
+      {
+        "original": "à Latouane",
+        "localized": "dans Lanaudière"
+      },
+      {
+        "original": "en Latouane",
+        "localized": "dans Lanaudière"
+      }
+    ]
+  },
+  {
+    "original": "Firone",
+    "localized": "Laurentides",
+    "terms": [
+      {
+        "original": "de Firone",
+        "localized": "des Laurentides"
+      },
+      {
+        "original": "en Firone",
+        "localized": "dans les Laurentides"
+      },
+      {
+        "original": "à Firone",
+        "localized": "dans les Laurentides"
+      },
+      {
+        "original": "dans Firone",
+        "localized": "dans les Laurentides"
+      },
+      {
+        "original": "vers Firone",
+        "localized": "vers les Laurentides"
+      }
+    ]
+  },
+  {
+    "original": "Ordinn",
+    "localized": "Abitibi",
+    "terms": [
+      {
+        "original": "d'Ordinn",
+        "localized": "de l'Abitibi"
+      },
+      {
+        "original": "d’Ordinn",
+        "localized": "de l'Abitibi"
+      },
+      {
+        "original": "de Ordinn",
+        "localized": "de l'Abitibi"
+      },
+      {
+        "original": "à Ordinn",
+        "localized": "en Abitibi"
+      },
+      {
+        "original": "dans Ordinn",
+        "localized": "en Abitibi"
+      }
+    ]
+  },
+  {
+    "original": "Lanelle",
+    "localized": "Saguenay",
+    "terms": [
+      {
+        "original": "de Lanelle",
+        "localized": "du Saguenay"
+      },
+      {
+        "original": "en Lanelle",
+        "localized": "au Saguenay"
+      },
+      {
+        "original": "à Lanelle",
+        "localized": "au Saguenay"
+      },
+      {
+        "original": "dans Lanelle",
+        "localized": "au Saguenay"
+      },
+      {
+        "original": "vers Lanelle",
+        "localized": "vers le Saguenay"
+      }
+    ]
+  },
+  {
+    "original": "Désert Gerudo",
+    "localized": "Dunes de Tadoussac",
+    "terms": [
+      {
+        "original": "le désert Gerudo",
+        "localized": "les dunes de Tadoussac"
+      },
+      {
+        "original": "du désert Gerudo",
+        "localized": "des dunes de Tadoussac"
+      },
+      {
+        "original": "au désert Gerudo",
+        "localized": "aux dunes de Tadoussac"
+      },
+      {
+        "original": "désert de Gerudo",
+        "localized": "dunes de Tadoussac"
+      },
+      {
+        "original": "le désert de Gerudo",
+        "localized": "les dunes de Tadoussac"
+      },
+      {
+        "original": "du désert de Gerudo",
+        "localized": "des dunes de Tadoussac"
+      },
+      {
+        "original": "au désert de Gerudo",
+        "localized": "aux dunes de Tadoussac"
+      }
+    ]
+  },
+  {
+    "original": "Gorge Gerudo",
+    "localized": "Fjord de Tadoussac",
+    "terms": [
+      {
+        "original": "la gorge Gerudo",
+        "localized": "le fjord de Tadoussac"
+      },
+      {
+        "original": "de la gorge Gerudo",
+        "localized": "du fjord de Tadoussac"
+      },
+      {
+        "original": "à la gorge Gerudo",
+        "localized": "au fjord de Tadoussac"
+      },
+      {
+        "original": "gorge de Gerudo",
+        "localized": "fjord de Tadoussac"
+      },
+      {
+        "original": "la gorge de Gerudo",
+        "localized": "le fjord de Tadoussac"
+      },
+      {
+        "original": "de la gorge de Gerudo",
+        "localized": "du fjord de Tadoussac"
+      },
+      {
+        "original": "à la gorge de Gerudo",
+        "localized": "au fjord de Tadoussac"
+      }
+    ]
+  },
+  {
+    "original": "Pics Blancs",
+    "localized": "Appalaches",
+    "terms": [
+      {
+        "original": "Sommet des Pics Blancs",
+        "localized": "Sommet des Appalaches"
+      },
+      {
+        "original": "Ruines des Pics Blancs",
+        "localized": "Chalet des Appalaches"
+      },
+      {
+        "original": "Montagnes des Pics Blancs",
+        "localized": "Montagnes appalachiennes"
+      },
+      {
+        "original": "les ruines des Pics Blancs",
+        "localized": "le Chalet des Appalaches"
+      },
+      {
+        "original": "des ruines des Pics Blancs",
+        "localized": "du Chalet des Appalaches"
+      },
+      {
+        "original": "aux ruines des Pics Blancs",
+        "localized": "au Chalet des Appalaches"
+      },
+      {
+        "original": "dans les ruines des Pics Blancs",
+        "localized": "dans le Chalet des Appalaches"
+      }
+    ]
+  },
+  {
+    "original": "Village oublié",
+    "localized": "Val-Jalbert",
+    "terms": [
+      {
+        "original": "du village oublié",
+        "localized": "de Val-Jalbert"
+      },
+      {
+        "original": "au village oublié",
+        "localized": "à Val-Jalbert"
+      },
+      {
+        "original": "dans le village oublié",
+        "localized": "à Val-Jalbert"
+      },
+      {
+        "original": "vers le village oublié",
+        "localized": "vers Val-Jalbert"
+      },
+      {
+        "original": "le village oublié",
+        "localized": "Val-Jalbert",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "original": "Célestia",
+    "localized": "Sept-Îles",
+    "terms": [
+      {
+        "original": "en Célestia",
+        "localized": "à Sept-Îles"
+      }
+    ]
+  },
+  {
+    "original": "Royaume du Crépuscule",
+    "localized": "L'Autre Bord",
+    "terms": [
+      {
+        "original": "le royaume du Crépuscule",
+        "localized": "L'Autre Bord",
+        "proper": true
+      },
+      {
+        "original": "du royaume du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "au royaume du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "dans le royaume du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "vers le royaume du Crépuscule",
+        "localized": "vers l'Autre Bord"
+      },
+      {
+        "original": "le monde du Crépuscule",
+        "localized": "L'Autre Bord",
+        "proper": true
+      },
+      {
+        "original": "du monde du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "au monde du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "dans le monde du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "vers le monde du Crépuscule",
+        "localized": "vers l'Autre Bord"
+      },
+      {
+        "original": "Monde du Crépuscule",
+        "localized": "L'Autre Bord",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Cave of Ordeals",
+    "original": "Caverne de l'Ordalie",
+    "localized": "Trou du Yable",
+    "terms": [
+      {
+        "original": "Caverne de l’Ordalie",
+        "localized": "Trou du Yable",
+        "proper": true
+      },
+      {
+        "original": "la caverne de l'Ordalie",
+        "localized": "le Trou du Yable"
+      },
+      {
+        "original": "de la caverne de l'Ordalie",
+        "localized": "du Trou du Yable"
+      },
+      {
+        "original": "à la caverne de l'Ordalie",
+        "localized": "au Trou du Yable"
+      },
+      {
+        "original": "dans la caverne de l'Ordalie",
+        "localized": "dans le Trou du Yable"
+      },
+      {
+        "original": "la caverne de l’Ordalie",
+        "localized": "le Trou du Yable"
+      },
+      {
+        "original": "de la caverne de l’Ordalie",
+        "localized": "du Trou du Yable"
+      },
+      {
+        "original": "à la caverne de l’Ordalie",
+        "localized": "au Trou du Yable"
+      },
+      {
+        "original": "dans la caverne de l’Ordalie",
+        "localized": "dans le Trou du Yable"
+      }
+    ]
+  },
+  {
+    "english": "Sacred Grove",
+    "original": "Sanctuaire de la Forêt",
+    "localized": "Forêt enchantée",
+    "terms": [
+      {
+        "original": "le sanctuaire de la forêt",
+        "localized": "la Forêt enchantée"
+      },
+      {
+        "original": "du sanctuaire de la forêt",
+        "localized": "de la Forêt enchantée"
+      },
+      {
+        "original": "au sanctuaire de la forêt",
+        "localized": "à la Forêt enchantée"
+      },
+      {
+        "original": "dans le sanctuaire de la forêt",
+        "localized": "dans la Forêt enchantée"
+      }
+    ]
+  },
+  {
+    "english": "Fishing Hole",
+    "original": "Paradis du Pêcheur",
+    "localized": "Pourvoirie du Lac Perdu",
+    "terms": [
+      {
+        "original": "le paradis du pêcheur",
+        "localized": "la Pourvoirie du Lac Perdu"
+      },
+      {
+        "original": "du paradis du pêcheur",
+        "localized": "de la Pourvoirie du Lac Perdu"
+      },
+      {
+        "original": "au paradis du pêcheur",
+        "localized": "à la Pourvoirie du Lac Perdu"
+      },
+      {
+        "original": "dans le paradis du pêcheur",
+        "localized": "dans la Pourvoirie du Lac Perdu"
+      }
+    ]
+  },
+  {
+    "english": "Forest Temple",
+    "original": "Temple Sylvestre",
+    "localized": "Cabane dans les arbres",
+    "terms": [
+      {
+        "original": "le temple sylvestre",
+        "localized": "la Cabane dans les arbres"
+      },
+      {
+        "original": "du temple sylvestre",
+        "localized": "de la Cabane dans les arbres"
+      },
+      {
+        "original": "au temple sylvestre",
+        "localized": "à la Cabane dans les arbres"
+      },
+      {
+        "original": "dans le temple sylvestre",
+        "localized": "dans la Cabane dans les arbres"
+      }
+    ]
+  },
+  {
+    "english": "Goron Mines",
+    "original": "Mine Goron",
+    "localized": "Mine Noranda",
+    "terms": [
+      {
+        "original": "Mines Goron",
+        "localized": "Mine Noranda"
+      },
+      {
+        "original": "Mines des Gorons",
+        "localized": "Mine Noranda"
+      },
+      {
+        "original": "Mine des Gorons",
+        "localized": "Mine Noranda"
+      },
+      {
+        "original": "les mines Goron",
+        "localized": "la Mine Noranda"
+      },
+      {
+        "original": "des mines Goron",
+        "localized": "de la Mine Noranda"
+      },
+      {
+        "original": "aux mines Goron",
+        "localized": "à la Mine Noranda"
+      },
+      {
+        "original": "dans les mines Goron",
+        "localized": "dans la Mine Noranda"
+      }
+    ]
+  },
+  {
+    "english": "Palace of Twilight",
+    "original": "Palais du Crépuscule",
+    "localized": "Palais de l'Autre Bord"
+  },
+  {
+    "english": "Arbiter's Grounds",
+    "original": "Tour du Jugement",
+    "localized": "Prison de Bordeaux",
+    "terms": [
+      {
+        "original": "la tour du Jugement",
+        "localized": "la Prison de Bordeaux"
+      },
+      {
+        "original": "de la tour du Jugement",
+        "localized": "de la Prison de Bordeaux"
+      },
+      {
+        "original": "à la tour du Jugement",
+        "localized": "à la Prison de Bordeaux"
+      },
+      {
+        "original": "dans la tour du Jugement",
+        "localized": "dans la Prison de Bordeaux"
+      }
+    ]
+  },
+  {
+    "english": "Temple of Time",
+    "original": "Temple du Temps",
+    "localized": "Notre-Dame-d'Antan",
+    "terms": [
+      {
+        "original": "le temple du Temps",
+        "localized": "Notre-Dame-d'Antan",
+        "proper": true
+      },
+      {
+        "original": "du temple du Temps",
+        "localized": "de Notre-Dame-d'Antan"
+      },
+      {
+        "original": "au temple du Temps",
+        "localized": "à Notre-Dame-d'Antan"
+      },
+      {
+        "original": "dans le temple du Temps",
+        "localized": "dans Notre-Dame-d'Antan"
+      },
+      {
+        "original": "vers le temple du Temps",
+        "localized": "vers Notre-Dame-d'Antan"
+      }
+    ]
+  },
+  {
+    "english": "Lakebed Temple",
+    "original": "Temple Abyssal",
+    "localized": "Fond du lac",
+    "terms": [
+      {
+        "original": "le temple abyssal",
+        "localized": "le fond du lac"
+      },
+      {
+        "original": "du temple abyssal",
+        "localized": "du fond du lac"
+      },
+      {
+        "original": "au temple abyssal",
+        "localized": "au fond du lac"
+      },
+      {
+        "original": "dans le temple abyssal",
+        "localized": "au fond du lac"
+      },
+      {
+        "original": "vers le temple abyssal",
+        "localized": "vers le fond du lac"
+      }
+    ]
+  }
+]

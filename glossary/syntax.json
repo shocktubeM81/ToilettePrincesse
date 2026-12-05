@@ -1,0 +1,372 @@
+[
+  {
+    "original": "Je suis",
+    "localized": "J'suis",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Peut aussi être le verbe suivre ; vérifier le registre et le personnage."
+  },
+  {
+    "original": "Je vais",
+    "localized": "J'vas",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Forme populaire du verbe aller ; vérifier le registre."
+  },
+  {
+    "original": "Je veux",
+    "localized": "J'veux",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction populaire ; vérifier le registre."
+  },
+  {
+    "original": "Je peux",
+    "localized": "J'peux",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction populaire ; vérifier le registre."
+  },
+  {
+    "original": "Je crois",
+    "localized": "J'crois",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction populaire ; vérifier le registre."
+  },
+  {
+    "original": "Je pense",
+    "localized": "J'pense",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction populaire ; vérifier le registre."
+  },
+  {
+    "original": "Tu es",
+    "localized": "T'es",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction familière sans changement de sens."
+  },
+  {
+    "original": "Tu as",
+    "localized": "T'as",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction familière ; les expressions plus longues restent prioritaires."
+  },
+  {
+    "original": "Tu avais",
+    "localized": "T'avais",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction familière sans changement de sens."
+  },
+  {
+    "original": "Tu étais",
+    "localized": "T'étais",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Contraction familière sans changement de sens."
+  },
+  {
+    "original": "Il y a",
+    "localized": "Y'a",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Vérifier le registre, les constructions temporelles et les emplois non impersonnels."
+  },
+  {
+    "original": "Il y avait",
+    "localized": "Y'avait",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Vérifier le registre et les emplois non impersonnels."
+  },
+  {
+    "original": "Il faut",
+    "localized": "Faut",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Omission du pronom impersonnel ; vérifier le registre."
+  },
+  {
+    "original": "Cela",
+    "localized": "Ça",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Pronom démonstratif usuel, sens conservé."
+  },
+  {
+    "original": "Celui-ci",
+    "localized": "Celui-là",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Peut inverser une distinction de proximité ; validation indispensable."
+  },
+  {
+    "original": "Eux aussi",
+    "localized": "Eux autres aussi",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Pronom renforcé ; vérifier le contexte et la largeur."
+  },
+  {
+    "original": "Et puis",
+    "localized": "Pis",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Vérifier la valeur de liaison ou de succession."
+  },
+  {
+    "original": "Puisque",
+    "localized": "Vu que",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Vérifier la relation causale et le registre."
+  },
+  {
+    "original": "Lorsque",
+    "localized": "Quand",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Conjonction temporelle usuelle ; sens généralement conservé."
+  },
+  {
+    "original": "Car",
+    "localized": "Parce que",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Peut être un nom de véhicule ou une conjonction ; vérifier le contexte."
+  },
+  {
+    "original": "Où est-ce que",
+    "localized": "Où c'est que",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Interrogation populaire ; vérifier le registre."
+  },
+  {
+    "original": "Je ne veux pas",
+    "localized": "J'veux pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Négation familière."
+  },
+  {
+    "original": "Je ne peux pas",
+    "localized": "J'peux pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Négation familière."
+  },
+  {
+    "original": "Je ne comprends pas",
+    "localized": "J'comprends pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Négation familière."
+  },
+  {
+    "original": "Tu ne sais pas",
+    "localized": "Tu sais pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Négation familière."
+  },
+  {
+    "original": "Ce n'est pas",
+    "localized": "C'est pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ce n’est pas",
+        "localized": "C'est pas",
+        "proper": false
+      }
+    ],
+    "note": "Négation familière ; les expressions plus longues restent prioritaires."
+  },
+  {
+    "original": "Il n'y a pas",
+    "localized": "Y'a pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Il n’y a pas",
+        "localized": "Y'a pas",
+        "proper": false
+      }
+    ],
+    "note": "Négation impersonnelle familière."
+  },
+  {
+    "original": "Il ne faut pas",
+    "localized": "Faut pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Négation impersonnelle familière."
+  },
+  {
+    "original": "Je n'ai rien",
+    "localized": "J'ai rien",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Je n’ai rien",
+        "localized": "J'ai rien",
+        "proper": false
+      }
+    ],
+    "note": "Négation familière."
+  },
+  {
+    "original": "Je n'en veux pas",
+    "localized": "J'en veux pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Je n’en veux pas",
+        "localized": "J'en veux pas",
+        "proper": false
+      }
+    ],
+    "note": "Négation familière."
+  },
+  {
+    "original": "Je ne suis pas",
+    "localized": "J'suis pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Négation familière."
+  },
+  {
+    "original": "Aïe !",
+    "localized": "Ayoye!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Aïe!",
+        "localized": "Ayoye!",
+        "proper": false
+      }
+    ],
+    "note": "Interjection populaire ; vérifier l'émotion."
+  },
+  {
+    "original": "Voyons !",
+    "localized": "Voyons donc!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Voyons!",
+        "localized": "Voyons donc!",
+        "proper": false
+      }
+    ],
+    "note": "Peut exprimer une invitation ou une protestation."
+  },
+  {
+    "original": "Eh !",
+    "localized": "Hé!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Eh!",
+        "localized": "Hé!",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier la fonction d'interpellation."
+  },
+  {
+    "original": "Bah !",
+    "localized": "Bof!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Bah!",
+        "localized": "Bof!",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier si l'interjection exprime l'indifférence."
+  },
+  {
+    "original": "Allons donc !",
+    "localized": "Ben voyons donc!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Allons donc!",
+        "localized": "Ben voyons donc!",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le ton et la valeur de l'interjection."
+  },
+  {
+    "original": "Ah bon ?",
+    "localized": "Ah ouin?",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ah bon?",
+        "localized": "Ah ouin?",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le registre et le ton."
+  },
+  {
+    "original": "Vraiment ?",
+    "localized": "Pour vrai?",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Vraiment?",
+        "localized": "Pour vrai?",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le registre et le ton."
+  }
+]

@@ -222,8 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-@'
-
 # Ressources originales du jeu
 /original/
 *.iso
@@ -240,4 +238,14 @@ __marimo__/
 
 # Environnement local
 /.vscode/
-'@ | Add-Content .gitignore
+
+# Images disque et ressources extraites supplémentaires
+*.wia
+*.nkit
+/extracted/
+
+# Rapports locaux contenant les dialogues originaux
+preview*.txt
+
+/preview-par-terme*/
+/tests
