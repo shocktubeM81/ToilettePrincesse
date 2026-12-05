@@ -164,12 +164,12 @@
   {
     "english": "Darknut",
     "original": "Darknut",
-    "localized": "Boîte de conserve",
+    "localized": "Chevalier noir",
     "automatic": true,
     "terms": [
       {
         "original": "Darknuts",
-        "localized": "Boîtes de conserve",
+        "localized": "Chevaliers noirs",
         "proper": true
       }
     ]
@@ -203,12 +203,12 @@
   {
     "english": "Bullbo",
     "original": "Bullbo",
-    "localized": "Gros Cochon",
+    "localized": "Cochon bleu",
     "automatic": true,
     "terms": [
       {
         "original": "Bullbos",
-        "localized": "Gros Cochons",
+        "localized": "Cochons bleus",
         "proper": true
       }
     ]
@@ -273,23 +273,263 @@
   {
     "english": "Kargarok",
     "original": "Kargoroc",
-    "localized": "Maudit Goéland",
+    "localized": "Mouette",
     "automatic": true,
     "terms": [
       {
-        "original": "Kargorocs",
-        "localized": "Maudits Goélands",
+        "original": "Kargaroc",
+        "localized": "Mouette",
+        "proper": true
+      },
+      {
+        "original": "Kargoroc des Ombres",
+        "localized": "Mouette des Ombres",
         "proper": true
       },
       {
         "original": "Kargaroc des Ombres",
-        "localized": "Maudit Goéland des Ombres",
+        "localized": "Mouette des Ombres",
+        "proper": true
+      },
+      {
+        "original": "Kargorocs",
+        "localized": "Mouettes",
+        "proper": true
+      },
+      {
+        "original": "Kargarocs",
+        "localized": "Mouettes",
         "proper": true
       },
       {
         "original": "Kargorocs des Ombres",
-        "localized": "Maudits Goélands des Ombres",
+        "localized": "Mouettes des Ombres",
         "proper": true
+      },
+      {
+        "original": "Kargarocs des Ombres",
+        "localized": "Mouettes des Ombres",
+        "proper": true
+      },
+      {
+        "original": "un Kargoroc",
+        "localized": "une Mouette",
+        "proper": false
+      },
+      {
+        "original": "le Kargoroc",
+        "localized": "la Mouette",
+        "proper": false
+      },
+      {
+        "original": "ce Kargoroc",
+        "localized": "cette Mouette",
+        "proper": false
+      },
+      {
+        "original": "du Kargoroc",
+        "localized": "de la Mouette",
+        "proper": false
+      },
+      {
+        "original": "au Kargoroc",
+        "localized": "à la Mouette",
+        "proper": false
+      },
+      {
+        "original": "mon Kargoroc",
+        "localized": "ma Mouette",
+        "proper": false
+      },
+      {
+        "original": "ton Kargoroc",
+        "localized": "ta Mouette",
+        "proper": false
+      },
+      {
+        "original": "son Kargoroc",
+        "localized": "sa Mouette",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargoroc",
+        "localized": "aucune Mouette",
+        "proper": false
+      },
+      {
+        "original": "tout Kargoroc",
+        "localized": "toute Mouette",
+        "proper": false
+      },
+      {
+        "original": "un Kargaroc",
+        "localized": "une Mouette",
+        "proper": false
+      },
+      {
+        "original": "le Kargaroc",
+        "localized": "la Mouette",
+        "proper": false
+      },
+      {
+        "original": "ce Kargaroc",
+        "localized": "cette Mouette",
+        "proper": false
+      },
+      {
+        "original": "du Kargaroc",
+        "localized": "de la Mouette",
+        "proper": false
+      },
+      {
+        "original": "au Kargaroc",
+        "localized": "à la Mouette",
+        "proper": false
+      },
+      {
+        "original": "mon Kargaroc",
+        "localized": "ma Mouette",
+        "proper": false
+      },
+      {
+        "original": "ton Kargaroc",
+        "localized": "ta Mouette",
+        "proper": false
+      },
+      {
+        "original": "son Kargaroc",
+        "localized": "sa Mouette",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargaroc",
+        "localized": "aucune Mouette",
+        "proper": false
+      },
+      {
+        "original": "tout Kargaroc",
+        "localized": "toute Mouette",
+        "proper": false
+      },
+      {
+        "original": "un Kargoroc des Ombres",
+        "localized": "une Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "le Kargoroc des Ombres",
+        "localized": "la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ce Kargoroc des Ombres",
+        "localized": "cette Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "du Kargoroc des Ombres",
+        "localized": "de la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "au Kargoroc des Ombres",
+        "localized": "à la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "mon Kargoroc des Ombres",
+        "localized": "ma Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ton Kargoroc des Ombres",
+        "localized": "ta Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "son Kargoroc des Ombres",
+        "localized": "sa Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargoroc des Ombres",
+        "localized": "aucune Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tout Kargoroc des Ombres",
+        "localized": "toute Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "un Kargaroc des Ombres",
+        "localized": "une Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "le Kargaroc des Ombres",
+        "localized": "la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ce Kargaroc des Ombres",
+        "localized": "cette Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "du Kargaroc des Ombres",
+        "localized": "de la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "au Kargaroc des Ombres",
+        "localized": "à la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "mon Kargaroc des Ombres",
+        "localized": "ma Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ton Kargaroc des Ombres",
+        "localized": "ta Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "son Kargaroc des Ombres",
+        "localized": "sa Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargaroc des Ombres",
+        "localized": "aucune Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tout Kargaroc des Ombres",
+        "localized": "toute Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargorocs",
+        "localized": "toutes les Mouettes",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargarocs",
+        "localized": "toutes les Mouettes",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargorocs des Ombres",
+        "localized": "toutes les Mouettes des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargarocs des Ombres",
+        "localized": "toutes les Mouettes des Ombres",
+        "proper": false
       }
     ]
   },

@@ -344,6 +344,36 @@ class GlossaryTests(unittest.TestCase):
         self.assertEqual(substitute("Roi Bulblin et Bulblins", self.rules), "Chef des bums et Bums")
         self.assertEqual(substitute("Chauve-souris", self.rules), "Chauve-souris")
 
+    def test_enemy_animal_and_armor_names(self):
+        cases = {
+            "Bullbo": "Cochon bleu",
+            "Bullbos": "Cochons bleus",
+            "un Bullbo": "un Cochon bleu",
+            "les Bullbos": "les Cochons bleus",
+            "Darknut": "Chevalier noir",
+            "Darknuts": "Chevaliers noirs",
+            "un Darknut": "un Chevalier noir",
+            "les Darknuts": "les Chevaliers noirs",
+            "Kargoroc": "Mouette",
+            "Kargorocs": "Mouettes",
+            "un Kargoroc": "une Mouette",
+            "le Kargoroc": "la Mouette",
+            "ce Kargoroc": "cette Mouette",
+            "du Kargoroc": "de la Mouette",
+            "au Kargoroc": "à la Mouette",
+            "mon Kargoroc": "ma Mouette",
+            "les Kargorocs": "les Mouettes",
+            "tous les Kargorocs": "toutes les Mouettes",
+            "Kargaroc des Ombres": "Mouette des Ombres",
+            "Kargorocs des Ombres": "Mouettes des Ombres",
+            "un Kargaroc des Ombres": "une Mouette des Ombres",
+            "tous les Kargorocs des Ombres": "toutes les Mouettes des Ombres",
+            "KARGOROC": "MOUETTE",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
     def test_dungeon_names(self):
         cases = {
             "Temple Abyssal": "Fond du lac",
