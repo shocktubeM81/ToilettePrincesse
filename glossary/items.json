@@ -15,21 +15,157 @@
   {
     "english": "Lantern",
     "original": "Lanterne",
-    "localized": "Fanale",
+    "localized": "Fanal",
     "automatic": true,
     "proper": false,
     "terms": [
       {
         "original": "huile à lanterne",
-        "localized": "huile à fanale"
+        "localized": "huile à fanal"
       },
       {
         "original": "huile pour lanterne",
-        "localized": "huile pour fanale"
+        "localized": "huile pour fanal"
       },
       {
         "original": "lanternes",
-        "localized": "fanales"
+        "localized": "fanaux"
+      },
+      {
+        "original": "une lanterne",
+        "localized": "un fanal"
+      },
+      {
+        "original": "la lanterne",
+        "localized": "le fanal"
+      },
+      {
+        "original": "cette lanterne",
+        "localized": "ce fanal"
+      },
+      {
+        "original": "ma lanterne",
+        "localized": "mon fanal"
+      },
+      {
+        "original": "ta lanterne",
+        "localized": "ton fanal"
+      },
+      {
+        "original": "sa lanterne",
+        "localized": "son fanal"
+      },
+      {
+        "original": "de la lanterne",
+        "localized": "du fanal"
+      },
+      {
+        "original": "à la lanterne",
+        "localized": "au fanal"
+      },
+      {
+        "original": "toute lanterne",
+        "localized": "tout fanal"
+      },
+      {
+        "original": "aucune lanterne",
+        "localized": "aucun fanal"
+      },
+      {
+        "original": "lanterne allumée",
+        "localized": "fanal allumé"
+      },
+      {
+        "original": "lanterne éteinte",
+        "localized": "fanal éteint"
+      },
+      {
+        "original": "une lanterne allumée",
+        "localized": "un fanal allumé"
+      },
+      {
+        "original": "une lanterne éteinte",
+        "localized": "un fanal éteint"
+      },
+      {
+        "original": "la lanterne allumée",
+        "localized": "le fanal allumé"
+      },
+      {
+        "original": "la lanterne éteinte",
+        "localized": "le fanal éteint"
+      },
+      {
+        "original": "cette lanterne allumée",
+        "localized": "ce fanal allumé"
+      },
+      {
+        "original": "cette lanterne éteinte",
+        "localized": "ce fanal éteint"
+      },
+      {
+        "original": "ma lanterne allumée",
+        "localized": "mon fanal allumé"
+      },
+      {
+        "original": "ma lanterne éteinte",
+        "localized": "mon fanal éteint"
+      },
+      {
+        "original": "ta lanterne allumée",
+        "localized": "ton fanal allumé"
+      },
+      {
+        "original": "ta lanterne éteinte",
+        "localized": "ton fanal éteint"
+      },
+      {
+        "original": "sa lanterne allumée",
+        "localized": "son fanal allumé"
+      },
+      {
+        "original": "sa lanterne éteinte",
+        "localized": "son fanal éteint"
+      },
+      {
+        "original": "de la lanterne allumée",
+        "localized": "du fanal allumé"
+      },
+      {
+        "original": "de la lanterne éteinte",
+        "localized": "du fanal éteint"
+      },
+      {
+        "original": "à la lanterne allumée",
+        "localized": "au fanal allumé"
+      },
+      {
+        "original": "à la lanterne éteinte",
+        "localized": "au fanal éteint"
+      },
+      {
+        "original": "toute lanterne allumée",
+        "localized": "tout fanal allumé"
+      },
+      {
+        "original": "toute lanterne éteinte",
+        "localized": "tout fanal éteint"
+      },
+      {
+        "original": "aucune lanterne allumée",
+        "localized": "aucun fanal allumé"
+      },
+      {
+        "original": "aucune lanterne éteinte",
+        "localized": "aucun fanal éteint"
+      },
+      {
+        "original": "lanternes allumées",
+        "localized": "fanaux allumés"
+      },
+      {
+        "original": "lanternes éteintes",
+        "localized": "fanaux éteints"
       }
     ]
   },
@@ -605,7 +741,7 @@
   {
     "english": "Lantern Oil",
     "original": "Huile de lanterne",
-    "localized": "Huile à fanale",
+    "localized": "Huile à fanal",
     "automatic": true,
     "proper": false,
     "terms": []
