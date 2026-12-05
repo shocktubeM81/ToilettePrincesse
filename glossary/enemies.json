@@ -29,7 +29,57 @@
     "original": "Faucheur",
     "localized": "Épée du Yable",
     "automatic": true,
-    "case_sensitive": true
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "le Faucheur",
+        "localized": "l'Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "un Faucheur",
+        "localized": "une Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "ce Faucheur",
+        "localized": "cette Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "du Faucheur",
+        "localized": "de l'Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "au Faucheur",
+        "localized": "à l'Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "mon Faucheur",
+        "localized": "mon Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "ton Faucheur",
+        "localized": "ton Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "son Faucheur",
+        "localized": "son Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      }
+    ]
   },
   {
     "english": "Deku Baba",
@@ -52,19 +102,19 @@
   {
     "english": "Blizzeta",
     "original": "Blizzarnia",
-    "localized": "Reine des neiges",
+    "localized": "Dame Blanche",
     "automatic": true
   },
   {
     "english": "Morpheel",
     "original": "Octolacanthe",
-    "localized": "Monstre du lac St-Jean",
+    "localized": "Ashuaps",
     "automatic": true
   },
   {
     "english": "Skull Kid",
     "original": "Skull Kid",
-    "localized": "Ti-Coune",
+    "localized": "Ti-Lutin",
     "automatic": true
   },
   {
@@ -101,7 +151,7 @@
   {
     "english": "Argorok",
     "original": "Pyrodactilus",
-    "localized": "Poulet BBQ",
+    "localized": "Grand-Queue",
     "automatic": true
   },
   {
@@ -345,13 +395,78 @@
   {
     "english": "Shadow Beast",
     "original": "Agent du Crépuscule",
-    "localized": "Maudite Bebitte",
+    "localized": "Bête noire",
     "automatic": true,
     "terms": [
       {
         "original": "Agents du Crépuscule",
-        "localized": "Maudites Bebittes",
+        "localized": "Bêtes noires",
         "proper": true
+      },
+      {
+        "original": "un Agent du Crépuscule",
+        "localized": "une Bête noire",
+        "proper": false
+      },
+      {
+        "original": "l'Agent du Crépuscule",
+        "localized": "la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "l’Agent du Crépuscule",
+        "localized": "la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "cet Agent du Crépuscule",
+        "localized": "cette Bête noire",
+        "proper": false
+      },
+      {
+        "original": "mon Agent du Crépuscule",
+        "localized": "ma Bête noire",
+        "proper": false
+      },
+      {
+        "original": "ton Agent du Crépuscule",
+        "localized": "ta Bête noire",
+        "proper": false
+      },
+      {
+        "original": "son Agent du Crépuscule",
+        "localized": "sa Bête noire",
+        "proper": false
+      },
+      {
+        "original": "aucun Agent du Crépuscule",
+        "localized": "aucune Bête noire",
+        "proper": false
+      },
+      {
+        "original": "tout Agent du Crépuscule",
+        "localized": "toute Bête noire",
+        "proper": false
+      },
+      {
+        "original": "de l'Agent du Crépuscule",
+        "localized": "de la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "de l’Agent du Crépuscule",
+        "localized": "de la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "à l'Agent du Crépuscule",
+        "localized": "à la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "à l’Agent du Crépuscule",
+        "localized": "à la Bête noire",
+        "proper": false
       }
     ]
   },
