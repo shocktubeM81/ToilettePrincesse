@@ -50,6 +50,19 @@ class FishingTests(unittest.TestCase):
             with self.subTest(original=original):
                 self.assertEqual(substitute(original, self.rules), expected)
 
+    def test_color_boundaries_and_dynamic_values(self):
+        cases = {
+            "une\n{1a06ff000001}perche d'Hyrule{1a06ff000000}": "un\n{1a06ff000001}achigan du Kébec{1a06ff000000}",
+            "un\n{1a06ff000001}silure de Toal{1a06ff000000}": "une\n{1a06ff000001}barbotte de St-Lin{1a06ff000000}",
+            "une {1a06ff000001}larve d'abeille{1a06ff000000}": "un {1a06ff000001}ver blanc{1a06ff000000}",
+            "une\n{1a06ff000001}perche d'Hyrule {1a06ff000000}de {1a05050008}!": "un\n{1a06ff000001}achigan du Kébec {1a06ff000000}de {1a05050008}!",
+            "un {1a05050008} silure de Toal": "un {1a05050008} barbotte de St-Lin",
+            "{1a06ff000001}GOUJON{1a06ff000000}": "{1a06ff000001}MÉNÉ{1a06ff000000}",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
     def test_unique_ownership(self):
         groups = rule_groups(self.document)
         self.assertEqual(groups["silure de toal"], {("peche", "Silure de Toal", "Barbotte de St-Lin")})

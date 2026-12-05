@@ -9,6 +9,46 @@
         "original": "écrans de quête",
         "localized": "aventures",
         "proper": false
+      },
+      {
+        "original": "à l'écran de quête",
+        "localized": "au menu Aventure",
+        "proper": false
+      },
+      {
+        "original": "à l’écran de quête",
+        "localized": "au menu Aventure",
+        "proper": false
+      },
+      {
+        "original": "sur l'écran de quête",
+        "localized": "dans le menu Aventure",
+        "proper": false
+      },
+      {
+        "original": "sur l’écran de quête",
+        "localized": "dans le menu Aventure",
+        "proper": false
+      },
+      {
+        "original": "à l'{1a06ff000001}écran de quête",
+        "localized": "au menu {1a06ff000001}Aventure",
+        "proper": false
+      },
+      {
+        "original": "à l’{1a06ff000001}écran de quête",
+        "localized": "au menu {1a06ff000001}Aventure",
+        "proper": false
+      },
+      {
+        "original": "sur l'{1a06ff000001}écran de quête",
+        "localized": "dans le menu {1a06ff000001}Aventure",
+        "proper": false
+      },
+      {
+        "original": "sur l’{1a06ff000001}écran de quête",
+        "localized": "dans le menu {1a06ff000001}Aventure",
+        "proper": false
       }
     ]
   },
@@ -383,7 +423,13 @@
     "localized": "Progression",
     "scope": "interface",
     "proper": false,
-    "terms": []
+    "terms": [
+      {
+        "original": "sauvegarder votre progression",
+        "localized": "sauvegarder ta progression",
+        "proper": false
+      }
+    ]
   },
   {
     "original": "Voulez-vous sauvegarder ?",
@@ -484,6 +530,54 @@
       {
         "original": "Vous n’avez pas",
         "localized": "T'as pas",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Vous avez attrapé",
+    "localized": "T'as attrapé",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Vous avez pêchés",
+    "localized": "T'as pêchés",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Vous pouvez",
+    "localized": "Tu peux",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Vous voulez",
+    "localized": "Tu veux",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "À foison",
+    "localized": "En masse",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Ce n'est pas la peine",
+    "localized": "Ça vaut pas la peine",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ce n’est pas la peine",
+        "localized": "Ça vaut pas la peine",
         "proper": false
       }
     ]

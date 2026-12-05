@@ -32,6 +32,22 @@ class InterfaceTests(unittest.TestCase):
         self.assertEqual(substitute("Carnet de pêche au coup", self.interface), "Journal de pêche")
         self.assertEqual(substitute("Appuyez sur START", self.normal), "Appuyez sur START")
 
+    def test_colored_menu_and_partial_tutoiement(self):
+        cases = {
+            "Sauvegarder votre progression": "Sauvegarder ta progression",
+            "à l'{1a06ff000001}écran de quête{1a06ff000000}": "au menu {1a06ff000001}Aventure{1a06ff000000}",
+            "sur l'{1a06ff000001}écran de quête{1a06ff000000}": "dans le menu {1a06ff000001}Aventure{1a06ff000000}",
+            "Vous avez attrapé une\n{1a06ff000001}perche d'Hyrule{1a06ff000000}!": "T'as attrapé un\n{1a06ff000001}achigan du Kébec{1a06ff000000}!",
+            "Vous pouvez en pêcher quand vous\nvoulez.": "Tu peux en pêcher quand tu\nveux.",
+            "Poissons que vous avez pêchés.": "Poissons que t'as pêchés.",
+            "Ce\nn'est pas la peine.": "Ça\nvaut pas la peine.",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.interface), expected)
+        self.assertEqual(substitute("Vous avez attrapé une\n{1a06ff000001}perche d'Hyrule{1a06ff000000}!", self.normal),
+                         "Vous avez attrapé un\n{1a06ff000001}achigan du Kébec{1a06ff000000}!")
+
     def test_generate_requires_approval_and_matching_hash(self):
         data = b"fixture"
         parsed = {"entry_size": 20, "messages": [

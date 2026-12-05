@@ -11,6 +11,12 @@ GLOSSARY_DIR = ROOT / "glossary"
 GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions", "vocabulary", "syntax", "fish", "interface")
 INTERFACE_SCOPE = ROOT / "translations" / "interface_messages.json"
 LINGUISTIC_SECTIONS = ("expressions", "vocabulary", "syntax")
+# Only the two observed color controls may be crossed by a word separator.
+# All dynamic values, buttons and other controls remain hard boundaries.
+COLOR_CONTROL = r"\{1a06ff00000[01]\}"
+COLOR_SEPARATOR = rf"(?:{COLOR_CONTROL})*[ \n]+(?:[ \n]|{COLOR_CONTROL})*"
+CONTROL = r"\{1a[0-9a-fA-F]*\}|\{byte:[0-9a-fA-F]{2}\}"
+HARD_CONTROL = r"\{1a(?!06ff00000[01]\})[0-9a-fA-F]*\}|\{byte:[0-9a-fA-F]{2}\}"
 
 
 def load_glossary(directory=GLOSSARY_DIR):
@@ -106,14 +112,15 @@ def compile_rules(document, *, protect_context=True, include_interface=False):
     # Longer expressions take precedence. Match across ordinary spaces/newlines,
     # but keep original separators when the replacement has the same word count.
     def pattern(old):
-        exact = r"[ \n]+".join(re.escape(word) for word in old.split())
+        separator = r"[ \n]+" if re.search(COLOR_CONTROL, old, re.IGNORECASE) else COLOR_SEPARATOR
+        exact = separator.join(re.escape(word) for word in old.split())
         if old.casefold() in case_sensitive:
-            upper = r"[ \n]+".join(re.escape(word) for word in old.upper().split())
+            upper = separator.join(re.escape(word) for word in old.upper().split())
             return "(?-i:" + exact + "|" + upper + ")"
         return exact
     patterns = [pattern(old)
                 for old, _, _ in sorted(rules.values(), key=lambda r: -len(r[0]))]
-    expression = re.compile(r"(?<!\w)(?:" + "|".join(patterns) + r")(?!\w)", re.IGNORECASE)
+    expression = re.compile(COLOR_CONTROL + r"|(?<!\w)(?:" + "|".join(patterns) + r")(?!\w)", re.IGNORECASE)
     return rules, expression
 
 def rule_groups(document):
@@ -147,29 +154,48 @@ def substitute(text, compiled, matched=None):
     rules, expression = compiled
     def replace(match):
         original = match.group()
+        if re.fullmatch(COLOR_CONTROL, original, re.IGNORECASE):
+            return original
         key = re.sub(r"[ \n]+", " ", original).casefold()
+        explicit = key in rules
+        if not explicit:
+            key = re.sub(COLOR_SEPARATOR, " ", original, flags=re.IGNORECASE).casefold()
         old, new, proper = rules[key]
         if old == new:
             return original
-        if original.isupper():
+        visible = re.sub(COLOR_CONTROL, "", original, flags=re.IGNORECASE)
+        if visible.isupper():
             new = new.upper()
         elif not proper:
-            new = new[:1].upper() + new[1:] if original[0].isupper() else new[:1].lower() + new[1:]
-        separators = re.findall(r"[ \n]+", original)
+            new = new[:1].upper() + new[1:] if visible[0].isupper() else new[:1].lower() + new[1:]
+        separator = r"[ \n]+" if explicit else COLOR_SEPARATOR
+        separators = re.findall(separator, original, flags=re.IGNORECASE)
         words = new.split()
         if len(words) >= len(separators) + 1:
             new = words[0] + "".join(sep + word for sep, word in zip(separators, words[1:]))
             remaining = words[len(separators) + 1:]
             if remaining:
                 new += " " + " ".join(remaining)
-        elif "\n" in original:
-            # Do not remove a line break automatically.
+        elif "\n" in original or (not explicit and re.search(COLOR_CONTROL, original, re.IGNORECASE)):
+            # Never discard a line break or an implicit color boundary.
             return original
+        # Explicit colored variants may move a color boundary to the intended
+        # word, but must preserve the original sequence of control bytes.
+        before = re.findall(CONTROL, original, re.IGNORECASE)
+        after = re.findall(CONTROL, new, re.IGNORECASE)
+        if [c.casefold() for c in before] != [c.casefold() for c in after]:
+            return original
+        if original.count("\n") != new.count("\n"):
+            return original
+        # Preserve the spelling of the original tokens, even in uppercase text.
+        tokens = iter(before)
+        new = re.sub(CONTROL, lambda _: next(tokens), new, flags=re.IGNORECASE)
         if matched is not None and new != original:
             matched.append((key, original, new))
         return new
-    # Never substitute inside encoded control tokens.
-    chunks = re.split(r"(\{1a[0-9a-fA-F]*\}|\{byte:[0-9a-fA-F]{2}\})", text)
+    # Color controls are transparent only inside a word separator or an explicit
+    # colored variant. Standalone controls are matched and returned unchanged.
+    chunks = re.split("(" + HARD_CONTROL + ")", text, flags=re.IGNORECASE)
     return "".join(chunk if i % 2 else expression.sub(replace, chunk)
                    for i, chunk in enumerate(chunks))
 

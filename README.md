@@ -122,6 +122,10 @@ sont à valider selon le personnage et le sens du dialogue, puis à enregistrer 
 par `apply --glossary` tant que leur entrée reste contextuelle.
 
 Les substitutions se font en une seule passe, sans réappliquer les règles au texte produit.
+Les deux codes de couleur observés peuvent être traversés entre des mots pour conserver
+les accords grammaticaux. Les boutons, valeurs dynamiques et autres codes restent des
+frontières strictes. Les variantes colorées explicites conservent la séquence des codes
+et le nombre de retours à la ligne. Les cas non pris en charge restent à vérifier en jeu.
 Une expression plus longue d'un autre mode est protégée si elle commence par une règle
 plus courte du mode actif (par exemple « Tu as du mal » face à « Tu as »).
 Les conflits exacts entre traductions actives ou entre modes déclenchent une erreur.
