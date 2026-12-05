@@ -1,0 +1,726 @@
+[
+  {
+    "english": "Ook",
+    "original": "Alpha",
+    "localized": "Face de pet",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "King Bulblin",
+    "original": "Roi Bulblin",
+    "localized": "Chef des bums",
+    "automatic": true
+  },
+  {
+    "english": "Dangoro",
+    "original": "Dangoross",
+    "localized": "Roch Balboa",
+    "automatic": true
+  },
+  {
+    "english": "Deku Toad",
+    "original": "Crapaud Mojo",
+    "localized": "Gros Ouaouaron",
+    "automatic": true
+  },
+  {
+    "english": "Death Sword",
+    "original": "Faucheur",
+    "localized": "Épée du Yable",
+    "automatic": true,
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "le Faucheur",
+        "localized": "l'Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "un Faucheur",
+        "localized": "une Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "ce Faucheur",
+        "localized": "cette Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "du Faucheur",
+        "localized": "de l'Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "au Faucheur",
+        "localized": "à l'Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "mon Faucheur",
+        "localized": "mon Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "ton Faucheur",
+        "localized": "ton Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      },
+      {
+        "original": "son Faucheur",
+        "localized": "son Épée du Yable",
+        "proper": false,
+        "case_sensitive": true
+      }
+    ]
+  },
+  {
+    "english": "Deku Baba",
+    "original": "Mojo Baba",
+    "localized": "Herbe à poux",
+    "automatic": true
+  },
+  {
+    "english": "Diababa",
+    "original": "Dionéa",
+    "localized": "Maudite Herbe à poux",
+    "automatic": true
+  },
+  {
+    "english": "Stallord",
+    "original": "Humbaba",
+    "localized": "Bonhomme Sept-Heures",
+    "automatic": true
+  },
+  {
+    "english": "Blizzeta",
+    "original": "Blizzarnia",
+    "localized": "Dame Blanche",
+    "automatic": true
+  },
+  {
+    "english": "Morpheel",
+    "original": "Octolacanthe",
+    "localized": "Ashuaps",
+    "automatic": true
+  },
+  {
+    "english": "Skull Kid",
+    "original": "Skull Kid",
+    "localized": "Ti-Lutin",
+    "automatic": true
+  },
+  {
+    "english": "Armogohma",
+    "original": "Golgohma",
+    "localized": "Grosse Bebitte",
+    "automatic": true
+  },
+  {
+    "english": "Aeralfos",
+    "original": "Aéralfos",
+    "localized": "Couleuvre Volante",
+    "automatic": true
+  },
+  {
+    "english": "Phantom Zant",
+    "original": "Xanto spectral",
+    "localized": "Jean-Fantôme",
+    "automatic": true
+  },
+  {
+    "english": "Fyrus",
+    "original": "Magmaudit",
+    "localized": "Roch Brûlé",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Magdoflamoth",
+        "localized": "Roch Brûlé",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Argorok",
+    "original": "Pyrodactilus",
+    "localized": "Grand-Queue",
+    "automatic": true
+  },
+  {
+    "english": "Darkhammer",
+    "original": "Marteleur",
+    "localized": "Gros Boulet",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "Darknut",
+    "original": "Darknut",
+    "localized": "Chevalier noir",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Darknuts",
+        "localized": "Chevaliers noirs",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Bokoblin",
+    "original": "Bokoblin",
+    "localized": "Ti-Bum",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Bokoblins",
+        "localized": "Ti-Bums",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Bulblin",
+    "original": "Bulblin",
+    "localized": "Bum",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Bulblins",
+        "localized": "Bums",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Bullbo",
+    "original": "Bullbo",
+    "localized": "Cochon bleu",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Bullbos",
+        "localized": "Cochons bleus",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Chu",
+    "original": "Blob",
+    "localized": "Sloche",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Blobs",
+        "localized": "Sloches",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Lizalfos",
+    "original": "Lézalfos",
+    "localized": "Couleuvre",
+    "automatic": true
+  },
+  {
+    "english": "Dynalfos",
+    "original": "Dinolfos",
+    "localized": "Grosse Couleuvre",
+    "automatic": true
+  },
+  {
+    "english": "Dodongo",
+    "original": "Dodongo",
+    "localized": "Pète-feu",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Dodongos",
+        "localized": "Pète-feu",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Freezard",
+    "original": "Mr. Freezard",
+    "localized": "Bonhomme Frette",
+    "automatic": true
+  },
+  {
+    "english": "Guay",
+    "original": "Kor-Bec",
+    "localized": "Corneille",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Kor-Becs",
+        "localized": "Corneilles",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Kargarok",
+    "original": "Kargoroc",
+    "localized": "Mouette",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Kargaroc",
+        "localized": "Mouette",
+        "proper": true
+      },
+      {
+        "original": "Kargoroc des Ombres",
+        "localized": "Mouette des Ombres",
+        "proper": true
+      },
+      {
+        "original": "Kargaroc des Ombres",
+        "localized": "Mouette des Ombres",
+        "proper": true
+      },
+      {
+        "original": "Kargorocs",
+        "localized": "Mouettes",
+        "proper": true
+      },
+      {
+        "original": "Kargarocs",
+        "localized": "Mouettes",
+        "proper": true
+      },
+      {
+        "original": "Kargorocs des Ombres",
+        "localized": "Mouettes des Ombres",
+        "proper": true
+      },
+      {
+        "original": "Kargarocs des Ombres",
+        "localized": "Mouettes des Ombres",
+        "proper": true
+      },
+      {
+        "original": "un Kargoroc",
+        "localized": "une Mouette",
+        "proper": false
+      },
+      {
+        "original": "le Kargoroc",
+        "localized": "la Mouette",
+        "proper": false
+      },
+      {
+        "original": "ce Kargoroc",
+        "localized": "cette Mouette",
+        "proper": false
+      },
+      {
+        "original": "du Kargoroc",
+        "localized": "de la Mouette",
+        "proper": false
+      },
+      {
+        "original": "au Kargoroc",
+        "localized": "à la Mouette",
+        "proper": false
+      },
+      {
+        "original": "mon Kargoroc",
+        "localized": "ma Mouette",
+        "proper": false
+      },
+      {
+        "original": "ton Kargoroc",
+        "localized": "ta Mouette",
+        "proper": false
+      },
+      {
+        "original": "son Kargoroc",
+        "localized": "sa Mouette",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargoroc",
+        "localized": "aucune Mouette",
+        "proper": false
+      },
+      {
+        "original": "tout Kargoroc",
+        "localized": "toute Mouette",
+        "proper": false
+      },
+      {
+        "original": "un Kargaroc",
+        "localized": "une Mouette",
+        "proper": false
+      },
+      {
+        "original": "le Kargaroc",
+        "localized": "la Mouette",
+        "proper": false
+      },
+      {
+        "original": "ce Kargaroc",
+        "localized": "cette Mouette",
+        "proper": false
+      },
+      {
+        "original": "du Kargaroc",
+        "localized": "de la Mouette",
+        "proper": false
+      },
+      {
+        "original": "au Kargaroc",
+        "localized": "à la Mouette",
+        "proper": false
+      },
+      {
+        "original": "mon Kargaroc",
+        "localized": "ma Mouette",
+        "proper": false
+      },
+      {
+        "original": "ton Kargaroc",
+        "localized": "ta Mouette",
+        "proper": false
+      },
+      {
+        "original": "son Kargaroc",
+        "localized": "sa Mouette",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargaroc",
+        "localized": "aucune Mouette",
+        "proper": false
+      },
+      {
+        "original": "tout Kargaroc",
+        "localized": "toute Mouette",
+        "proper": false
+      },
+      {
+        "original": "un Kargoroc des Ombres",
+        "localized": "une Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "le Kargoroc des Ombres",
+        "localized": "la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ce Kargoroc des Ombres",
+        "localized": "cette Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "du Kargoroc des Ombres",
+        "localized": "de la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "au Kargoroc des Ombres",
+        "localized": "à la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "mon Kargoroc des Ombres",
+        "localized": "ma Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ton Kargoroc des Ombres",
+        "localized": "ta Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "son Kargoroc des Ombres",
+        "localized": "sa Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargoroc des Ombres",
+        "localized": "aucune Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tout Kargoroc des Ombres",
+        "localized": "toute Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "un Kargaroc des Ombres",
+        "localized": "une Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "le Kargaroc des Ombres",
+        "localized": "la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ce Kargaroc des Ombres",
+        "localized": "cette Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "du Kargaroc des Ombres",
+        "localized": "de la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "au Kargaroc des Ombres",
+        "localized": "à la Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "mon Kargaroc des Ombres",
+        "localized": "ma Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "ton Kargaroc des Ombres",
+        "localized": "ta Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "son Kargaroc des Ombres",
+        "localized": "sa Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "aucun Kargaroc des Ombres",
+        "localized": "aucune Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tout Kargaroc des Ombres",
+        "localized": "toute Mouette des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargorocs",
+        "localized": "toutes les Mouettes",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargarocs",
+        "localized": "toutes les Mouettes",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargorocs des Ombres",
+        "localized": "toutes les Mouettes des Ombres",
+        "proper": false
+      },
+      {
+        "original": "tous les Kargarocs des Ombres",
+        "localized": "toutes les Mouettes des Ombres",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "english": "Keese",
+    "original": "Chauve-Souris",
+    "localized": "Chauve-souris",
+    "automatic": false
+  },
+  {
+    "english": "Poe",
+    "original": "Grand Spectre",
+    "localized": "Revenant",
+    "automatic": true,
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "Grands Spectres",
+        "localized": "Revenants",
+        "proper": true,
+        "case_sensitive": true
+      },
+      {
+        "original": "Spectre",
+        "localized": "Revenant",
+        "proper": true,
+        "case_sensitive": true
+      },
+      {
+        "original": "Spectres",
+        "localized": "Revenants",
+        "proper": true,
+        "case_sensitive": true
+      }
+    ]
+  },
+  {
+    "english": "ReDead Knight",
+    "original": "Effroi",
+    "localized": "Croque-mort",
+    "automatic": true,
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "Effrois",
+        "localized": "Croque-morts",
+        "proper": true,
+        "case_sensitive": true
+      }
+    ]
+  },
+  {
+    "english": "Skulltula",
+    "original": "Skulltula",
+    "localized": "Bebitte à huit pattes",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Skulltulas",
+        "localized": "Bebittes à huit pattes",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Stalfos",
+    "original": "Stalfos",
+    "localized": "Sac d'os",
+    "automatic": true
+  },
+  {
+    "english": "Stalkin",
+    "original": "Sakdoss",
+    "localized": "Ti-Sac-d'os",
+    "automatic": true
+  },
+  {
+    "english": "Tektite",
+    "original": "Tektite",
+    "localized": "Sauteux",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Tektites",
+        "localized": "Sauteux",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "White Wolfos",
+    "original": "Lobo Blanc",
+    "localized": "Loup-garou",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Lobos Blancs",
+        "localized": "Loups-garous",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Shadow Beast",
+    "original": "Agent du Crépuscule",
+    "localized": "Bête noire",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Agents du Crépuscule",
+        "localized": "Bêtes noires",
+        "proper": true
+      },
+      {
+        "original": "un Agent du Crépuscule",
+        "localized": "une Bête noire",
+        "proper": false
+      },
+      {
+        "original": "l'Agent du Crépuscule",
+        "localized": "la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "l’Agent du Crépuscule",
+        "localized": "la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "cet Agent du Crépuscule",
+        "localized": "cette Bête noire",
+        "proper": false
+      },
+      {
+        "original": "mon Agent du Crépuscule",
+        "localized": "ma Bête noire",
+        "proper": false
+      },
+      {
+        "original": "ton Agent du Crépuscule",
+        "localized": "ta Bête noire",
+        "proper": false
+      },
+      {
+        "original": "son Agent du Crépuscule",
+        "localized": "sa Bête noire",
+        "proper": false
+      },
+      {
+        "original": "aucun Agent du Crépuscule",
+        "localized": "aucune Bête noire",
+        "proper": false
+      },
+      {
+        "original": "tout Agent du Crépuscule",
+        "localized": "toute Bête noire",
+        "proper": false
+      },
+      {
+        "original": "de l'Agent du Crépuscule",
+        "localized": "de la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "de l’Agent du Crépuscule",
+        "localized": "de la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "à l'Agent du Crépuscule",
+        "localized": "à la Bête noire",
+        "proper": false
+      },
+      {
+        "original": "à l’Agent du Crépuscule",
+        "localized": "à la Bête noire",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "english": "Shadow Insect",
+    "original": "Insecte des Ombres",
+    "localized": "Maringouin",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Insectes des Ombres",
+        "localized": "Maringouins",
+        "proper": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,3218 @@
+[
+  {
+    "english": "Slingshot",
+    "original": "Lance-pierres",
+    "localized": "Tire-pois",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Lance-pierre",
+        "localized": "Tire-pois"
+      }
+    ]
+  },
+  {
+    "english": "Lantern",
+    "original": "Lanterne",
+    "localized": "Fanal",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "huile à lanterne",
+        "localized": "huile à fanal"
+      },
+      {
+        "original": "huile pour lanterne",
+        "localized": "huile pour fanal"
+      },
+      {
+        "original": "lanternes",
+        "localized": "fanaux"
+      },
+      {
+        "original": "une lanterne",
+        "localized": "un fanal"
+      },
+      {
+        "original": "la lanterne",
+        "localized": "le fanal"
+      },
+      {
+        "original": "cette lanterne",
+        "localized": "ce fanal"
+      },
+      {
+        "original": "ma lanterne",
+        "localized": "mon fanal"
+      },
+      {
+        "original": "ta lanterne",
+        "localized": "ton fanal"
+      },
+      {
+        "original": "sa lanterne",
+        "localized": "son fanal"
+      },
+      {
+        "original": "de la lanterne",
+        "localized": "du fanal"
+      },
+      {
+        "original": "à la lanterne",
+        "localized": "au fanal"
+      },
+      {
+        "original": "toute lanterne",
+        "localized": "tout fanal"
+      },
+      {
+        "original": "aucune lanterne",
+        "localized": "aucun fanal"
+      },
+      {
+        "original": "lanterne allumée",
+        "localized": "fanal allumé"
+      },
+      {
+        "original": "lanterne éteinte",
+        "localized": "fanal éteint"
+      },
+      {
+        "original": "une lanterne allumée",
+        "localized": "un fanal allumé"
+      },
+      {
+        "original": "une lanterne éteinte",
+        "localized": "un fanal éteint"
+      },
+      {
+        "original": "la lanterne allumée",
+        "localized": "le fanal allumé"
+      },
+      {
+        "original": "la lanterne éteinte",
+        "localized": "le fanal éteint"
+      },
+      {
+        "original": "cette lanterne allumée",
+        "localized": "ce fanal allumé"
+      },
+      {
+        "original": "cette lanterne éteinte",
+        "localized": "ce fanal éteint"
+      },
+      {
+        "original": "ma lanterne allumée",
+        "localized": "mon fanal allumé"
+      },
+      {
+        "original": "ma lanterne éteinte",
+        "localized": "mon fanal éteint"
+      },
+      {
+        "original": "ta lanterne allumée",
+        "localized": "ton fanal allumé"
+      },
+      {
+        "original": "ta lanterne éteinte",
+        "localized": "ton fanal éteint"
+      },
+      {
+        "original": "sa lanterne allumée",
+        "localized": "son fanal allumé"
+      },
+      {
+        "original": "sa lanterne éteinte",
+        "localized": "son fanal éteint"
+      },
+      {
+        "original": "de la lanterne allumée",
+        "localized": "du fanal allumé"
+      },
+      {
+        "original": "de la lanterne éteinte",
+        "localized": "du fanal éteint"
+      },
+      {
+        "original": "à la lanterne allumée",
+        "localized": "au fanal allumé"
+      },
+      {
+        "original": "à la lanterne éteinte",
+        "localized": "au fanal éteint"
+      },
+      {
+        "original": "toute lanterne allumée",
+        "localized": "tout fanal allumé"
+      },
+      {
+        "original": "toute lanterne éteinte",
+        "localized": "tout fanal éteint"
+      },
+      {
+        "original": "aucune lanterne allumée",
+        "localized": "aucun fanal allumé"
+      },
+      {
+        "original": "aucune lanterne éteinte",
+        "localized": "aucun fanal éteint"
+      },
+      {
+        "original": "lanternes allumées",
+        "localized": "fanaux allumés"
+      },
+      {
+        "original": "lanternes éteintes",
+        "localized": "fanaux éteints"
+      }
+    ]
+  },
+  {
+    "english": "Iron Boots",
+    "original": "Bottes de fer",
+    "localized": "Bottes à cap",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Bottes de plomb",
+        "localized": "Bottes à cap"
+      },
+      {
+        "original": "botte de plomb",
+        "localized": "botte à cap"
+      },
+      {
+        "original": "botte de fer",
+        "localized": "botte à cap"
+      }
+    ]
+  },
+  {
+    "english": "Hero's Bow",
+    "original": "Arc du Héros",
+    "localized": "Arc à flèches",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Spinner",
+    "original": "Aérouage",
+    "localized": "Toupie",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "l'aérouage",
+        "localized": "la toupie"
+      },
+      {
+        "original": "l’aérouage",
+        "localized": "la toupie"
+      },
+      {
+        "original": "un aérouage",
+        "localized": "une toupie"
+      },
+      {
+        "original": "cet aérouage",
+        "localized": "cette toupie"
+      },
+      {
+        "original": "de l'aérouage",
+        "localized": "de la toupie"
+      },
+      {
+        "original": "de l’aérouage",
+        "localized": "de la toupie"
+      },
+      {
+        "original": "à l'aérouage",
+        "localized": "à la toupie"
+      },
+      {
+        "original": "à l’aérouage",
+        "localized": "à la toupie"
+      },
+      {
+        "original": "ton aérouage",
+        "localized": "ta toupie"
+      },
+      {
+        "original": "mon aérouage",
+        "localized": "ma toupie"
+      }
+    ]
+  },
+  {
+    "english": "Hawkeye",
+    "original": "Œil de faucon",
+    "localized": "Longue-vue",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Oeil de faucon",
+        "localized": "Longue-vue"
+      },
+      {
+        "original": "Œil du faucon",
+        "localized": "Longue-vue"
+      },
+      {
+        "original": "Oeil du faucon",
+        "localized": "Longue-vue"
+      },
+      {
+        "original": "l'œil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’œil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un œil de faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet œil de faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'œil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’œil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'œil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’œil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton œil de faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon œil de faucon",
+        "localized": "ma longue-vue"
+      },
+      {
+        "original": "l'oeil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’oeil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un oeil de faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet oeil de faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'oeil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’oeil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'oeil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’oeil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton oeil de faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon oeil de faucon",
+        "localized": "ma longue-vue"
+      },
+      {
+        "original": "l'œil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’œil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un œil du faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet œil du faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'œil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’œil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'œil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’œil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton œil du faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon œil du faucon",
+        "localized": "ma longue-vue"
+      },
+      {
+        "original": "l'oeil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’oeil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un oeil du faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet oeil du faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'oeil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’oeil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'oeil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’oeil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton oeil du faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon oeil du faucon",
+        "localized": "ma longue-vue"
+      }
+    ]
+  },
+  {
+    "english": "Horse Call",
+    "original": "Lien de l'Amitié",
+    "localized": "Sifflet à joual",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Lien de l’Amitié",
+        "localized": "Sifflet à joual"
+      }
+    ]
+  },
+  {
+    "english": "Wooden Sword",
+    "original": "Épée de bois",
+    "localized": "Bout de bois",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "l'épée de bois",
+        "localized": "le bout de bois"
+      },
+      {
+        "original": "l’épée de bois",
+        "localized": "le bout de bois"
+      },
+      {
+        "original": "une épée de bois",
+        "localized": "un bout de bois"
+      },
+      {
+        "original": "cette épée de bois",
+        "localized": "ce bout de bois"
+      },
+      {
+        "original": "de l'épée de bois",
+        "localized": "du bout de bois"
+      },
+      {
+        "original": "de l’épée de bois",
+        "localized": "du bout de bois"
+      },
+      {
+        "original": "à l'épée de bois",
+        "localized": "au bout de bois"
+      },
+      {
+        "original": "à l’épée de bois",
+        "localized": "au bout de bois"
+      },
+      {
+        "original": "ton épée de bois",
+        "localized": "ton bout de bois"
+      },
+      {
+        "original": "mon épée de bois",
+        "localized": "mon bout de bois"
+      }
+    ]
+  },
+  {
+    "english": "Wooden Shield",
+    "original": "Bouclier de bois",
+    "localized": "Bouclier en bois",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Hero's Clothes",
+    "original": "Tenue du héros",
+    "localized": "Soute verte",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Tenue du héros de légende",
+        "localized": "Soute verte"
+      },
+      {
+        "original": "vêtements du héros",
+        "localized": "soute verte"
+      }
+    ]
+  },
+  {
+    "english": "Magic Armor",
+    "original": "Armure magique",
+    "localized": "Armure de riche",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Rupee",
+    "original": "Rubis",
+    "localized": "Piasse",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "un rubis",
+        "localized": "une piasse"
+      },
+      {
+        "original": "le rubis",
+        "localized": "la piasse"
+      },
+      {
+        "original": "ce rubis",
+        "localized": "cette piasse"
+      },
+      {
+        "original": "du rubis",
+        "localized": "de la piasse"
+      },
+      {
+        "original": "rubis vert",
+        "localized": "piasse verte"
+      },
+      {
+        "original": "rubis bleu",
+        "localized": "piasse bleue"
+      },
+      {
+        "original": "rubis rouge",
+        "localized": "piasse rouge"
+      },
+      {
+        "original": "rubis jaune",
+        "localized": "piasse jaune"
+      },
+      {
+        "original": "rubis violet",
+        "localized": "piasse violette"
+      },
+      {
+        "original": "rubis orange",
+        "localized": "piasse orange"
+      },
+      {
+        "original": "rubis argenté",
+        "localized": "piasse argentée"
+      },
+      {
+        "original": "des rubis",
+        "localized": "des piasses"
+      },
+      {
+        "original": "les rubis",
+        "localized": "les piasses"
+      },
+      {
+        "original": "2 rubis",
+        "localized": "2 piasses"
+      },
+      {
+        "original": "3 rubis",
+        "localized": "3 piasses"
+      },
+      {
+        "original": "4 rubis",
+        "localized": "4 piasses"
+      },
+      {
+        "original": "5 rubis",
+        "localized": "5 piasses"
+      },
+      {
+        "original": "6 rubis",
+        "localized": "6 piasses"
+      },
+      {
+        "original": "7 rubis",
+        "localized": "7 piasses"
+      },
+      {
+        "original": "8 rubis",
+        "localized": "8 piasses"
+      },
+      {
+        "original": "9 rubis",
+        "localized": "9 piasses"
+      },
+      {
+        "original": "10 rubis",
+        "localized": "10 piasses"
+      },
+      {
+        "original": "20 rubis",
+        "localized": "20 piasses"
+      },
+      {
+        "original": "30 rubis",
+        "localized": "30 piasses"
+      },
+      {
+        "original": "50 rubis",
+        "localized": "50 piasses"
+      },
+      {
+        "original": "100 rubis",
+        "localized": "100 piasses"
+      },
+      {
+        "original": "200 rubis",
+        "localized": "200 piasses"
+      },
+      {
+        "original": "300 rubis",
+        "localized": "300 piasses"
+      },
+      {
+        "original": "500 rubis",
+        "localized": "500 piasses"
+      },
+      {
+        "original": "600 rubis",
+        "localized": "600 piasses"
+      },
+      {
+        "original": "1000 rubis",
+        "localized": "1000 piasses"
+      },
+      {
+        "original": "1 rubis",
+        "localized": "1 piasse"
+      },
+      {
+        "original": "un rubis vert",
+        "localized": "une piasse verte"
+      },
+      {
+        "original": "au rubis",
+        "localized": "à la piasse"
+      },
+      {
+        "original": "mon rubis",
+        "localized": "ma piasse"
+      },
+      {
+        "original": "ton rubis",
+        "localized": "ta piasse"
+      },
+      {
+        "original": "son rubis",
+        "localized": "sa piasse"
+      },
+      {
+        "original": "chaque rubis",
+        "localized": "chaque piasse"
+      },
+      {
+        "original": "aucun rubis",
+        "localized": "aucune piasse"
+      },
+      {
+        "original": "tout rubis",
+        "localized": "toute piasse"
+      },
+      {
+        "original": "ces rubis",
+        "localized": "ces piasses"
+      },
+      {
+        "original": "aux rubis",
+        "localized": "aux piasses"
+      },
+      {
+        "original": "mes rubis",
+        "localized": "mes piasses"
+      },
+      {
+        "original": "tes rubis",
+        "localized": "tes piasses"
+      },
+      {
+        "original": "ses rubis",
+        "localized": "ses piasses"
+      },
+      {
+        "original": "plusieurs rubis",
+        "localized": "plusieurs piasses"
+      },
+      {
+        "original": "quelques rubis",
+        "localized": "quelques piasses"
+      },
+      {
+        "original": "combien de rubis",
+        "localized": "combien de piasses"
+      },
+      {
+        "original": "beaucoup de rubis",
+        "localized": "beaucoup de piasses"
+      },
+      {
+        "original": "assez de rubis",
+        "localized": "assez de piasses"
+      },
+      {
+        "original": "tous les rubis",
+        "localized": "toutes les piasses"
+      },
+      {
+        "original": "deux rubis",
+        "localized": "deux piasses"
+      },
+      {
+        "original": "trois rubis",
+        "localized": "trois piasses"
+      },
+      {
+        "original": "quatre rubis",
+        "localized": "quatre piasses"
+      },
+      {
+        "original": "cinq rubis",
+        "localized": "cinq piasses"
+      },
+      {
+        "original": "six rubis",
+        "localized": "six piasses"
+      },
+      {
+        "original": "sept rubis",
+        "localized": "sept piasses"
+      },
+      {
+        "original": "huit rubis",
+        "localized": "huit piasses"
+      },
+      {
+        "original": "neuf rubis",
+        "localized": "neuf piasses"
+      },
+      {
+        "original": "dix rubis",
+        "localized": "dix piasses"
+      },
+      {
+        "original": "rubis verts",
+        "localized": "piasses vertes"
+      },
+      {
+        "original": "1 rubis vert",
+        "localized": "1 piasse verte"
+      },
+      {
+        "original": "le rubis vert",
+        "localized": "la piasse verte"
+      },
+      {
+        "original": "ce rubis vert",
+        "localized": "cette piasse verte"
+      },
+      {
+        "original": "du rubis vert",
+        "localized": "de la piasse verte"
+      },
+      {
+        "original": "au rubis vert",
+        "localized": "à la piasse verte"
+      },
+      {
+        "original": "mon rubis vert",
+        "localized": "ma piasse verte"
+      },
+      {
+        "original": "ton rubis vert",
+        "localized": "ta piasse verte"
+      },
+      {
+        "original": "son rubis vert",
+        "localized": "sa piasse verte"
+      },
+      {
+        "original": "chaque rubis vert",
+        "localized": "chaque piasse verte"
+      },
+      {
+        "original": "aucun rubis vert",
+        "localized": "aucune piasse verte"
+      },
+      {
+        "original": "tout rubis vert",
+        "localized": "toute piasse verte"
+      },
+      {
+        "original": "des rubis verts",
+        "localized": "des piasses vertes"
+      },
+      {
+        "original": "les rubis verts",
+        "localized": "les piasses vertes"
+      },
+      {
+        "original": "ces rubis verts",
+        "localized": "ces piasses vertes"
+      },
+      {
+        "original": "aux rubis verts",
+        "localized": "aux piasses vertes"
+      },
+      {
+        "original": "mes rubis verts",
+        "localized": "mes piasses vertes"
+      },
+      {
+        "original": "tes rubis verts",
+        "localized": "tes piasses vertes"
+      },
+      {
+        "original": "ses rubis verts",
+        "localized": "ses piasses vertes"
+      },
+      {
+        "original": "plusieurs rubis verts",
+        "localized": "plusieurs piasses vertes"
+      },
+      {
+        "original": "quelques rubis verts",
+        "localized": "quelques piasses vertes"
+      },
+      {
+        "original": "combien de rubis verts",
+        "localized": "combien de piasses vertes"
+      },
+      {
+        "original": "beaucoup de rubis verts",
+        "localized": "beaucoup de piasses vertes"
+      },
+      {
+        "original": "assez de rubis verts",
+        "localized": "assez de piasses vertes"
+      },
+      {
+        "original": "tous les rubis verts",
+        "localized": "toutes les piasses vertes"
+      },
+      {
+        "original": "deux rubis verts",
+        "localized": "deux piasses vertes"
+      },
+      {
+        "original": "trois rubis verts",
+        "localized": "trois piasses vertes"
+      },
+      {
+        "original": "quatre rubis verts",
+        "localized": "quatre piasses vertes"
+      },
+      {
+        "original": "cinq rubis verts",
+        "localized": "cinq piasses vertes"
+      },
+      {
+        "original": "six rubis verts",
+        "localized": "six piasses vertes"
+      },
+      {
+        "original": "sept rubis verts",
+        "localized": "sept piasses vertes"
+      },
+      {
+        "original": "huit rubis verts",
+        "localized": "huit piasses vertes"
+      },
+      {
+        "original": "neuf rubis verts",
+        "localized": "neuf piasses vertes"
+      },
+      {
+        "original": "dix rubis verts",
+        "localized": "dix piasses vertes"
+      },
+      {
+        "original": "rubis bleus",
+        "localized": "piasses bleues"
+      },
+      {
+        "original": "1 rubis bleu",
+        "localized": "1 piasse bleue"
+      },
+      {
+        "original": "un rubis bleu",
+        "localized": "une piasse bleue"
+      },
+      {
+        "original": "le rubis bleu",
+        "localized": "la piasse bleue"
+      },
+      {
+        "original": "ce rubis bleu",
+        "localized": "cette piasse bleue"
+      },
+      {
+        "original": "du rubis bleu",
+        "localized": "de la piasse bleue"
+      },
+      {
+        "original": "au rubis bleu",
+        "localized": "à la piasse bleue"
+      },
+      {
+        "original": "mon rubis bleu",
+        "localized": "ma piasse bleue"
+      },
+      {
+        "original": "ton rubis bleu",
+        "localized": "ta piasse bleue"
+      },
+      {
+        "original": "son rubis bleu",
+        "localized": "sa piasse bleue"
+      },
+      {
+        "original": "chaque rubis bleu",
+        "localized": "chaque piasse bleue"
+      },
+      {
+        "original": "aucun rubis bleu",
+        "localized": "aucune piasse bleue"
+      },
+      {
+        "original": "tout rubis bleu",
+        "localized": "toute piasse bleue"
+      },
+      {
+        "original": "des rubis bleus",
+        "localized": "des piasses bleues"
+      },
+      {
+        "original": "les rubis bleus",
+        "localized": "les piasses bleues"
+      },
+      {
+        "original": "ces rubis bleus",
+        "localized": "ces piasses bleues"
+      },
+      {
+        "original": "aux rubis bleus",
+        "localized": "aux piasses bleues"
+      },
+      {
+        "original": "mes rubis bleus",
+        "localized": "mes piasses bleues"
+      },
+      {
+        "original": "tes rubis bleus",
+        "localized": "tes piasses bleues"
+      },
+      {
+        "original": "ses rubis bleus",
+        "localized": "ses piasses bleues"
+      },
+      {
+        "original": "plusieurs rubis bleus",
+        "localized": "plusieurs piasses bleues"
+      },
+      {
+        "original": "quelques rubis bleus",
+        "localized": "quelques piasses bleues"
+      },
+      {
+        "original": "combien de rubis bleus",
+        "localized": "combien de piasses bleues"
+      },
+      {
+        "original": "beaucoup de rubis bleus",
+        "localized": "beaucoup de piasses bleues"
+      },
+      {
+        "original": "assez de rubis bleus",
+        "localized": "assez de piasses bleues"
+      },
+      {
+        "original": "tous les rubis bleus",
+        "localized": "toutes les piasses bleues"
+      },
+      {
+        "original": "deux rubis bleus",
+        "localized": "deux piasses bleues"
+      },
+      {
+        "original": "trois rubis bleus",
+        "localized": "trois piasses bleues"
+      },
+      {
+        "original": "quatre rubis bleus",
+        "localized": "quatre piasses bleues"
+      },
+      {
+        "original": "cinq rubis bleus",
+        "localized": "cinq piasses bleues"
+      },
+      {
+        "original": "six rubis bleus",
+        "localized": "six piasses bleues"
+      },
+      {
+        "original": "sept rubis bleus",
+        "localized": "sept piasses bleues"
+      },
+      {
+        "original": "huit rubis bleus",
+        "localized": "huit piasses bleues"
+      },
+      {
+        "original": "neuf rubis bleus",
+        "localized": "neuf piasses bleues"
+      },
+      {
+        "original": "dix rubis bleus",
+        "localized": "dix piasses bleues"
+      },
+      {
+        "original": "rubis rouges",
+        "localized": "piasses rouges"
+      },
+      {
+        "original": "1 rubis rouge",
+        "localized": "1 piasse rouge"
+      },
+      {
+        "original": "un rubis rouge",
+        "localized": "une piasse rouge"
+      },
+      {
+        "original": "le rubis rouge",
+        "localized": "la piasse rouge"
+      },
+      {
+        "original": "ce rubis rouge",
+        "localized": "cette piasse rouge"
+      },
+      {
+        "original": "du rubis rouge",
+        "localized": "de la piasse rouge"
+      },
+      {
+        "original": "au rubis rouge",
+        "localized": "à la piasse rouge"
+      },
+      {
+        "original": "mon rubis rouge",
+        "localized": "ma piasse rouge"
+      },
+      {
+        "original": "ton rubis rouge",
+        "localized": "ta piasse rouge"
+      },
+      {
+        "original": "son rubis rouge",
+        "localized": "sa piasse rouge"
+      },
+      {
+        "original": "chaque rubis rouge",
+        "localized": "chaque piasse rouge"
+      },
+      {
+        "original": "aucun rubis rouge",
+        "localized": "aucune piasse rouge"
+      },
+      {
+        "original": "tout rubis rouge",
+        "localized": "toute piasse rouge"
+      },
+      {
+        "original": "des rubis rouges",
+        "localized": "des piasses rouges"
+      },
+      {
+        "original": "les rubis rouges",
+        "localized": "les piasses rouges"
+      },
+      {
+        "original": "ces rubis rouges",
+        "localized": "ces piasses rouges"
+      },
+      {
+        "original": "aux rubis rouges",
+        "localized": "aux piasses rouges"
+      },
+      {
+        "original": "mes rubis rouges",
+        "localized": "mes piasses rouges"
+      },
+      {
+        "original": "tes rubis rouges",
+        "localized": "tes piasses rouges"
+      },
+      {
+        "original": "ses rubis rouges",
+        "localized": "ses piasses rouges"
+      },
+      {
+        "original": "plusieurs rubis rouges",
+        "localized": "plusieurs piasses rouges"
+      },
+      {
+        "original": "quelques rubis rouges",
+        "localized": "quelques piasses rouges"
+      },
+      {
+        "original": "combien de rubis rouges",
+        "localized": "combien de piasses rouges"
+      },
+      {
+        "original": "beaucoup de rubis rouges",
+        "localized": "beaucoup de piasses rouges"
+      },
+      {
+        "original": "assez de rubis rouges",
+        "localized": "assez de piasses rouges"
+      },
+      {
+        "original": "tous les rubis rouges",
+        "localized": "toutes les piasses rouges"
+      },
+      {
+        "original": "deux rubis rouges",
+        "localized": "deux piasses rouges"
+      },
+      {
+        "original": "trois rubis rouges",
+        "localized": "trois piasses rouges"
+      },
+      {
+        "original": "quatre rubis rouges",
+        "localized": "quatre piasses rouges"
+      },
+      {
+        "original": "cinq rubis rouges",
+        "localized": "cinq piasses rouges"
+      },
+      {
+        "original": "six rubis rouges",
+        "localized": "six piasses rouges"
+      },
+      {
+        "original": "sept rubis rouges",
+        "localized": "sept piasses rouges"
+      },
+      {
+        "original": "huit rubis rouges",
+        "localized": "huit piasses rouges"
+      },
+      {
+        "original": "neuf rubis rouges",
+        "localized": "neuf piasses rouges"
+      },
+      {
+        "original": "dix rubis rouges",
+        "localized": "dix piasses rouges"
+      },
+      {
+        "original": "rubis jaunes",
+        "localized": "piasses jaunes"
+      },
+      {
+        "original": "1 rubis jaune",
+        "localized": "1 piasse jaune"
+      },
+      {
+        "original": "un rubis jaune",
+        "localized": "une piasse jaune"
+      },
+      {
+        "original": "le rubis jaune",
+        "localized": "la piasse jaune"
+      },
+      {
+        "original": "ce rubis jaune",
+        "localized": "cette piasse jaune"
+      },
+      {
+        "original": "du rubis jaune",
+        "localized": "de la piasse jaune"
+      },
+      {
+        "original": "au rubis jaune",
+        "localized": "à la piasse jaune"
+      },
+      {
+        "original": "mon rubis jaune",
+        "localized": "ma piasse jaune"
+      },
+      {
+        "original": "ton rubis jaune",
+        "localized": "ta piasse jaune"
+      },
+      {
+        "original": "son rubis jaune",
+        "localized": "sa piasse jaune"
+      },
+      {
+        "original": "chaque rubis jaune",
+        "localized": "chaque piasse jaune"
+      },
+      {
+        "original": "aucun rubis jaune",
+        "localized": "aucune piasse jaune"
+      },
+      {
+        "original": "tout rubis jaune",
+        "localized": "toute piasse jaune"
+      },
+      {
+        "original": "des rubis jaunes",
+        "localized": "des piasses jaunes"
+      },
+      {
+        "original": "les rubis jaunes",
+        "localized": "les piasses jaunes"
+      },
+      {
+        "original": "ces rubis jaunes",
+        "localized": "ces piasses jaunes"
+      },
+      {
+        "original": "aux rubis jaunes",
+        "localized": "aux piasses jaunes"
+      },
+      {
+        "original": "mes rubis jaunes",
+        "localized": "mes piasses jaunes"
+      },
+      {
+        "original": "tes rubis jaunes",
+        "localized": "tes piasses jaunes"
+      },
+      {
+        "original": "ses rubis jaunes",
+        "localized": "ses piasses jaunes"
+      },
+      {
+        "original": "plusieurs rubis jaunes",
+        "localized": "plusieurs piasses jaunes"
+      },
+      {
+        "original": "quelques rubis jaunes",
+        "localized": "quelques piasses jaunes"
+      },
+      {
+        "original": "combien de rubis jaunes",
+        "localized": "combien de piasses jaunes"
+      },
+      {
+        "original": "beaucoup de rubis jaunes",
+        "localized": "beaucoup de piasses jaunes"
+      },
+      {
+        "original": "assez de rubis jaunes",
+        "localized": "assez de piasses jaunes"
+      },
+      {
+        "original": "tous les rubis jaunes",
+        "localized": "toutes les piasses jaunes"
+      },
+      {
+        "original": "deux rubis jaunes",
+        "localized": "deux piasses jaunes"
+      },
+      {
+        "original": "trois rubis jaunes",
+        "localized": "trois piasses jaunes"
+      },
+      {
+        "original": "quatre rubis jaunes",
+        "localized": "quatre piasses jaunes"
+      },
+      {
+        "original": "cinq rubis jaunes",
+        "localized": "cinq piasses jaunes"
+      },
+      {
+        "original": "six rubis jaunes",
+        "localized": "six piasses jaunes"
+      },
+      {
+        "original": "sept rubis jaunes",
+        "localized": "sept piasses jaunes"
+      },
+      {
+        "original": "huit rubis jaunes",
+        "localized": "huit piasses jaunes"
+      },
+      {
+        "original": "neuf rubis jaunes",
+        "localized": "neuf piasses jaunes"
+      },
+      {
+        "original": "dix rubis jaunes",
+        "localized": "dix piasses jaunes"
+      },
+      {
+        "original": "rubis violets",
+        "localized": "piasses violettes"
+      },
+      {
+        "original": "1 rubis violet",
+        "localized": "1 piasse violette"
+      },
+      {
+        "original": "un rubis violet",
+        "localized": "une piasse violette"
+      },
+      {
+        "original": "le rubis violet",
+        "localized": "la piasse violette"
+      },
+      {
+        "original": "ce rubis violet",
+        "localized": "cette piasse violette"
+      },
+      {
+        "original": "du rubis violet",
+        "localized": "de la piasse violette"
+      },
+      {
+        "original": "au rubis violet",
+        "localized": "à la piasse violette"
+      },
+      {
+        "original": "mon rubis violet",
+        "localized": "ma piasse violette"
+      },
+      {
+        "original": "ton rubis violet",
+        "localized": "ta piasse violette"
+      },
+      {
+        "original": "son rubis violet",
+        "localized": "sa piasse violette"
+      },
+      {
+        "original": "chaque rubis violet",
+        "localized": "chaque piasse violette"
+      },
+      {
+        "original": "aucun rubis violet",
+        "localized": "aucune piasse violette"
+      },
+      {
+        "original": "tout rubis violet",
+        "localized": "toute piasse violette"
+      },
+      {
+        "original": "des rubis violets",
+        "localized": "des piasses violettes"
+      },
+      {
+        "original": "les rubis violets",
+        "localized": "les piasses violettes"
+      },
+      {
+        "original": "ces rubis violets",
+        "localized": "ces piasses violettes"
+      },
+      {
+        "original": "aux rubis violets",
+        "localized": "aux piasses violettes"
+      },
+      {
+        "original": "mes rubis violets",
+        "localized": "mes piasses violettes"
+      },
+      {
+        "original": "tes rubis violets",
+        "localized": "tes piasses violettes"
+      },
+      {
+        "original": "ses rubis violets",
+        "localized": "ses piasses violettes"
+      },
+      {
+        "original": "plusieurs rubis violets",
+        "localized": "plusieurs piasses violettes"
+      },
+      {
+        "original": "quelques rubis violets",
+        "localized": "quelques piasses violettes"
+      },
+      {
+        "original": "combien de rubis violets",
+        "localized": "combien de piasses violettes"
+      },
+      {
+        "original": "beaucoup de rubis violets",
+        "localized": "beaucoup de piasses violettes"
+      },
+      {
+        "original": "assez de rubis violets",
+        "localized": "assez de piasses violettes"
+      },
+      {
+        "original": "tous les rubis violets",
+        "localized": "toutes les piasses violettes"
+      },
+      {
+        "original": "deux rubis violets",
+        "localized": "deux piasses violettes"
+      },
+      {
+        "original": "trois rubis violets",
+        "localized": "trois piasses violettes"
+      },
+      {
+        "original": "quatre rubis violets",
+        "localized": "quatre piasses violettes"
+      },
+      {
+        "original": "cinq rubis violets",
+        "localized": "cinq piasses violettes"
+      },
+      {
+        "original": "six rubis violets",
+        "localized": "six piasses violettes"
+      },
+      {
+        "original": "sept rubis violets",
+        "localized": "sept piasses violettes"
+      },
+      {
+        "original": "huit rubis violets",
+        "localized": "huit piasses violettes"
+      },
+      {
+        "original": "neuf rubis violets",
+        "localized": "neuf piasses violettes"
+      },
+      {
+        "original": "dix rubis violets",
+        "localized": "dix piasses violettes"
+      },
+      {
+        "original": "1 rubis orange",
+        "localized": "1 piasse orange"
+      },
+      {
+        "original": "un rubis orange",
+        "localized": "une piasse orange"
+      },
+      {
+        "original": "le rubis orange",
+        "localized": "la piasse orange"
+      },
+      {
+        "original": "ce rubis orange",
+        "localized": "cette piasse orange"
+      },
+      {
+        "original": "du rubis orange",
+        "localized": "de la piasse orange"
+      },
+      {
+        "original": "au rubis orange",
+        "localized": "à la piasse orange"
+      },
+      {
+        "original": "mon rubis orange",
+        "localized": "ma piasse orange"
+      },
+      {
+        "original": "ton rubis orange",
+        "localized": "ta piasse orange"
+      },
+      {
+        "original": "son rubis orange",
+        "localized": "sa piasse orange"
+      },
+      {
+        "original": "chaque rubis orange",
+        "localized": "chaque piasse orange"
+      },
+      {
+        "original": "aucun rubis orange",
+        "localized": "aucune piasse orange"
+      },
+      {
+        "original": "tout rubis orange",
+        "localized": "toute piasse orange"
+      },
+      {
+        "original": "des rubis orange",
+        "localized": "des piasses orange"
+      },
+      {
+        "original": "les rubis orange",
+        "localized": "les piasses orange"
+      },
+      {
+        "original": "ces rubis orange",
+        "localized": "ces piasses orange"
+      },
+      {
+        "original": "aux rubis orange",
+        "localized": "aux piasses orange"
+      },
+      {
+        "original": "mes rubis orange",
+        "localized": "mes piasses orange"
+      },
+      {
+        "original": "tes rubis orange",
+        "localized": "tes piasses orange"
+      },
+      {
+        "original": "ses rubis orange",
+        "localized": "ses piasses orange"
+      },
+      {
+        "original": "plusieurs rubis orange",
+        "localized": "plusieurs piasses orange"
+      },
+      {
+        "original": "quelques rubis orange",
+        "localized": "quelques piasses orange"
+      },
+      {
+        "original": "combien de rubis orange",
+        "localized": "combien de piasses orange"
+      },
+      {
+        "original": "beaucoup de rubis orange",
+        "localized": "beaucoup de piasses orange"
+      },
+      {
+        "original": "assez de rubis orange",
+        "localized": "assez de piasses orange"
+      },
+      {
+        "original": "tous les rubis orange",
+        "localized": "toutes les piasses orange"
+      },
+      {
+        "original": "deux rubis orange",
+        "localized": "deux piasses orange"
+      },
+      {
+        "original": "trois rubis orange",
+        "localized": "trois piasses orange"
+      },
+      {
+        "original": "quatre rubis orange",
+        "localized": "quatre piasses orange"
+      },
+      {
+        "original": "cinq rubis orange",
+        "localized": "cinq piasses orange"
+      },
+      {
+        "original": "six rubis orange",
+        "localized": "six piasses orange"
+      },
+      {
+        "original": "sept rubis orange",
+        "localized": "sept piasses orange"
+      },
+      {
+        "original": "huit rubis orange",
+        "localized": "huit piasses orange"
+      },
+      {
+        "original": "neuf rubis orange",
+        "localized": "neuf piasses orange"
+      },
+      {
+        "original": "dix rubis orange",
+        "localized": "dix piasses orange"
+      },
+      {
+        "original": "rubis argentés",
+        "localized": "piasses argentées"
+      },
+      {
+        "original": "1 rubis argenté",
+        "localized": "1 piasse argentée"
+      },
+      {
+        "original": "un rubis argenté",
+        "localized": "une piasse argentée"
+      },
+      {
+        "original": "le rubis argenté",
+        "localized": "la piasse argentée"
+      },
+      {
+        "original": "ce rubis argenté",
+        "localized": "cette piasse argentée"
+      },
+      {
+        "original": "du rubis argenté",
+        "localized": "de la piasse argentée"
+      },
+      {
+        "original": "au rubis argenté",
+        "localized": "à la piasse argentée"
+      },
+      {
+        "original": "mon rubis argenté",
+        "localized": "ma piasse argentée"
+      },
+      {
+        "original": "ton rubis argenté",
+        "localized": "ta piasse argentée"
+      },
+      {
+        "original": "son rubis argenté",
+        "localized": "sa piasse argentée"
+      },
+      {
+        "original": "chaque rubis argenté",
+        "localized": "chaque piasse argentée"
+      },
+      {
+        "original": "aucun rubis argenté",
+        "localized": "aucune piasse argentée"
+      },
+      {
+        "original": "tout rubis argenté",
+        "localized": "toute piasse argentée"
+      },
+      {
+        "original": "des rubis argentés",
+        "localized": "des piasses argentées"
+      },
+      {
+        "original": "les rubis argentés",
+        "localized": "les piasses argentées"
+      },
+      {
+        "original": "ces rubis argentés",
+        "localized": "ces piasses argentées"
+      },
+      {
+        "original": "aux rubis argentés",
+        "localized": "aux piasses argentées"
+      },
+      {
+        "original": "mes rubis argentés",
+        "localized": "mes piasses argentées"
+      },
+      {
+        "original": "tes rubis argentés",
+        "localized": "tes piasses argentées"
+      },
+      {
+        "original": "ses rubis argentés",
+        "localized": "ses piasses argentées"
+      },
+      {
+        "original": "plusieurs rubis argentés",
+        "localized": "plusieurs piasses argentées"
+      },
+      {
+        "original": "quelques rubis argentés",
+        "localized": "quelques piasses argentées"
+      },
+      {
+        "original": "combien de rubis argentés",
+        "localized": "combien de piasses argentées"
+      },
+      {
+        "original": "beaucoup de rubis argentés",
+        "localized": "beaucoup de piasses argentées"
+      },
+      {
+        "original": "assez de rubis argentés",
+        "localized": "assez de piasses argentées"
+      },
+      {
+        "original": "tous les rubis argentés",
+        "localized": "toutes les piasses argentées"
+      },
+      {
+        "original": "deux rubis argentés",
+        "localized": "deux piasses argentées"
+      },
+      {
+        "original": "trois rubis argentés",
+        "localized": "trois piasses argentées"
+      },
+      {
+        "original": "quatre rubis argentés",
+        "localized": "quatre piasses argentées"
+      },
+      {
+        "original": "cinq rubis argentés",
+        "localized": "cinq piasses argentées"
+      },
+      {
+        "original": "six rubis argentés",
+        "localized": "six piasses argentées"
+      },
+      {
+        "original": "sept rubis argentés",
+        "localized": "sept piasses argentées"
+      },
+      {
+        "original": "huit rubis argentés",
+        "localized": "huit piasses argentées"
+      },
+      {
+        "original": "neuf rubis argentés",
+        "localized": "neuf piasses argentées"
+      },
+      {
+        "original": "dix rubis argentés",
+        "localized": "dix piasses argentées"
+      }
+    ]
+  },
+  {
+    "english": "Red Potion",
+    "original": "Potion rouge",
+    "localized": "Sirop rouge",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "une potion rouge",
+        "localized": "un sirop rouge"
+      },
+      {
+        "original": "la potion rouge",
+        "localized": "le sirop rouge"
+      },
+      {
+        "original": "de la potion rouge",
+        "localized": "du sirop rouge"
+      },
+      {
+        "original": "cette potion rouge",
+        "localized": "ce sirop rouge"
+      },
+      {
+        "original": "potions rouges",
+        "localized": "sirops rouges"
+      }
+    ]
+  },
+  {
+    "english": "Blue Potion",
+    "original": "Potion bleue",
+    "localized": "Sirop bleu",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "une potion bleue",
+        "localized": "un sirop bleu"
+      },
+      {
+        "original": "la potion bleue",
+        "localized": "le sirop bleu"
+      },
+      {
+        "original": "de la potion bleue",
+        "localized": "du sirop bleu"
+      },
+      {
+        "original": "cette potion bleue",
+        "localized": "ce sirop bleu"
+      },
+      {
+        "original": "potions bleues",
+        "localized": "sirops bleus"
+      }
+    ]
+  },
+  {
+    "english": "Lantern Oil",
+    "original": "Huile de lanterne",
+    "localized": "Huile à fanal",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Chu Jelly",
+    "original": "Gelée de Blob",
+    "localized": "Sloche",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Empty Bottle",
+    "original": "Bouteille vide",
+    "localized": "Bouteille vide",
+    "automatic": false,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Wallet",
+    "original": "Bourse",
+    "localized": "Porte-piasses",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "une bourse",
+        "localized": "un porte-piasses"
+      },
+      {
+        "original": "la bourse",
+        "localized": "le porte-piasses"
+      },
+      {
+        "original": "de la bourse",
+        "localized": "du porte-piasses"
+      }
+    ]
+  },
+  {
+    "english": "Quiver",
+    "original": "Carquois",
+    "localized": "Carquois",
+    "automatic": false,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Water Bomb",
+    "original": "Bombe aquatique",
+    "localized": "Torpille",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "bombes aquatiques",
+        "localized": "torpilles"
+      }
+    ]
+  },
+  {
+    "english": "Bombling",
+    "original": "Bombinsecte",
+    "localized": "Bebitte explosive",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Hot Spring Water",
+    "original": "Eau thermale",
+    "localized": "Eau de spa",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Fused Shadow",
+    "original": "Cristal d'ombre",
+    "localized": "Masque du Yable",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Mirror of Twilight",
+    "original": "Miroir des Ombres",
+    "localized": "Miroir de l'Autre Bord",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Miroir du Crépuscule",
+        "localized": "Miroir de l'Autre Bord"
+      }
+    ]
+  },
+  {
+    "english": "Shadow Crystal",
+    "original": "Cristal noir",
+    "localized": "Roche du Yable",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Tears of Light",
+    "original": "Perle de lumière",
+    "localized": "Goutte de lumière",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "perles de lumière",
+        "localized": "gouttes de lumière"
+      }
+    ]
+  },
+  {
+    "english": "Piece of Heart",
+    "original": "Fragment de cœur",
+    "localized": "Morceau de cœur",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "fragments de cœur",
+        "localized": "morceaux de cœur"
+      },
+      {
+        "original": "fragment de coeur",
+        "localized": "morceau de coeur"
+      },
+      {
+        "original": "fragments de coeur",
+        "localized": "morceaux de coeur"
+      }
+    ]
+  },
+  {
+    "english": "Heart Container",
+    "original": "Réceptacle de cœur",
+    "localized": "Gros cœur",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "réceptacles de cœur",
+        "localized": "gros cœurs"
+      },
+      {
+        "original": "réceptacle de coeur",
+        "localized": "gros coeur"
+      }
+    ]
+  },
+  {
+    "english": "Golden Bugs",
+    "original": "Insecte doré",
+    "localized": "Bebitte en or",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "insectes dorés",
+        "localized": "bebittes en or"
+      },
+      {
+        "original": "un insecte doré",
+        "localized": "une bebitte en or"
+      },
+      {
+        "original": "l'insecte doré",
+        "localized": "la bebitte en or"
+      },
+      {
+        "original": "l’insecte doré",
+        "localized": "la bebitte en or"
+      }
+    ]
+  },
+  {
+    "english": "Poe Soul",
+    "original": "Âme de spectre",
+    "localized": "Âme de revenant",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "âmes de spectre",
+        "localized": "âmes de revenant"
+      }
+    ]
+  },
+  {
+    "english": "Horse Grass",
+    "original": "Herbe à cheval",
+    "localized": "Herbe à joual",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Hawk Grass",
+    "original": "Herbe à faucon",
+    "localized": "Herbe à faucon",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Cradle",
+    "original": "Couffin",
+    "localized": "Berceau",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "couffins",
+        "localized": "berceaux"
+      },
+      {
+        "original": "un couffin",
+        "localized": "un berceau"
+      },
+      {
+        "original": "le couffin",
+        "localized": "le berceau"
+      },
+      {
+        "original": "ce couffin",
+        "localized": "ce berceau"
+      },
+      {
+        "original": "mon couffin",
+        "localized": "mon berceau"
+      },
+      {
+        "original": "ton couffin",
+        "localized": "ton berceau"
+      },
+      {
+        "original": "son couffin",
+        "localized": "son berceau"
+      },
+      {
+        "original": "du couffin",
+        "localized": "du berceau"
+      },
+      {
+        "original": "au couffin",
+        "localized": "au berceau"
+      },
+      {
+        "original": "aucun couffin",
+        "localized": "aucun berceau"
+      },
+      {
+        "original": "tout couffin",
+        "localized": "tout berceau"
+      },
+      {
+        "original": "chaque couffin",
+        "localized": "chaque berceau"
+      },
+      {
+        "original": "les couffins",
+        "localized": "les berceaux"
+      },
+      {
+        "original": "des couffins",
+        "localized": "des berceaux"
+      },
+      {
+        "original": "ces couffins",
+        "localized": "ces berceaux"
+      },
+      {
+        "original": "mes couffins",
+        "localized": "mes berceaux"
+      },
+      {
+        "original": "tes couffins",
+        "localized": "tes berceaux"
+      },
+      {
+        "original": "ses couffins",
+        "localized": "ses berceaux"
+      },
+      {
+        "original": "aux couffins",
+        "localized": "aux berceaux"
+      },
+      {
+        "original": "deux couffins",
+        "localized": "deux berceaux"
+      },
+      {
+        "original": "plusieurs couffins",
+        "localized": "plusieurs berceaux"
+      },
+      {
+        "original": "tous les couffins",
+        "localized": "tous les berceaux"
+      }
+    ]
+  },
+  {
+    "english": "Pumpkin Seeds",
+    "original": "Graines de potiron",
+    "localized": "Graines de citrouille",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "graine de potiron",
+        "localized": "graine de citrouille"
+      },
+      {
+        "original": "graines de potirons",
+        "localized": "graines de citrouilles"
+      },
+      {
+        "original": "une graine de potiron",
+        "localized": "une graine de citrouille"
+      },
+      {
+        "original": "la graine de potiron",
+        "localized": "la graine de citrouille"
+      },
+      {
+        "original": "cette graine de potiron",
+        "localized": "cette graine de citrouille"
+      },
+      {
+        "original": "ma graine de potiron",
+        "localized": "ma graine de citrouille"
+      },
+      {
+        "original": "ta graine de potiron",
+        "localized": "ta graine de citrouille"
+      },
+      {
+        "original": "sa graine de potiron",
+        "localized": "sa graine de citrouille"
+      },
+      {
+        "original": "de la graine de potiron",
+        "localized": "de la graine de citrouille"
+      },
+      {
+        "original": "à la graine de potiron",
+        "localized": "à la graine de citrouille"
+      },
+      {
+        "original": "aucune graine de potiron",
+        "localized": "aucune graine de citrouille"
+      },
+      {
+        "original": "toute graine de potiron",
+        "localized": "toute graine de citrouille"
+      },
+      {
+        "original": "chaque graine de potiron",
+        "localized": "chaque graine de citrouille"
+      },
+      {
+        "original": "les graines de potiron",
+        "localized": "les graines de citrouille"
+      },
+      {
+        "original": "des graines de potiron",
+        "localized": "des graines de citrouille"
+      },
+      {
+        "original": "ces graines de potiron",
+        "localized": "ces graines de citrouille"
+      },
+      {
+        "original": "mes graines de potiron",
+        "localized": "mes graines de citrouille"
+      },
+      {
+        "original": "tes graines de potiron",
+        "localized": "tes graines de citrouille"
+      },
+      {
+        "original": "ses graines de potiron",
+        "localized": "ses graines de citrouille"
+      },
+      {
+        "original": "aux graines de potiron",
+        "localized": "aux graines de citrouille"
+      },
+      {
+        "original": "deux graines de potiron",
+        "localized": "deux graines de citrouille"
+      },
+      {
+        "original": "plusieurs graines de potiron",
+        "localized": "plusieurs graines de citrouille"
+      },
+      {
+        "original": "toutes les graines de potiron",
+        "localized": "toutes les graines de citrouille"
+      }
+    ]
+  },
+  {
+    "english": "Bottle",
+    "original": "Flacon",
+    "localized": "Bouteille",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "flacons",
+        "localized": "bouteilles"
+      },
+      {
+        "original": "flacon vide",
+        "localized": "bouteille vide"
+      },
+      {
+        "original": "flacons vides",
+        "localized": "bouteilles vides"
+      },
+      {
+        "original": "un flacon vide",
+        "localized": "une bouteille vide"
+      },
+      {
+        "original": "le flacon vide",
+        "localized": "la bouteille vide"
+      },
+      {
+        "original": "flacon plein",
+        "localized": "bouteille pleine"
+      },
+      {
+        "original": "flacons pleins",
+        "localized": "bouteilles pleines"
+      },
+      {
+        "original": "un flacon plein",
+        "localized": "une bouteille pleine"
+      },
+      {
+        "original": "le flacon plein",
+        "localized": "la bouteille pleine"
+      },
+      {
+        "original": "ce flacon plein",
+        "localized": "cette bouteille pleine"
+      },
+      {
+        "original": "mon flacon plein",
+        "localized": "ma bouteille pleine"
+      },
+      {
+        "original": "un petit flacon",
+        "localized": "une petite bouteille"
+      },
+      {
+        "original": "des petits flacons",
+        "localized": "des petites bouteilles"
+      },
+      {
+        "original": "un flacon",
+        "localized": "une bouteille"
+      },
+      {
+        "original": "le flacon",
+        "localized": "la bouteille"
+      },
+      {
+        "original": "ce flacon",
+        "localized": "cette bouteille"
+      },
+      {
+        "original": "mon flacon",
+        "localized": "ma bouteille"
+      },
+      {
+        "original": "ton flacon",
+        "localized": "ta bouteille"
+      },
+      {
+        "original": "son flacon",
+        "localized": "sa bouteille"
+      },
+      {
+        "original": "du flacon",
+        "localized": "de la bouteille"
+      },
+      {
+        "original": "au flacon",
+        "localized": "à la bouteille"
+      },
+      {
+        "original": "aucun flacon",
+        "localized": "aucune bouteille"
+      },
+      {
+        "original": "tout flacon",
+        "localized": "toute bouteille"
+      },
+      {
+        "original": "chaque flacon",
+        "localized": "chaque bouteille"
+      },
+      {
+        "original": "les flacons",
+        "localized": "les bouteilles"
+      },
+      {
+        "original": "des flacons",
+        "localized": "des bouteilles"
+      },
+      {
+        "original": "ces flacons",
+        "localized": "ces bouteilles"
+      },
+      {
+        "original": "mes flacons",
+        "localized": "mes bouteilles"
+      },
+      {
+        "original": "tes flacons",
+        "localized": "tes bouteilles"
+      },
+      {
+        "original": "ses flacons",
+        "localized": "ses bouteilles"
+      },
+      {
+        "original": "aux flacons",
+        "localized": "aux bouteilles"
+      },
+      {
+        "original": "deux flacons",
+        "localized": "deux bouteilles"
+      },
+      {
+        "original": "plusieurs flacons",
+        "localized": "plusieurs bouteilles"
+      },
+      {
+        "original": "tous les flacons",
+        "localized": "toutes les bouteilles"
+      }
+    ],
+    "note": "Les adjectifs non répertoriés nécessitent une révision."
+  },
+  {
+    "english": "Gale Boomerang",
+    "original": "Boomerang Tornade",
+    "localized": "Boomerang",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "boomerangs tornade",
+        "localized": "boomerangs"
+      },
+      {
+        "original": "boomerang de tornade",
+        "localized": "boomerang"
+      },
+      {
+        "original": "boomerangs tornades",
+        "localized": "boomerangs"
+      },
+      {
+        "original": "un boomerang tornade",
+        "localized": "un boomerang"
+      },
+      {
+        "original": "le boomerang tornade",
+        "localized": "le boomerang"
+      },
+      {
+        "original": "ce boomerang tornade",
+        "localized": "ce boomerang"
+      },
+      {
+        "original": "mon boomerang tornade",
+        "localized": "mon boomerang"
+      },
+      {
+        "original": "ton boomerang tornade",
+        "localized": "ton boomerang"
+      },
+      {
+        "original": "son boomerang tornade",
+        "localized": "son boomerang"
+      },
+      {
+        "original": "du boomerang tornade",
+        "localized": "du boomerang"
+      },
+      {
+        "original": "au boomerang tornade",
+        "localized": "au boomerang"
+      },
+      {
+        "original": "aucun boomerang tornade",
+        "localized": "aucun boomerang"
+      },
+      {
+        "original": "tout boomerang tornade",
+        "localized": "tout boomerang"
+      },
+      {
+        "original": "chaque boomerang tornade",
+        "localized": "chaque boomerang"
+      },
+      {
+        "original": "les boomerangs tornade",
+        "localized": "les boomerangs"
+      },
+      {
+        "original": "des boomerangs tornade",
+        "localized": "des boomerangs"
+      },
+      {
+        "original": "ces boomerangs tornade",
+        "localized": "ces boomerangs"
+      },
+      {
+        "original": "mes boomerangs tornade",
+        "localized": "mes boomerangs"
+      },
+      {
+        "original": "tes boomerangs tornade",
+        "localized": "tes boomerangs"
+      },
+      {
+        "original": "ses boomerangs tornade",
+        "localized": "ses boomerangs"
+      },
+      {
+        "original": "aux boomerangs tornade",
+        "localized": "aux boomerangs"
+      },
+      {
+        "original": "deux boomerangs tornade",
+        "localized": "deux boomerangs"
+      },
+      {
+        "original": "plusieurs boomerangs tornade",
+        "localized": "plusieurs boomerangs"
+      },
+      {
+        "original": "tous les boomerangs tornade",
+        "localized": "tous les boomerangs"
+      }
+    ]
+  },
+  {
+    "english": "Hylian Shield",
+    "original": "Bouclier hylien",
+    "localized": "Bouclier du Kébec",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "boucliers hyliens",
+        "localized": "boucliers du Kébec"
+      },
+      {
+        "original": "un bouclier hylien",
+        "localized": "un bouclier du Kébec"
+      },
+      {
+        "original": "le bouclier hylien",
+        "localized": "le bouclier du Kébec"
+      },
+      {
+        "original": "ce bouclier hylien",
+        "localized": "ce bouclier du Kébec"
+      },
+      {
+        "original": "mon bouclier hylien",
+        "localized": "mon bouclier du Kébec"
+      },
+      {
+        "original": "ton bouclier hylien",
+        "localized": "ton bouclier du Kébec"
+      },
+      {
+        "original": "son bouclier hylien",
+        "localized": "son bouclier du Kébec"
+      },
+      {
+        "original": "du bouclier hylien",
+        "localized": "du bouclier du Kébec"
+      },
+      {
+        "original": "au bouclier hylien",
+        "localized": "au bouclier du Kébec"
+      },
+      {
+        "original": "aucun bouclier hylien",
+        "localized": "aucun bouclier du Kébec"
+      },
+      {
+        "original": "tout bouclier hylien",
+        "localized": "tout bouclier du Kébec"
+      },
+      {
+        "original": "chaque bouclier hylien",
+        "localized": "chaque bouclier du Kébec"
+      },
+      {
+        "original": "les boucliers hyliens",
+        "localized": "les boucliers du Kébec"
+      },
+      {
+        "original": "des boucliers hyliens",
+        "localized": "des boucliers du Kébec"
+      },
+      {
+        "original": "ces boucliers hyliens",
+        "localized": "ces boucliers du Kébec"
+      },
+      {
+        "original": "mes boucliers hyliens",
+        "localized": "mes boucliers du Kébec"
+      },
+      {
+        "original": "tes boucliers hyliens",
+        "localized": "tes boucliers du Kébec"
+      },
+      {
+        "original": "ses boucliers hyliens",
+        "localized": "ses boucliers du Kébec"
+      },
+      {
+        "original": "aux boucliers hyliens",
+        "localized": "aux boucliers du Kébec"
+      },
+      {
+        "original": "deux boucliers hyliens",
+        "localized": "deux boucliers du Kébec"
+      },
+      {
+        "original": "plusieurs boucliers hyliens",
+        "localized": "plusieurs boucliers du Kébec"
+      },
+      {
+        "original": "tous les boucliers hyliens",
+        "localized": "tous les boucliers du Kébec"
+      }
+    ]
+  },
+  {
+    "english": "Zora Armor",
+    "original": "Tenue Zora",
+    "localized": "Soute Zora",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "tenues Zora",
+        "localized": "soutes Zora"
+      },
+      {
+        "original": "tenue des Zoras",
+        "localized": "soute Zora"
+      },
+      {
+        "original": "tenues des Zoras",
+        "localized": "soutes Zora"
+      },
+      {
+        "original": "une tenue Zora",
+        "localized": "une soute Zora"
+      },
+      {
+        "original": "la tenue Zora",
+        "localized": "la soute Zora"
+      },
+      {
+        "original": "cette tenue Zora",
+        "localized": "cette soute Zora"
+      },
+      {
+        "original": "ma tenue Zora",
+        "localized": "ma soute Zora"
+      },
+      {
+        "original": "ta tenue Zora",
+        "localized": "ta soute Zora"
+      },
+      {
+        "original": "sa tenue Zora",
+        "localized": "sa soute Zora"
+      },
+      {
+        "original": "de la tenue Zora",
+        "localized": "de la soute Zora"
+      },
+      {
+        "original": "à la tenue Zora",
+        "localized": "à la soute Zora"
+      },
+      {
+        "original": "aucune tenue Zora",
+        "localized": "aucune soute Zora"
+      },
+      {
+        "original": "toute tenue Zora",
+        "localized": "toute soute Zora"
+      },
+      {
+        "original": "chaque tenue Zora",
+        "localized": "chaque soute Zora"
+      },
+      {
+        "original": "les tenues Zora",
+        "localized": "les soutes Zora"
+      },
+      {
+        "original": "des tenues Zora",
+        "localized": "des soutes Zora"
+      },
+      {
+        "original": "ces tenues Zora",
+        "localized": "ces soutes Zora"
+      },
+      {
+        "original": "mes tenues Zora",
+        "localized": "mes soutes Zora"
+      },
+      {
+        "original": "tes tenues Zora",
+        "localized": "tes soutes Zora"
+      },
+      {
+        "original": "ses tenues Zora",
+        "localized": "ses soutes Zora"
+      },
+      {
+        "original": "aux tenues Zora",
+        "localized": "aux soutes Zora"
+      },
+      {
+        "original": "deux tenues Zora",
+        "localized": "deux soutes Zora"
+      },
+      {
+        "original": "plusieurs tenues Zora",
+        "localized": "plusieurs soutes Zora"
+      },
+      {
+        "original": "toutes les tenues Zora",
+        "localized": "toutes les soutes Zora"
+      }
+    ],
+    "note": "Le nom demandé conserve Zora pour cet objet ; les noms du peuple restent Crapet/Crapets."
+  },
+  {
+    "english": "Clawshot",
+    "original": "Grappin",
+    "localized": "Crochet",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "grappins",
+        "localized": "crochets"
+      },
+      {
+        "original": "un grappin",
+        "localized": "un crochet"
+      },
+      {
+        "original": "le grappin",
+        "localized": "le crochet"
+      },
+      {
+        "original": "ce grappin",
+        "localized": "ce crochet"
+      },
+      {
+        "original": "mon grappin",
+        "localized": "mon crochet"
+      },
+      {
+        "original": "ton grappin",
+        "localized": "ton crochet"
+      },
+      {
+        "original": "son grappin",
+        "localized": "son crochet"
+      },
+      {
+        "original": "du grappin",
+        "localized": "du crochet"
+      },
+      {
+        "original": "au grappin",
+        "localized": "au crochet"
+      },
+      {
+        "original": "aucun grappin",
+        "localized": "aucun crochet"
+      },
+      {
+        "original": "tout grappin",
+        "localized": "tout crochet"
+      },
+      {
+        "original": "chaque grappin",
+        "localized": "chaque crochet"
+      },
+      {
+        "original": "les grappins",
+        "localized": "les crochets"
+      },
+      {
+        "original": "des grappins",
+        "localized": "des crochets"
+      },
+      {
+        "original": "ces grappins",
+        "localized": "ces crochets"
+      },
+      {
+        "original": "mes grappins",
+        "localized": "mes crochets"
+      },
+      {
+        "original": "tes grappins",
+        "localized": "tes crochets"
+      },
+      {
+        "original": "ses grappins",
+        "localized": "ses crochets"
+      },
+      {
+        "original": "aux grappins",
+        "localized": "aux crochets"
+      },
+      {
+        "original": "deux grappins",
+        "localized": "deux crochets"
+      },
+      {
+        "original": "plusieurs grappins",
+        "localized": "plusieurs crochets"
+      },
+      {
+        "original": "tous les grappins",
+        "localized": "tous les crochets"
+      }
+    ]
+  },
+  {
+    "english": "Double Clawshots",
+    "original": "Double grappin",
+    "localized": "Double crochet",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "doubles grappins",
+        "localized": "doubles crochets"
+      },
+      {
+        "original": "un double grappin",
+        "localized": "un double crochet"
+      },
+      {
+        "original": "le double grappin",
+        "localized": "le double crochet"
+      },
+      {
+        "original": "ce double grappin",
+        "localized": "ce double crochet"
+      },
+      {
+        "original": "mon double grappin",
+        "localized": "mon double crochet"
+      },
+      {
+        "original": "ton double grappin",
+        "localized": "ton double crochet"
+      },
+      {
+        "original": "son double grappin",
+        "localized": "son double crochet"
+      },
+      {
+        "original": "du double grappin",
+        "localized": "du double crochet"
+      },
+      {
+        "original": "au double grappin",
+        "localized": "au double crochet"
+      },
+      {
+        "original": "aucun double grappin",
+        "localized": "aucun double crochet"
+      },
+      {
+        "original": "tout double grappin",
+        "localized": "tout double crochet"
+      },
+      {
+        "original": "chaque double grappin",
+        "localized": "chaque double crochet"
+      },
+      {
+        "original": "les doubles grappins",
+        "localized": "les doubles crochets"
+      },
+      {
+        "original": "des doubles grappins",
+        "localized": "des doubles crochets"
+      },
+      {
+        "original": "ces doubles grappins",
+        "localized": "ces doubles crochets"
+      },
+      {
+        "original": "mes doubles grappins",
+        "localized": "mes doubles crochets"
+      },
+      {
+        "original": "tes doubles grappins",
+        "localized": "tes doubles crochets"
+      },
+      {
+        "original": "ses doubles grappins",
+        "localized": "ses doubles crochets"
+      },
+      {
+        "original": "aux doubles grappins",
+        "localized": "aux doubles crochets"
+      },
+      {
+        "original": "deux doubles grappins",
+        "localized": "deux doubles crochets"
+      },
+      {
+        "original": "plusieurs doubles grappins",
+        "localized": "plusieurs doubles crochets"
+      },
+      {
+        "original": "tous les doubles grappins",
+        "localized": "tous les doubles crochets"
+      }
+    ]
+  },
+  {
+    "english": "Ball and Chain",
+    "original": "Boulet",
+    "localized": "Boule",
+    "automatic": true,
+    "proper": false,
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "Boulets",
+        "localized": "Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulet et chaîne",
+        "localized": "Boule et chaîne",
+        "case_sensitive": true
+      },
+      {
+        "original": "un Boulet et chaîne",
+        "localized": "une Boule et chaîne",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulet et chaine",
+        "localized": "Boule et chaîne",
+        "case_sensitive": true
+      },
+      {
+        "original": "un Boulet lourd",
+        "localized": "une Boule lourde",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulet lourd",
+        "localized": "Boule lourde",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulets lourds",
+        "localized": "Boules lourdes",
+        "case_sensitive": true
+      },
+      {
+        "original": "un Boulet",
+        "localized": "une Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "le Boulet",
+        "localized": "la Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "ce Boulet",
+        "localized": "cette Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "mon Boulet",
+        "localized": "ma Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "ton Boulet",
+        "localized": "ta Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "son Boulet",
+        "localized": "sa Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "du Boulet",
+        "localized": "de la Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "au Boulet",
+        "localized": "à la Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "aucun Boulet",
+        "localized": "aucune Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "tout Boulet",
+        "localized": "toute Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "chaque Boulet",
+        "localized": "chaque Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "les Boulets",
+        "localized": "les Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "des Boulets",
+        "localized": "des Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "ces Boulets",
+        "localized": "ces Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "mes Boulets",
+        "localized": "mes Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "tes Boulets",
+        "localized": "tes Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "ses Boulets",
+        "localized": "ses Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "aux Boulets",
+        "localized": "aux Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "deux Boulets",
+        "localized": "deux Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "plusieurs Boulets",
+        "localized": "plusieurs Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "tous les Boulets",
+        "localized": "toutes les Boules",
+        "case_sensitive": true
+      }
+    ],
+    "note": "Casse sensible : protéger les usages ordinaires du nom commun « boulet » ; les formes avec majuscule et les capitales sont adaptées."
+  },
+  {
+    "english": "Dominion Rod",
+    "original": "Bâton Anima",
+    "localized": "Bâton enchanté",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "bâtons Anima",
+        "localized": "bâtons enchantés"
+      },
+      {
+        "original": "un bâton Anima",
+        "localized": "un bâton enchanté"
+      },
+      {
+        "original": "le bâton Anima",
+        "localized": "le bâton enchanté"
+      },
+      {
+        "original": "ce bâton Anima",
+        "localized": "ce bâton enchanté"
+      },
+      {
+        "original": "mon bâton Anima",
+        "localized": "mon bâton enchanté"
+      },
+      {
+        "original": "ton bâton Anima",
+        "localized": "ton bâton enchanté"
+      },
+      {
+        "original": "son bâton Anima",
+        "localized": "son bâton enchanté"
+      },
+      {
+        "original": "du bâton Anima",
+        "localized": "du bâton enchanté"
+      },
+      {
+        "original": "au bâton Anima",
+        "localized": "au bâton enchanté"
+      },
+      {
+        "original": "aucun bâton Anima",
+        "localized": "aucun bâton enchanté"
+      },
+      {
+        "original": "tout bâton Anima",
+        "localized": "tout bâton enchanté"
+      },
+      {
+        "original": "chaque bâton Anima",
+        "localized": "chaque bâton enchanté"
+      },
+      {
+        "original": "les bâtons Anima",
+        "localized": "les bâtons enchantés"
+      },
+      {
+        "original": "des bâtons Anima",
+        "localized": "des bâtons enchantés"
+      },
+      {
+        "original": "ces bâtons Anima",
+        "localized": "ces bâtons enchantés"
+      },
+      {
+        "original": "mes bâtons Anima",
+        "localized": "mes bâtons enchantés"
+      },
+      {
+        "original": "tes bâtons Anima",
+        "localized": "tes bâtons enchantés"
+      },
+      {
+        "original": "ses bâtons Anima",
+        "localized": "ses bâtons enchantés"
+      },
+      {
+        "original": "aux bâtons Anima",
+        "localized": "aux bâtons enchantés"
+      },
+      {
+        "original": "deux bâtons Anima",
+        "localized": "deux bâtons enchantés"
+      },
+      {
+        "original": "plusieurs bâtons Anima",
+        "localized": "plusieurs bâtons enchantés"
+      },
+      {
+        "original": "tous les bâtons Anima",
+        "localized": "tous les bâtons enchantés"
+      }
+    ]
+  },
+  {
+    "english": "Grandma's Soup",
+    "original": "Soupe de mémé",
+    "localized": "Soupe de grand-mère",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "soupes de mémé",
+        "localized": "soupes de grand-mère"
+      },
+      {
+        "original": "une soupe de mémé",
+        "localized": "une soupe de grand-mère"
+      },
+      {
+        "original": "la soupe de mémé",
+        "localized": "la soupe de grand-mère"
+      },
+      {
+        "original": "cette soupe de mémé",
+        "localized": "cette soupe de grand-mère"
+      },
+      {
+        "original": "ma soupe de mémé",
+        "localized": "ma soupe de grand-mère"
+      },
+      {
+        "original": "ta soupe de mémé",
+        "localized": "ta soupe de grand-mère"
+      },
+      {
+        "original": "sa soupe de mémé",
+        "localized": "sa soupe de grand-mère"
+      },
+      {
+        "original": "de la soupe de mémé",
+        "localized": "de la soupe de grand-mère"
+      },
+      {
+        "original": "à la soupe de mémé",
+        "localized": "à la soupe de grand-mère"
+      },
+      {
+        "original": "aucune soupe de mémé",
+        "localized": "aucune soupe de grand-mère"
+      },
+      {
+        "original": "toute soupe de mémé",
+        "localized": "toute soupe de grand-mère"
+      },
+      {
+        "original": "chaque soupe de mémé",
+        "localized": "chaque soupe de grand-mère"
+      },
+      {
+        "original": "les soupes de mémé",
+        "localized": "les soupes de grand-mère"
+      },
+      {
+        "original": "des soupes de mémé",
+        "localized": "des soupes de grand-mère"
+      },
+      {
+        "original": "ces soupes de mémé",
+        "localized": "ces soupes de grand-mère"
+      },
+      {
+        "original": "mes soupes de mémé",
+        "localized": "mes soupes de grand-mère"
+      },
+      {
+        "original": "tes soupes de mémé",
+        "localized": "tes soupes de grand-mère"
+      },
+      {
+        "original": "ses soupes de mémé",
+        "localized": "ses soupes de grand-mère"
+      },
+      {
+        "original": "aux soupes de mémé",
+        "localized": "aux soupes de grand-mère"
+      },
+      {
+        "original": "deux soupes de mémé",
+        "localized": "deux soupes de grand-mère"
+      },
+      {
+        "original": "plusieurs soupes de mémé",
+        "localized": "plusieurs soupes de grand-mère"
+      },
+      {
+        "original": "toutes les soupes de mémé",
+        "localized": "toutes les soupes de grand-mère"
+      }
+    ]
+  }
+]
