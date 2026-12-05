@@ -64,13 +64,14 @@ pas les BMG reconstruits ni les exports intégraux.
 
 ## Glossaire
 
-Le glossaire est réparti en cinq fichiers JSON, chacun contenant une liste d’entrées :
+Le glossaire est réparti en six fichiers JSON, chacun contenant une liste d’entrées :
 
 - `glossary/places.json` : lieux et gentilés.
 - `glossary/peoples.json` : peuples et espèces.
 - `glossary/characters.json` : personnages.
 - `glossary/enemies.json` : monstres et ennemis.
 - `glossary/items.json` : objets et équipements.
+- `glossary/expressions.json` : expressions et tournures québécoises.
 
 Les outils chargent automatiquement toutes ces catégories.
 Les personnages sont répertoriés par nom anglais, nom français et nom localisé. Les entrées
@@ -93,6 +94,24 @@ python tools/build.py
 Les adaptations manuelles ont priorité. Les remplacements automatiques ne sont pas
 enregistrés dans patches.json : ils sont calculés localement à chaque génération.
 Vérifier les accords, les retours à la ligne et la largeur des textes en jeu.
+
+### Expressions et registre
+
+Dans `expressions.json`, `automatic: true` autorise une substitution et ses variantes
+dans le glossaire automatique. `automatic: false` exclut aussi toutes ses variantes
+de l'application automatique. Cette règle est propre aux expressions ; les autres
+catégories conservent leur comportement historique.
+
+Pour consulter uniquement les propositions contextuelles (sans toucher aux BMG) :
+
+```bash
+python tools/patch.py preview-terms --contextual --preserve-lines --output-dir preview-par-terme-expressions
+```
+
+Les rapports conservent les index BMG et les avertissements de largeur. Les suggestions
+sont à valider selon le personnage et le sens du dialogue, puis à enregistrer avec
+`patch.py set` en conservant les codes de contrôle. Elles ne sont jamais intégrées
+par `apply --glossary` tant que leur entrée reste contextuelle.
 
 ### Largeur des textes
 

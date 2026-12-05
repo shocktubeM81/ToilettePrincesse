@@ -1,0 +1,177 @@
+[
+  {
+    "original": "Dépêche-toi",
+    "localized": "Grouille-toi",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Impératif familier à la deuxième personne du singulier."
+  },
+  {
+    "original": "Tout à l'heure",
+    "localized": "Tantôt",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Tout à l’heure",
+        "localized": "Tantôt",
+        "proper": false
+      }
+    ],
+    "note": "Peut désigner le passé ou le futur ; vérifier le contexte et le registre."
+  },
+  {
+    "original": "Ennuyeux",
+    "localized": "Plate",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ennuyeuse",
+        "localized": "Plate",
+        "proper": false
+      },
+      {
+        "original": "Ennuyeuses",
+        "localized": "Plates",
+        "proper": false
+      }
+    ],
+    "note": "Ennuyeux peut aussi signifier gênant ou préoccupant ; le pluriel masculin est ambigu."
+  },
+  {
+    "original": "Ça suffit",
+    "localized": "C't’assez",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Interjection populaire ; graphie retenue par le projet."
+  },
+  {
+    "original": "Viens ici",
+    "localized": "Viens icitte",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Réserver au registre populaire."
+  },
+  {
+    "original": "Ce n'est pas grave",
+    "localized": "C'est pas grave",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ce n’est pas grave",
+        "localized": "C'est pas grave",
+        "proper": false
+      }
+    ],
+    "note": "Négation familière, sens conservé."
+  },
+  {
+    "original": "Ne t'en fais pas",
+    "localized": "Fais toi-en pas",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Ne t’en fais pas",
+        "localized": "Fais toi-en pas",
+        "proper": false
+      }
+    ],
+    "note": "Registre populaire ; conserver la graphie retenue."
+  },
+  {
+    "original": "Qu'est-ce que tu fais ?",
+    "localized": "Quessé tu fais?",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Qu'est-ce que tu fais?",
+        "localized": "Quessé tu fais?",
+        "proper": false
+      },
+      {
+        "original": "Qu’est-ce que tu fais ?",
+        "localized": "Quessé tu fais?",
+        "proper": false
+      },
+      {
+        "original": "Qu’est-ce que tu fais?",
+        "localized": "Quessé tu fais?",
+        "proper": false
+      }
+    ],
+    "note": "Question familière ; vérifier l'intention et le personnage."
+  },
+  {
+    "original": "Je ne sais pas",
+    "localized": "Je sais pas",
+    "automatic": true,
+    "proper": false,
+    "terms": [],
+    "note": "Négation familière, sens conservé."
+  },
+  {
+    "original": "Eh bien",
+    "localized": "Et ben",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Interjection ; vérifier le registre."
+  },
+  {
+    "original": "Au revoir",
+    "localized": "À prochaine",
+    "automatic": false,
+    "proper": false,
+    "terms": [],
+    "note": "Formule familière ; vérifier si un prochain rendez-vous est implicite."
+  },
+  {
+    "original": "Zut !",
+    "localized": "Coudonc!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Zut!",
+        "localized": "Coudonc!",
+        "proper": false
+      }
+    ],
+    "note": "Interjection dont la valeur émotionnelle dépend du contexte."
+  },
+  {
+    "original": "Mince !",
+    "localized": "Crime!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Mince!",
+        "localized": "Crime!",
+        "proper": false
+      }
+    ],
+    "note": "Interjection populaire ; vérifier le ton."
+  },
+  {
+    "original": "Mon Dieu !",
+    "localized": "Seigneur!",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Mon Dieu!",
+        "localized": "Seigneur!",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier si l'expression est une invocation ou une interjection."
+  }
+]

@@ -7,7 +7,7 @@ from bmg import read_bmg
 
 ROOT = Path(__file__).resolve().parents[1]
 GLOSSARY_DIR = ROOT / "glossary"
-GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items")
+GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions")
 
 
 def load_glossary(directory=GLOSSARY_DIR):
@@ -20,6 +20,18 @@ def load_glossary(directory=GLOSSARY_DIR):
             raise ValueError(f"Une liste JSON est attendue dans {path}")
         document[section] = entries
     return document
+
+def contextual_document(document):
+    """Vue réservée aux aperçus : activer uniquement les expressions contextuelles."""
+    return {
+        **{section: [] for section in GLOSSARY_SECTIONS},
+        "expressions": [
+            {**entry, "automatic": True}
+            for entry in document.get("expressions", [])
+            if not entry.get("automatic", False)
+        ],
+    }
+
 
 def compile_rules(document):
     rules = {}
@@ -48,6 +60,13 @@ def compile_rules(document):
             add(term["original"], term["localized"], term.get("proper", False))
             if term.get("case_sensitive", False):
                 case_sensitive.add(term["original"].casefold())
+    # Les variantes d'une expression contextuelle restent elles aussi manuelles.
+    for entry in document.get("expressions", []):
+        if not entry.get("automatic", False):
+            continue
+        add(entry["original"], entry["localized"], entry.get("proper", False))
+        for term in entry.get("terms", []):
+            add(term["original"], term["localized"], term.get("proper", False))
     if not rules:
         raise ValueError("Glossaire vide")
     # Longer expressions take precedence. Match across ordinary spaces/newlines,
@@ -80,7 +99,8 @@ def rule_groups(document):
         if forms:
             register("peuples", forms[0], [form["original"] for form in forms])
     for section, category in (("characters", "personnages"),
-                              ("enemies", "monstres"), ("items", "objets")):
+                              ("enemies", "monstres"), ("items", "objets"),
+                              ("expressions", "expressions")):
         for entry in document.get(section, []):
             register(category, entry, [entry["original"],
                 *(term["original"] for term in entry.get("terms", []))])

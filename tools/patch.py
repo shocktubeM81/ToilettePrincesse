@@ -188,7 +188,7 @@ def term_report_filename(group):
     return f"{slug}-{suffix}.txt"
 
 
-def write_term_reports(directory, entries, source_fn, document, by_rule=False, preserve_lines=False):
+def write_term_reports(directory, entries, source_fn, document, by_rule=False, preserve_lines=False, contextual=False):
     from glossary import compile_rules, generate, rule_groups
     directory = Path(directory)
     if directory.exists() and (not directory.is_dir() or any(directory.iterdir())):
@@ -216,6 +216,8 @@ def write_term_reports(directory, entries, source_fn, document, by_rule=False, p
                 grouped.setdefault(group, []).append((name, index, old, new, occurrences))
     directory.mkdir(parents=True, exist_ok=True)
     index_lines = ["RÉVISION DU GLOSSAIRE — INDEX", "", "Un même message peut figurer dans plusieurs rapports.", ""]
+    if contextual:
+        index_lines.extend(["SUGGESTIONS CONTEXTUELLES — ne sont jamais appliquées automatiquement.", ""])
     for group, messages in sorted(grouped.items(), key=lambda pair: tuple(x.casefold() for x in pair[0])):
         category, original, localized = group
         filename = term_report_filename(group)
@@ -224,7 +226,8 @@ def write_term_reports(directory, entries, source_fn, document, by_rule=False, p
         destination.parent.mkdir(parents=True, exist_ok=True)
         occurrences = sum(len(msg[4]) for msg in messages)
         lines = [f"{original} -> {localized}", f"{len(messages)} message(s) | {occurrences} remplacement(s)", "",
-                 "Les textes APRÈS incluent tous les remplacements du glossaire.", ""]
+                 ("Les textes APRÈS sont des suggestions contextuelles à valider." if contextual else
+                  "Les textes APRÈS incluent tous les remplacements automatiques du glossaire."), ""]
         for name, index, old, new, matches in messages:
             lines.append(f"{name} | index={index}")
             note = growth_note(old, new)
@@ -276,6 +279,7 @@ def main():
     terms_cmd.add_argument("--output-dir", type=Path, default=Path("preview-par-terme"))
     terms_cmd.add_argument("--by-rule", action="store_true", help="Un rapport par règle exacte plutôt que par entrée")
     terms_cmd.add_argument("--preserve-lines", action="store_true")
+    terms_cmd.add_argument("--contextual", action="store_true", help="Prévisualiser uniquement les expressions contextuelles, sans les appliquer")
     args = parser.parse_args()
     try:
         if args.command == "find":
@@ -285,9 +289,11 @@ def main():
         elif args.command == "preview-glossary":
             preview_glossary(args.limit, args.output, args.readable, args.revised_only, args.preserve_lines)
         elif args.command == "preview-terms":
-            from glossary import load_glossary
+            from glossary import contextual_document, load_glossary
             document = load_glossary()
-            count = write_term_reports(args.output_dir, inventory(), source, document, args.by_rule, args.preserve_lines)
+            if args.contextual:
+                document = contextual_document(document)
+            count = write_term_reports(args.output_dir, inventory(), source, document, args.by_rule, args.preserve_lines, args.contextual)
             print(f"{count} rapport(s) dans {args.output_dir}. Aucun BMG modifié.")
         else:
             apply(args.glossary)
