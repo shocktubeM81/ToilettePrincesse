@@ -6,6 +6,10 @@ Un projet de localisation en français québécois de Twilight Princess pour Dus
 
 Prototype de mod constitué uniquement de ressources (asset-only). Aucun C++, CMake ni DLL. Les dix BMG français ont été exportés localement. La reconstruction des BMG et le chargement des overlays restent à valider en jeu.
 
+## Phase d'essai alpha
+
+Objectif : première préversion jouable `v0.1.0-alpha.1`. Voir le [plan d'essai](docs/alpha-1.md) et le [suivi GitHub #1](https://github.com/shocktubeM81/ToilettePrincesse/issues/1). La traduction est expérimentale et incomplète ; la publication dépend des résultats en jeu.
+
 ## Organisation
 
 - `original/` : ressources extraites de votre propre jeu (locales, ignorées par Git).
