@@ -93,3 +93,11 @@ python tools/build.py
 Les adaptations manuelles ont priorité. Les remplacements automatiques ne sont pas
 enregistrés dans patches.json : ils sont calculés localement à chaque génération.
 Vérifier les accords, les retours à la ligne et la largeur des textes en jeu.
+
+### Largeur des textes
+
+Les rapports du glossaire signalent les lignes dont le nombre de caractères visibles augmente.
+`preview-terms` produit aussi `LARGEUR.txt`, un rapport de vérification trié par allongement maximal,
+avec les textes avant/après et leurs retours à la ligne. Il s’agit d’un indicateur conservateur,
+pas d’une mesure en pixels : la police, les icônes, les textes dynamiques et le type de boîte
+peuvent modifier la largeur réelle. La validation dans Dusklight reste nécessaire.

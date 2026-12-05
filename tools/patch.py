@@ -127,6 +127,26 @@ def readable_text(text, preserve_lines=False):
     return "\n\n".join(" ".join(p.split()) for p in paragraphs if p.strip())
 
 
+def line_growth(old, new):
+    """Repérer les lignes plus longues, en caractères visibles (pas en pixels)."""
+    before = readable_text(old, preserve_lines=True).split("\n")
+    after = readable_text(new, preserve_lines=True).split("\n")
+    if len(before) != len(after):
+        return None
+    return [(i, len(a), len(b)) for i, (a, b) in
+            enumerate(zip(before, after), 1) if len(b) > len(a)]
+
+
+def growth_note(old, new):
+    growth = line_growth(old, new)
+    if growth is None:
+        return "Mise en page modifiée : vérifier les retours à la ligne."
+    if growth:
+        return "Lignes allongées : " + ", ".join(
+            f"L{i} {a} -> {b} (+{b-a})" for i, a, b in growth)
+    return ""
+
+
 def preview_glossary(limit, output=None, readable=False, revised_only=False, preserve_lines=False):
     from glossary import generate
     total = shown = 0
@@ -137,6 +157,9 @@ def preview_glossary(limit, output=None, readable=False, revised_only=False, pre
             if shown >= limit:
                 continue
             lines.append(f"{name} | index={index}")
+            note = growth_note(old, new)
+            if note:
+                lines.append(note)
             if readable or revised_only:
                 if not revised_only:
                     lines.extend(["AVANT", readable_text(old, preserve_lines), "", "APRÈS"])
@@ -173,8 +196,14 @@ def write_term_reports(directory, entries, source_fn, document, by_rule=False, p
     rules, _ = compile_rules(document)
     owners = rule_groups(document)
     grouped = {}
+    width_warnings = []
     for name, _, changes in generate(entries, source_fn, document=document, include_matches=True):
         for index, (old, new, matches) in changes.items():
+            note = growth_note(old, new)
+            if note:
+                growth = line_growth(old, new)
+                priority = max((b - a for _, a, b in growth), default=0) if growth is not None else float("inf")
+                width_warnings.append((priority, name, index, old, new, note))
             per_group = {}
             for key, original, localized in matches:
                 entry_original, entry_localized, _ = rules[key]
@@ -198,6 +227,9 @@ def write_term_reports(directory, entries, source_fn, document, by_rule=False, p
                  "Les textes APRÈS incluent tous les remplacements du glossaire.", ""]
         for name, index, old, new, matches in messages:
             lines.append(f"{name} | index={index}")
+            note = growth_note(old, new)
+            if note:
+                lines.append(note)
             lines.append("Remplacements de ce terme :")
             for before, after in matches:
                 lines.append(f"  {readable_text(before)} -> {readable_text(after)}")
@@ -205,6 +237,19 @@ def write_term_reports(directory, entries, source_fn, document, by_rule=False, p
                           readable_text(new, preserve_lines), "", "-" * 72, ""])
         destination.write_text("\n".join(lines) + "\n", encoding="utf-8-sig")
         index_lines.append(f"{original} -> {localized} | {len(messages)} message(s) | {relative.as_posix()}")
+    width_lines = [
+        "VÉRIFICATION DE LA LARGEUR — GLOSSAIRE",
+        "Comparaison en caractères visibles, pas en pixels.",
+        "Une ligne plus longue est un risque, pas une preuve de débordement.",
+        "Les codes de contrôle, icônes et textes dynamiques ne sont pas mesurés exactement.",
+        f"{len(width_warnings)} message(s) à vérifier.", "",
+    ]
+    for _, name, index, old, new, note in sorted(
+            width_warnings, key=lambda item: (-item[0], item[1], item[2])):
+        width_lines.extend([f"{name} | index={index}", note, "", "AVANT",
+                            readable_text(old, True), "", "APRÈS", readable_text(new, True),
+                            "", "-" * 72, ""])
+    (directory / "LARGEUR.txt").write_text("\n".join(width_lines) + "\n", encoding="utf-8-sig")
     (directory / "INDEX.txt").write_text("\n".join(index_lines) + "\n", encoding="utf-8-sig")
     return len(grouped)
 
