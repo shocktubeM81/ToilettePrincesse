@@ -521,145 +521,1221 @@
   {
     "english": "Rupee",
     "original": "Rubis",
-    "localized": "Piastre",
+    "localized": "Piasse",
     "automatic": true,
     "proper": false,
     "terms": [
       {
         "original": "un rubis",
-        "localized": "une piastre"
+        "localized": "une piasse"
       },
       {
         "original": "le rubis",
-        "localized": "la piastre"
+        "localized": "la piasse"
       },
       {
         "original": "ce rubis",
-        "localized": "cette piastre"
+        "localized": "cette piasse"
       },
       {
         "original": "du rubis",
-        "localized": "de la piastre"
+        "localized": "de la piasse"
       },
       {
         "original": "rubis vert",
-        "localized": "piastre verte"
+        "localized": "piasse verte"
       },
       {
         "original": "rubis bleu",
-        "localized": "piastre bleue"
+        "localized": "piasse bleue"
       },
       {
         "original": "rubis rouge",
-        "localized": "piastre rouge"
+        "localized": "piasse rouge"
       },
       {
         "original": "rubis jaune",
-        "localized": "piastre jaune"
+        "localized": "piasse jaune"
       },
       {
         "original": "rubis violet",
-        "localized": "piastre violette"
+        "localized": "piasse violette"
       },
       {
         "original": "rubis orange",
-        "localized": "piastre orange"
+        "localized": "piasse orange"
       },
       {
         "original": "rubis argenté",
-        "localized": "piastre argentée"
+        "localized": "piasse argentée"
       },
       {
         "original": "des rubis",
-        "localized": "des piastres"
+        "localized": "des piasses"
       },
       {
         "original": "les rubis",
-        "localized": "les piastres"
+        "localized": "les piasses"
       },
       {
         "original": "2 rubis",
-        "localized": "2 piastres"
+        "localized": "2 piasses"
       },
       {
         "original": "3 rubis",
-        "localized": "3 piastres"
+        "localized": "3 piasses"
       },
       {
         "original": "4 rubis",
-        "localized": "4 piastres"
+        "localized": "4 piasses"
       },
       {
         "original": "5 rubis",
-        "localized": "5 piastres"
+        "localized": "5 piasses"
       },
       {
         "original": "6 rubis",
-        "localized": "6 piastres"
+        "localized": "6 piasses"
       },
       {
         "original": "7 rubis",
-        "localized": "7 piastres"
+        "localized": "7 piasses"
       },
       {
         "original": "8 rubis",
-        "localized": "8 piastres"
+        "localized": "8 piasses"
       },
       {
         "original": "9 rubis",
-        "localized": "9 piastres"
+        "localized": "9 piasses"
       },
       {
         "original": "10 rubis",
-        "localized": "10 piastres"
-      },
-      {
-        "original": "10 rubis",
-        "localized": "10 piastres"
+        "localized": "10 piasses"
       },
       {
         "original": "20 rubis",
-        "localized": "20 piastres"
+        "localized": "20 piasses"
       },
       {
         "original": "30 rubis",
-        "localized": "30 piastres"
+        "localized": "30 piasses"
       },
       {
         "original": "50 rubis",
-        "localized": "50 piastres"
+        "localized": "50 piasses"
       },
       {
         "original": "100 rubis",
-        "localized": "100 piastres"
+        "localized": "100 piasses"
       },
       {
         "original": "200 rubis",
-        "localized": "200 piastres"
+        "localized": "200 piasses"
       },
       {
         "original": "300 rubis",
-        "localized": "300 piastres"
+        "localized": "300 piasses"
       },
       {
         "original": "500 rubis",
-        "localized": "500 piastres"
+        "localized": "500 piasses"
       },
       {
         "original": "600 rubis",
-        "localized": "600 piastres"
+        "localized": "600 piasses"
       },
       {
         "original": "1000 rubis",
-        "localized": "1000 piastres"
+        "localized": "1000 piasses"
       },
       {
         "original": "1 rubis",
-        "localized": "1 piastre"
+        "localized": "1 piasse"
       },
       {
         "original": "un rubis vert",
-        "localized": "une piastre verte"
+        "localized": "une piasse verte"
+      },
+      {
+        "original": "au rubis",
+        "localized": "à la piasse"
+      },
+      {
+        "original": "mon rubis",
+        "localized": "ma piasse"
+      },
+      {
+        "original": "ton rubis",
+        "localized": "ta piasse"
+      },
+      {
+        "original": "son rubis",
+        "localized": "sa piasse"
+      },
+      {
+        "original": "chaque rubis",
+        "localized": "chaque piasse"
+      },
+      {
+        "original": "aucun rubis",
+        "localized": "aucune piasse"
+      },
+      {
+        "original": "tout rubis",
+        "localized": "toute piasse"
+      },
+      {
+        "original": "ces rubis",
+        "localized": "ces piasses"
+      },
+      {
+        "original": "aux rubis",
+        "localized": "aux piasses"
+      },
+      {
+        "original": "mes rubis",
+        "localized": "mes piasses"
+      },
+      {
+        "original": "tes rubis",
+        "localized": "tes piasses"
+      },
+      {
+        "original": "ses rubis",
+        "localized": "ses piasses"
+      },
+      {
+        "original": "plusieurs rubis",
+        "localized": "plusieurs piasses"
+      },
+      {
+        "original": "quelques rubis",
+        "localized": "quelques piasses"
+      },
+      {
+        "original": "combien de rubis",
+        "localized": "combien de piasses"
+      },
+      {
+        "original": "beaucoup de rubis",
+        "localized": "beaucoup de piasses"
+      },
+      {
+        "original": "assez de rubis",
+        "localized": "assez de piasses"
+      },
+      {
+        "original": "tous les rubis",
+        "localized": "toutes les piasses"
+      },
+      {
+        "original": "deux rubis",
+        "localized": "deux piasses"
+      },
+      {
+        "original": "trois rubis",
+        "localized": "trois piasses"
+      },
+      {
+        "original": "quatre rubis",
+        "localized": "quatre piasses"
+      },
+      {
+        "original": "cinq rubis",
+        "localized": "cinq piasses"
+      },
+      {
+        "original": "six rubis",
+        "localized": "six piasses"
+      },
+      {
+        "original": "sept rubis",
+        "localized": "sept piasses"
+      },
+      {
+        "original": "huit rubis",
+        "localized": "huit piasses"
+      },
+      {
+        "original": "neuf rubis",
+        "localized": "neuf piasses"
+      },
+      {
+        "original": "dix rubis",
+        "localized": "dix piasses"
+      },
+      {
+        "original": "rubis verts",
+        "localized": "piasses vertes"
+      },
+      {
+        "original": "1 rubis vert",
+        "localized": "1 piasse verte"
+      },
+      {
+        "original": "le rubis vert",
+        "localized": "la piasse verte"
+      },
+      {
+        "original": "ce rubis vert",
+        "localized": "cette piasse verte"
+      },
+      {
+        "original": "du rubis vert",
+        "localized": "de la piasse verte"
+      },
+      {
+        "original": "au rubis vert",
+        "localized": "à la piasse verte"
+      },
+      {
+        "original": "mon rubis vert",
+        "localized": "ma piasse verte"
+      },
+      {
+        "original": "ton rubis vert",
+        "localized": "ta piasse verte"
+      },
+      {
+        "original": "son rubis vert",
+        "localized": "sa piasse verte"
+      },
+      {
+        "original": "chaque rubis vert",
+        "localized": "chaque piasse verte"
+      },
+      {
+        "original": "aucun rubis vert",
+        "localized": "aucune piasse verte"
+      },
+      {
+        "original": "tout rubis vert",
+        "localized": "toute piasse verte"
+      },
+      {
+        "original": "des rubis verts",
+        "localized": "des piasses vertes"
+      },
+      {
+        "original": "les rubis verts",
+        "localized": "les piasses vertes"
+      },
+      {
+        "original": "ces rubis verts",
+        "localized": "ces piasses vertes"
+      },
+      {
+        "original": "aux rubis verts",
+        "localized": "aux piasses vertes"
+      },
+      {
+        "original": "mes rubis verts",
+        "localized": "mes piasses vertes"
+      },
+      {
+        "original": "tes rubis verts",
+        "localized": "tes piasses vertes"
+      },
+      {
+        "original": "ses rubis verts",
+        "localized": "ses piasses vertes"
+      },
+      {
+        "original": "plusieurs rubis verts",
+        "localized": "plusieurs piasses vertes"
+      },
+      {
+        "original": "quelques rubis verts",
+        "localized": "quelques piasses vertes"
+      },
+      {
+        "original": "combien de rubis verts",
+        "localized": "combien de piasses vertes"
+      },
+      {
+        "original": "beaucoup de rubis verts",
+        "localized": "beaucoup de piasses vertes"
+      },
+      {
+        "original": "assez de rubis verts",
+        "localized": "assez de piasses vertes"
+      },
+      {
+        "original": "tous les rubis verts",
+        "localized": "toutes les piasses vertes"
+      },
+      {
+        "original": "deux rubis verts",
+        "localized": "deux piasses vertes"
+      },
+      {
+        "original": "trois rubis verts",
+        "localized": "trois piasses vertes"
+      },
+      {
+        "original": "quatre rubis verts",
+        "localized": "quatre piasses vertes"
+      },
+      {
+        "original": "cinq rubis verts",
+        "localized": "cinq piasses vertes"
+      },
+      {
+        "original": "six rubis verts",
+        "localized": "six piasses vertes"
+      },
+      {
+        "original": "sept rubis verts",
+        "localized": "sept piasses vertes"
+      },
+      {
+        "original": "huit rubis verts",
+        "localized": "huit piasses vertes"
+      },
+      {
+        "original": "neuf rubis verts",
+        "localized": "neuf piasses vertes"
+      },
+      {
+        "original": "dix rubis verts",
+        "localized": "dix piasses vertes"
+      },
+      {
+        "original": "rubis bleus",
+        "localized": "piasses bleues"
+      },
+      {
+        "original": "1 rubis bleu",
+        "localized": "1 piasse bleue"
+      },
+      {
+        "original": "un rubis bleu",
+        "localized": "une piasse bleue"
+      },
+      {
+        "original": "le rubis bleu",
+        "localized": "la piasse bleue"
+      },
+      {
+        "original": "ce rubis bleu",
+        "localized": "cette piasse bleue"
+      },
+      {
+        "original": "du rubis bleu",
+        "localized": "de la piasse bleue"
+      },
+      {
+        "original": "au rubis bleu",
+        "localized": "à la piasse bleue"
+      },
+      {
+        "original": "mon rubis bleu",
+        "localized": "ma piasse bleue"
+      },
+      {
+        "original": "ton rubis bleu",
+        "localized": "ta piasse bleue"
+      },
+      {
+        "original": "son rubis bleu",
+        "localized": "sa piasse bleue"
+      },
+      {
+        "original": "chaque rubis bleu",
+        "localized": "chaque piasse bleue"
+      },
+      {
+        "original": "aucun rubis bleu",
+        "localized": "aucune piasse bleue"
+      },
+      {
+        "original": "tout rubis bleu",
+        "localized": "toute piasse bleue"
+      },
+      {
+        "original": "des rubis bleus",
+        "localized": "des piasses bleues"
+      },
+      {
+        "original": "les rubis bleus",
+        "localized": "les piasses bleues"
+      },
+      {
+        "original": "ces rubis bleus",
+        "localized": "ces piasses bleues"
+      },
+      {
+        "original": "aux rubis bleus",
+        "localized": "aux piasses bleues"
+      },
+      {
+        "original": "mes rubis bleus",
+        "localized": "mes piasses bleues"
+      },
+      {
+        "original": "tes rubis bleus",
+        "localized": "tes piasses bleues"
+      },
+      {
+        "original": "ses rubis bleus",
+        "localized": "ses piasses bleues"
+      },
+      {
+        "original": "plusieurs rubis bleus",
+        "localized": "plusieurs piasses bleues"
+      },
+      {
+        "original": "quelques rubis bleus",
+        "localized": "quelques piasses bleues"
+      },
+      {
+        "original": "combien de rubis bleus",
+        "localized": "combien de piasses bleues"
+      },
+      {
+        "original": "beaucoup de rubis bleus",
+        "localized": "beaucoup de piasses bleues"
+      },
+      {
+        "original": "assez de rubis bleus",
+        "localized": "assez de piasses bleues"
+      },
+      {
+        "original": "tous les rubis bleus",
+        "localized": "toutes les piasses bleues"
+      },
+      {
+        "original": "deux rubis bleus",
+        "localized": "deux piasses bleues"
+      },
+      {
+        "original": "trois rubis bleus",
+        "localized": "trois piasses bleues"
+      },
+      {
+        "original": "quatre rubis bleus",
+        "localized": "quatre piasses bleues"
+      },
+      {
+        "original": "cinq rubis bleus",
+        "localized": "cinq piasses bleues"
+      },
+      {
+        "original": "six rubis bleus",
+        "localized": "six piasses bleues"
+      },
+      {
+        "original": "sept rubis bleus",
+        "localized": "sept piasses bleues"
+      },
+      {
+        "original": "huit rubis bleus",
+        "localized": "huit piasses bleues"
+      },
+      {
+        "original": "neuf rubis bleus",
+        "localized": "neuf piasses bleues"
+      },
+      {
+        "original": "dix rubis bleus",
+        "localized": "dix piasses bleues"
+      },
+      {
+        "original": "rubis rouges",
+        "localized": "piasses rouges"
+      },
+      {
+        "original": "1 rubis rouge",
+        "localized": "1 piasse rouge"
+      },
+      {
+        "original": "un rubis rouge",
+        "localized": "une piasse rouge"
+      },
+      {
+        "original": "le rubis rouge",
+        "localized": "la piasse rouge"
+      },
+      {
+        "original": "ce rubis rouge",
+        "localized": "cette piasse rouge"
+      },
+      {
+        "original": "du rubis rouge",
+        "localized": "de la piasse rouge"
+      },
+      {
+        "original": "au rubis rouge",
+        "localized": "à la piasse rouge"
+      },
+      {
+        "original": "mon rubis rouge",
+        "localized": "ma piasse rouge"
+      },
+      {
+        "original": "ton rubis rouge",
+        "localized": "ta piasse rouge"
+      },
+      {
+        "original": "son rubis rouge",
+        "localized": "sa piasse rouge"
+      },
+      {
+        "original": "chaque rubis rouge",
+        "localized": "chaque piasse rouge"
+      },
+      {
+        "original": "aucun rubis rouge",
+        "localized": "aucune piasse rouge"
+      },
+      {
+        "original": "tout rubis rouge",
+        "localized": "toute piasse rouge"
+      },
+      {
+        "original": "des rubis rouges",
+        "localized": "des piasses rouges"
+      },
+      {
+        "original": "les rubis rouges",
+        "localized": "les piasses rouges"
+      },
+      {
+        "original": "ces rubis rouges",
+        "localized": "ces piasses rouges"
+      },
+      {
+        "original": "aux rubis rouges",
+        "localized": "aux piasses rouges"
+      },
+      {
+        "original": "mes rubis rouges",
+        "localized": "mes piasses rouges"
+      },
+      {
+        "original": "tes rubis rouges",
+        "localized": "tes piasses rouges"
+      },
+      {
+        "original": "ses rubis rouges",
+        "localized": "ses piasses rouges"
+      },
+      {
+        "original": "plusieurs rubis rouges",
+        "localized": "plusieurs piasses rouges"
+      },
+      {
+        "original": "quelques rubis rouges",
+        "localized": "quelques piasses rouges"
+      },
+      {
+        "original": "combien de rubis rouges",
+        "localized": "combien de piasses rouges"
+      },
+      {
+        "original": "beaucoup de rubis rouges",
+        "localized": "beaucoup de piasses rouges"
+      },
+      {
+        "original": "assez de rubis rouges",
+        "localized": "assez de piasses rouges"
+      },
+      {
+        "original": "tous les rubis rouges",
+        "localized": "toutes les piasses rouges"
+      },
+      {
+        "original": "deux rubis rouges",
+        "localized": "deux piasses rouges"
+      },
+      {
+        "original": "trois rubis rouges",
+        "localized": "trois piasses rouges"
+      },
+      {
+        "original": "quatre rubis rouges",
+        "localized": "quatre piasses rouges"
+      },
+      {
+        "original": "cinq rubis rouges",
+        "localized": "cinq piasses rouges"
+      },
+      {
+        "original": "six rubis rouges",
+        "localized": "six piasses rouges"
+      },
+      {
+        "original": "sept rubis rouges",
+        "localized": "sept piasses rouges"
+      },
+      {
+        "original": "huit rubis rouges",
+        "localized": "huit piasses rouges"
+      },
+      {
+        "original": "neuf rubis rouges",
+        "localized": "neuf piasses rouges"
+      },
+      {
+        "original": "dix rubis rouges",
+        "localized": "dix piasses rouges"
+      },
+      {
+        "original": "rubis jaunes",
+        "localized": "piasses jaunes"
+      },
+      {
+        "original": "1 rubis jaune",
+        "localized": "1 piasse jaune"
+      },
+      {
+        "original": "un rubis jaune",
+        "localized": "une piasse jaune"
+      },
+      {
+        "original": "le rubis jaune",
+        "localized": "la piasse jaune"
+      },
+      {
+        "original": "ce rubis jaune",
+        "localized": "cette piasse jaune"
+      },
+      {
+        "original": "du rubis jaune",
+        "localized": "de la piasse jaune"
+      },
+      {
+        "original": "au rubis jaune",
+        "localized": "à la piasse jaune"
+      },
+      {
+        "original": "mon rubis jaune",
+        "localized": "ma piasse jaune"
+      },
+      {
+        "original": "ton rubis jaune",
+        "localized": "ta piasse jaune"
+      },
+      {
+        "original": "son rubis jaune",
+        "localized": "sa piasse jaune"
+      },
+      {
+        "original": "chaque rubis jaune",
+        "localized": "chaque piasse jaune"
+      },
+      {
+        "original": "aucun rubis jaune",
+        "localized": "aucune piasse jaune"
+      },
+      {
+        "original": "tout rubis jaune",
+        "localized": "toute piasse jaune"
+      },
+      {
+        "original": "des rubis jaunes",
+        "localized": "des piasses jaunes"
+      },
+      {
+        "original": "les rubis jaunes",
+        "localized": "les piasses jaunes"
+      },
+      {
+        "original": "ces rubis jaunes",
+        "localized": "ces piasses jaunes"
+      },
+      {
+        "original": "aux rubis jaunes",
+        "localized": "aux piasses jaunes"
+      },
+      {
+        "original": "mes rubis jaunes",
+        "localized": "mes piasses jaunes"
+      },
+      {
+        "original": "tes rubis jaunes",
+        "localized": "tes piasses jaunes"
+      },
+      {
+        "original": "ses rubis jaunes",
+        "localized": "ses piasses jaunes"
+      },
+      {
+        "original": "plusieurs rubis jaunes",
+        "localized": "plusieurs piasses jaunes"
+      },
+      {
+        "original": "quelques rubis jaunes",
+        "localized": "quelques piasses jaunes"
+      },
+      {
+        "original": "combien de rubis jaunes",
+        "localized": "combien de piasses jaunes"
+      },
+      {
+        "original": "beaucoup de rubis jaunes",
+        "localized": "beaucoup de piasses jaunes"
+      },
+      {
+        "original": "assez de rubis jaunes",
+        "localized": "assez de piasses jaunes"
+      },
+      {
+        "original": "tous les rubis jaunes",
+        "localized": "toutes les piasses jaunes"
+      },
+      {
+        "original": "deux rubis jaunes",
+        "localized": "deux piasses jaunes"
+      },
+      {
+        "original": "trois rubis jaunes",
+        "localized": "trois piasses jaunes"
+      },
+      {
+        "original": "quatre rubis jaunes",
+        "localized": "quatre piasses jaunes"
+      },
+      {
+        "original": "cinq rubis jaunes",
+        "localized": "cinq piasses jaunes"
+      },
+      {
+        "original": "six rubis jaunes",
+        "localized": "six piasses jaunes"
+      },
+      {
+        "original": "sept rubis jaunes",
+        "localized": "sept piasses jaunes"
+      },
+      {
+        "original": "huit rubis jaunes",
+        "localized": "huit piasses jaunes"
+      },
+      {
+        "original": "neuf rubis jaunes",
+        "localized": "neuf piasses jaunes"
+      },
+      {
+        "original": "dix rubis jaunes",
+        "localized": "dix piasses jaunes"
+      },
+      {
+        "original": "rubis violets",
+        "localized": "piasses violettes"
+      },
+      {
+        "original": "1 rubis violet",
+        "localized": "1 piasse violette"
+      },
+      {
+        "original": "un rubis violet",
+        "localized": "une piasse violette"
+      },
+      {
+        "original": "le rubis violet",
+        "localized": "la piasse violette"
+      },
+      {
+        "original": "ce rubis violet",
+        "localized": "cette piasse violette"
+      },
+      {
+        "original": "du rubis violet",
+        "localized": "de la piasse violette"
+      },
+      {
+        "original": "au rubis violet",
+        "localized": "à la piasse violette"
+      },
+      {
+        "original": "mon rubis violet",
+        "localized": "ma piasse violette"
+      },
+      {
+        "original": "ton rubis violet",
+        "localized": "ta piasse violette"
+      },
+      {
+        "original": "son rubis violet",
+        "localized": "sa piasse violette"
+      },
+      {
+        "original": "chaque rubis violet",
+        "localized": "chaque piasse violette"
+      },
+      {
+        "original": "aucun rubis violet",
+        "localized": "aucune piasse violette"
+      },
+      {
+        "original": "tout rubis violet",
+        "localized": "toute piasse violette"
+      },
+      {
+        "original": "des rubis violets",
+        "localized": "des piasses violettes"
+      },
+      {
+        "original": "les rubis violets",
+        "localized": "les piasses violettes"
+      },
+      {
+        "original": "ces rubis violets",
+        "localized": "ces piasses violettes"
+      },
+      {
+        "original": "aux rubis violets",
+        "localized": "aux piasses violettes"
+      },
+      {
+        "original": "mes rubis violets",
+        "localized": "mes piasses violettes"
+      },
+      {
+        "original": "tes rubis violets",
+        "localized": "tes piasses violettes"
+      },
+      {
+        "original": "ses rubis violets",
+        "localized": "ses piasses violettes"
+      },
+      {
+        "original": "plusieurs rubis violets",
+        "localized": "plusieurs piasses violettes"
+      },
+      {
+        "original": "quelques rubis violets",
+        "localized": "quelques piasses violettes"
+      },
+      {
+        "original": "combien de rubis violets",
+        "localized": "combien de piasses violettes"
+      },
+      {
+        "original": "beaucoup de rubis violets",
+        "localized": "beaucoup de piasses violettes"
+      },
+      {
+        "original": "assez de rubis violets",
+        "localized": "assez de piasses violettes"
+      },
+      {
+        "original": "tous les rubis violets",
+        "localized": "toutes les piasses violettes"
+      },
+      {
+        "original": "deux rubis violets",
+        "localized": "deux piasses violettes"
+      },
+      {
+        "original": "trois rubis violets",
+        "localized": "trois piasses violettes"
+      },
+      {
+        "original": "quatre rubis violets",
+        "localized": "quatre piasses violettes"
+      },
+      {
+        "original": "cinq rubis violets",
+        "localized": "cinq piasses violettes"
+      },
+      {
+        "original": "six rubis violets",
+        "localized": "six piasses violettes"
+      },
+      {
+        "original": "sept rubis violets",
+        "localized": "sept piasses violettes"
+      },
+      {
+        "original": "huit rubis violets",
+        "localized": "huit piasses violettes"
+      },
+      {
+        "original": "neuf rubis violets",
+        "localized": "neuf piasses violettes"
+      },
+      {
+        "original": "dix rubis violets",
+        "localized": "dix piasses violettes"
+      },
+      {
+        "original": "1 rubis orange",
+        "localized": "1 piasse orange"
+      },
+      {
+        "original": "un rubis orange",
+        "localized": "une piasse orange"
+      },
+      {
+        "original": "le rubis orange",
+        "localized": "la piasse orange"
+      },
+      {
+        "original": "ce rubis orange",
+        "localized": "cette piasse orange"
+      },
+      {
+        "original": "du rubis orange",
+        "localized": "de la piasse orange"
+      },
+      {
+        "original": "au rubis orange",
+        "localized": "à la piasse orange"
+      },
+      {
+        "original": "mon rubis orange",
+        "localized": "ma piasse orange"
+      },
+      {
+        "original": "ton rubis orange",
+        "localized": "ta piasse orange"
+      },
+      {
+        "original": "son rubis orange",
+        "localized": "sa piasse orange"
+      },
+      {
+        "original": "chaque rubis orange",
+        "localized": "chaque piasse orange"
+      },
+      {
+        "original": "aucun rubis orange",
+        "localized": "aucune piasse orange"
+      },
+      {
+        "original": "tout rubis orange",
+        "localized": "toute piasse orange"
+      },
+      {
+        "original": "des rubis orange",
+        "localized": "des piasses orange"
+      },
+      {
+        "original": "les rubis orange",
+        "localized": "les piasses orange"
+      },
+      {
+        "original": "ces rubis orange",
+        "localized": "ces piasses orange"
+      },
+      {
+        "original": "aux rubis orange",
+        "localized": "aux piasses orange"
+      },
+      {
+        "original": "mes rubis orange",
+        "localized": "mes piasses orange"
+      },
+      {
+        "original": "tes rubis orange",
+        "localized": "tes piasses orange"
+      },
+      {
+        "original": "ses rubis orange",
+        "localized": "ses piasses orange"
+      },
+      {
+        "original": "plusieurs rubis orange",
+        "localized": "plusieurs piasses orange"
+      },
+      {
+        "original": "quelques rubis orange",
+        "localized": "quelques piasses orange"
+      },
+      {
+        "original": "combien de rubis orange",
+        "localized": "combien de piasses orange"
+      },
+      {
+        "original": "beaucoup de rubis orange",
+        "localized": "beaucoup de piasses orange"
+      },
+      {
+        "original": "assez de rubis orange",
+        "localized": "assez de piasses orange"
+      },
+      {
+        "original": "tous les rubis orange",
+        "localized": "toutes les piasses orange"
+      },
+      {
+        "original": "deux rubis orange",
+        "localized": "deux piasses orange"
+      },
+      {
+        "original": "trois rubis orange",
+        "localized": "trois piasses orange"
+      },
+      {
+        "original": "quatre rubis orange",
+        "localized": "quatre piasses orange"
+      },
+      {
+        "original": "cinq rubis orange",
+        "localized": "cinq piasses orange"
+      },
+      {
+        "original": "six rubis orange",
+        "localized": "six piasses orange"
+      },
+      {
+        "original": "sept rubis orange",
+        "localized": "sept piasses orange"
+      },
+      {
+        "original": "huit rubis orange",
+        "localized": "huit piasses orange"
+      },
+      {
+        "original": "neuf rubis orange",
+        "localized": "neuf piasses orange"
+      },
+      {
+        "original": "dix rubis orange",
+        "localized": "dix piasses orange"
+      },
+      {
+        "original": "rubis argentés",
+        "localized": "piasses argentées"
+      },
+      {
+        "original": "1 rubis argenté",
+        "localized": "1 piasse argentée"
+      },
+      {
+        "original": "un rubis argenté",
+        "localized": "une piasse argentée"
+      },
+      {
+        "original": "le rubis argenté",
+        "localized": "la piasse argentée"
+      },
+      {
+        "original": "ce rubis argenté",
+        "localized": "cette piasse argentée"
+      },
+      {
+        "original": "du rubis argenté",
+        "localized": "de la piasse argentée"
+      },
+      {
+        "original": "au rubis argenté",
+        "localized": "à la piasse argentée"
+      },
+      {
+        "original": "mon rubis argenté",
+        "localized": "ma piasse argentée"
+      },
+      {
+        "original": "ton rubis argenté",
+        "localized": "ta piasse argentée"
+      },
+      {
+        "original": "son rubis argenté",
+        "localized": "sa piasse argentée"
+      },
+      {
+        "original": "chaque rubis argenté",
+        "localized": "chaque piasse argentée"
+      },
+      {
+        "original": "aucun rubis argenté",
+        "localized": "aucune piasse argentée"
+      },
+      {
+        "original": "tout rubis argenté",
+        "localized": "toute piasse argentée"
+      },
+      {
+        "original": "des rubis argentés",
+        "localized": "des piasses argentées"
+      },
+      {
+        "original": "les rubis argentés",
+        "localized": "les piasses argentées"
+      },
+      {
+        "original": "ces rubis argentés",
+        "localized": "ces piasses argentées"
+      },
+      {
+        "original": "aux rubis argentés",
+        "localized": "aux piasses argentées"
+      },
+      {
+        "original": "mes rubis argentés",
+        "localized": "mes piasses argentées"
+      },
+      {
+        "original": "tes rubis argentés",
+        "localized": "tes piasses argentées"
+      },
+      {
+        "original": "ses rubis argentés",
+        "localized": "ses piasses argentées"
+      },
+      {
+        "original": "plusieurs rubis argentés",
+        "localized": "plusieurs piasses argentées"
+      },
+      {
+        "original": "quelques rubis argentés",
+        "localized": "quelques piasses argentées"
+      },
+      {
+        "original": "combien de rubis argentés",
+        "localized": "combien de piasses argentées"
+      },
+      {
+        "original": "beaucoup de rubis argentés",
+        "localized": "beaucoup de piasses argentées"
+      },
+      {
+        "original": "assez de rubis argentés",
+        "localized": "assez de piasses argentées"
+      },
+      {
+        "original": "tous les rubis argentés",
+        "localized": "toutes les piasses argentées"
+      },
+      {
+        "original": "deux rubis argentés",
+        "localized": "deux piasses argentées"
+      },
+      {
+        "original": "trois rubis argentés",
+        "localized": "trois piasses argentées"
+      },
+      {
+        "original": "quatre rubis argentés",
+        "localized": "quatre piasses argentées"
+      },
+      {
+        "original": "cinq rubis argentés",
+        "localized": "cinq piasses argentées"
+      },
+      {
+        "original": "six rubis argentés",
+        "localized": "six piasses argentées"
+      },
+      {
+        "original": "sept rubis argentés",
+        "localized": "sept piasses argentées"
+      },
+      {
+        "original": "huit rubis argentés",
+        "localized": "huit piasses argentées"
+      },
+      {
+        "original": "neuf rubis argentés",
+        "localized": "neuf piasses argentées"
+      },
+      {
+        "original": "dix rubis argentés",
+        "localized": "dix piasses argentées"
       }
     ]
   },
