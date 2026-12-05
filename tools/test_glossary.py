@@ -1,10 +1,12 @@
 import json
+import tempfile
 import unittest
-from glossary import GLOSSARY, compile_rules, substitute
+from pathlib import Path
+from glossary import GLOSSARY_DIR, GLOSSARY_SECTIONS, compile_rules, load_glossary, rule_groups, substitute
 
 class GlossaryTests(unittest.TestCase):
     def setUp(self):
-        self.rules = compile_rules(json.loads(GLOSSARY.read_text(encoding="utf-8")))
+        self.rules = compile_rules(load_glossary())
 
     def test_place(self):
         self.assertEqual(substitute("Toal et Toalien", self.rules), "St-Lin et Linois")
@@ -219,7 +221,7 @@ class GlossaryTests(unittest.TestCase):
                 self.assertEqual(substitute(old, self.rules), expected)
 
     def test_characters(self):
-        for character in json.loads(GLOSSARY.read_text(encoding="utf-8"))["characters"]:
+        for character in load_glossary()["characters"]:
             if character["automatic"]:
                 with self.subTest(name=character["original"]):
                     self.assertEqual(substitute(character["original"], self.rules), character["localized"])
@@ -313,7 +315,7 @@ class GlossaryTests(unittest.TestCase):
                 self.assertEqual(substitute(old, self.rules), expected)
 
     def test_all_enemy_names(self):
-        for enemy in json.loads(GLOSSARY.read_text(encoding="utf-8"))["enemies"]:
+        for enemy in load_glossary()["enemies"]:
             if enemy["automatic"]:
                 with self.subTest(name=enemy["original"]):
                     self.assertEqual(substitute(enemy["original"], self.rules), enemy["localized"])
@@ -361,7 +363,7 @@ class GlossaryTests(unittest.TestCase):
                 self.assertEqual(substitute(old, self.rules), expected)
 
     def test_item_names(self):
-        for item in json.loads(GLOSSARY.read_text(encoding="utf-8"))["items"]:
+        for item in load_glossary()["items"]:
             if not item.get("automatic", True) and item["original"] != item["localized"]:
                 continue
             with self.subTest(name=item["original"]):
@@ -395,6 +397,25 @@ class GlossaryTests(unittest.TestCase):
         for old, expected in cases.items():
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
+
+    def test_load_categories(self):
+        document = load_glossary()
+        self.assertEqual(tuple(document), GLOSSARY_SECTIONS)
+        for section in GLOSSARY_SECTIONS:
+            with self.subTest(section=section):
+                expected = json.loads((GLOSSARY_DIR / f"{section}.json").read_text(encoding="utf-8"))
+                self.assertEqual(document[section], expected)
+        self.assertIn("toal", rule_groups(document))
+
+    def test_reject_invalid_category(self):
+        with tempfile.TemporaryDirectory() as directory:
+            directory = Path(directory)
+            for section in GLOSSARY_SECTIONS:
+                (directory / f"{section}.json").write_text("[]", encoding="utf-8")
+            (directory / "items.json").write_text("{}", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                load_glossary(directory)
+
 
 if __name__ == "__main__":
     unittest.main()

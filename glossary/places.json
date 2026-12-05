@@ -1,2341 +1,679 @@
-{
-  "places": [
-    {
-      "original": "Toal",
-      "localized": "St-Lin",
-      "demonym": {
-        "masculine": "Linois",
-        "feminine": "Linoise",
-        "masculine_plural": "Linois",
-        "feminine_plural": "Linoises"
+[
+  {
+    "original": "Toal",
+    "localized": "St-Lin",
+    "demonym": {
+      "masculine": "Linois",
+      "feminine": "Linoise",
+      "masculine_plural": "Linois",
+      "feminine_plural": "Linoises"
+    },
+    "terms": [
+      {
+        "original": "Forêt de Toal",
+        "localized": "Bois de St-Lin"
       },
-      "terms": [
-        {
-          "original": "Forêt de Toal",
-          "localized": "Bois de St-Lin"
-        },
-        {
-          "original": "Source de Toal",
-          "localized": "Source de St-Lin"
-        },
-        {
-          "original": "Épée de Toal",
-          "localized": "Épée de St-Lin"
-        },
-        {
-          "original": "Bouclier de Toal",
-          "localized": "Bouclier de St-Lin"
-        },
-        {
-          "original": "Potiron toalien",
-          "localized": "Citrouille linoise"
-        },
-        {
-          "original": "Fromage toalien",
-          "localized": "Fromage linois"
-        },
-        {
-          "original": "Silure de Toal",
-          "localized": "Barbotte de St-Lin"
-        }
-      ],
-      "original_demonym": {
-        "masculine": "Toalien",
-        "feminine": "Toalienne",
-        "masculine_plural": "Toaliens",
-        "feminine_plural": "Toaliennes"
-      }
-    },
-    {
-      "original": "Hyrule",
-      "localized": "Kébec",
-      "demonym": {
-        "masculine": "Kébécois",
-        "feminine": "Kébécoise",
-        "masculine_plural": "Kébécois",
-        "feminine_plural": "Kébécoises"
+      {
+        "original": "Source de Toal",
+        "localized": "Source de St-Lin"
       },
-      "terms": [
-        {
-          "original": "Royaume d'Hyrule",
-          "localized": "Royaume du Kébec"
-        },
-        {
-          "original": "Royaume d’Hyrule",
-          "localized": "Royaume du Kébec"
-        },
-        {
-          "original": "Château d'Hyrule",
-          "localized": "Château Frontenac"
-        },
-        {
-          "original": "Château d’Hyrule",
-          "localized": "Château Frontenac"
-        },
-        {
-          "original": "Citadelle d'Hyrule",
-          "localized": "Citadelle de Kébec"
-        },
-        {
-          "original": "Citadelle d’Hyrule",
-          "localized": "Citadelle de Kébec"
-        },
-        {
-          "original": "Plaine d'Hyrule",
-          "localized": "Plaine du Kébec"
-        },
-        {
-          "original": "Plaine d’Hyrule",
-          "localized": "Plaine du Kébec"
-        },
-        {
-          "original": "Famille royale d'Hyrule",
-          "localized": "Famille royale du Kébec"
-        },
-        {
-          "original": "Famille royale d’Hyrule",
-          "localized": "Famille royale du Kébec"
-        },
-        {
-          "original": "ville d'Hyrule",
-          "localized": "ville de Kébec"
-        },
-        {
-          "original": "ville d’Hyrule",
-          "localized": "ville de Kébec"
-        },
-        {
-          "original": "roi d'Hyrule",
-          "localized": "roi du Kébec"
-        },
-        {
-          "original": "roi d’Hyrule",
-          "localized": "roi du Kébec"
-        },
-        {
-          "original": "en Hyrule",
-          "localized": "au Kébec"
-        },
-        {
-          "original": "à Hyrule",
-          "localized": "à Kébec"
-        },
-        {
-          "original": "d'Hyrule",
-          "localized": "du Kébec"
-        },
-        {
-          "original": "d’Hyrule",
-          "localized": "du Kébec"
-        }
-      ],
-      "original_demonym": {
-        "masculine": "Hyrulien",
-        "feminine": "Hyrulienne",
-        "masculine_plural": "Hyruliens",
-        "feminine_plural": "Hyruliennes"
+      {
+        "original": "Épée de Toal",
+        "localized": "Épée de St-Lin"
+      },
+      {
+        "original": "Bouclier de Toal",
+        "localized": "Bouclier de St-Lin"
+      },
+      {
+        "original": "Potiron toalien",
+        "localized": "Citrouille linoise"
+      },
+      {
+        "original": "Fromage toalien",
+        "localized": "Fromage linois"
+      },
+      {
+        "original": "Silure de Toal",
+        "localized": "Barbotte de St-Lin"
       }
-    },
-    {
-      "original": "Cocorico",
-      "localized": "Val-d'Or"
-    },
-    {
-      "original": "Montagne de la Mort",
-      "localized": "Mont Chaudron",
-      "terms": [
-        {
-          "original": "de la montagne de la Mort",
-          "localized": "du mont Chaudron"
-        },
-        {
-          "original": "à la montagne de la Mort",
-          "localized": "au mont Chaudron"
-        },
-        {
-          "original": "la montagne de la Mort",
-          "localized": "le mont Chaudron"
-        }
-      ]
-    },
-    {
-      "original": "Lac Hylia",
-      "localized": "Lac St-Jean"
-    },
-    {
-      "original": "Latouane",
-      "localized": "Lanaudière",
-      "terms": [
-        {
-          "original": "à Latouane",
-          "localized": "dans Lanaudière"
-        },
-        {
-          "original": "en Latouane",
-          "localized": "dans Lanaudière"
-        }
-      ]
-    },
-    {
-      "original": "Firone",
-      "localized": "Laurentides",
-      "terms": [
-        {
-          "original": "de Firone",
-          "localized": "des Laurentides"
-        },
-        {
-          "original": "en Firone",
-          "localized": "dans les Laurentides"
-        },
-        {
-          "original": "à Firone",
-          "localized": "dans les Laurentides"
-        },
-        {
-          "original": "dans Firone",
-          "localized": "dans les Laurentides"
-        },
-        {
-          "original": "vers Firone",
-          "localized": "vers les Laurentides"
-        }
-      ]
-    },
-    {
-      "original": "Ordinn",
-      "localized": "Abitibi",
-      "terms": [
-        {
-          "original": "d'Ordinn",
-          "localized": "de l'Abitibi"
-        },
-        {
-          "original": "d’Ordinn",
-          "localized": "de l'Abitibi"
-        },
-        {
-          "original": "de Ordinn",
-          "localized": "de l'Abitibi"
-        },
-        {
-          "original": "à Ordinn",
-          "localized": "en Abitibi"
-        },
-        {
-          "original": "dans Ordinn",
-          "localized": "en Abitibi"
-        }
-      ]
-    },
-    {
-      "original": "Lanelle",
-      "localized": "Saguenay",
-      "terms": [
-        {
-          "original": "de Lanelle",
-          "localized": "du Saguenay"
-        },
-        {
-          "original": "en Lanelle",
-          "localized": "au Saguenay"
-        },
-        {
-          "original": "à Lanelle",
-          "localized": "au Saguenay"
-        },
-        {
-          "original": "dans Lanelle",
-          "localized": "au Saguenay"
-        },
-        {
-          "original": "vers Lanelle",
-          "localized": "vers le Saguenay"
-        }
-      ]
-    },
-    {
-      "original": "Désert Gerudo",
-      "localized": "Dunes de Tadoussac",
-      "terms": [
-        {
-          "original": "le désert Gerudo",
-          "localized": "les dunes de Tadoussac"
-        },
-        {
-          "original": "du désert Gerudo",
-          "localized": "des dunes de Tadoussac"
-        },
-        {
-          "original": "au désert Gerudo",
-          "localized": "aux dunes de Tadoussac"
-        },
-        {
-          "original": "désert de Gerudo",
-          "localized": "dunes de Tadoussac"
-        },
-        {
-          "original": "le désert de Gerudo",
-          "localized": "les dunes de Tadoussac"
-        },
-        {
-          "original": "du désert de Gerudo",
-          "localized": "des dunes de Tadoussac"
-        },
-        {
-          "original": "au désert de Gerudo",
-          "localized": "aux dunes de Tadoussac"
-        }
-      ]
-    },
-    {
-      "original": "Gorge Gerudo",
-      "localized": "Fjord de Tadoussac",
-      "terms": [
-        {
-          "original": "la gorge Gerudo",
-          "localized": "le fjord de Tadoussac"
-        },
-        {
-          "original": "de la gorge Gerudo",
-          "localized": "du fjord de Tadoussac"
-        },
-        {
-          "original": "à la gorge Gerudo",
-          "localized": "au fjord de Tadoussac"
-        },
-        {
-          "original": "gorge de Gerudo",
-          "localized": "fjord de Tadoussac"
-        },
-        {
-          "original": "la gorge de Gerudo",
-          "localized": "le fjord de Tadoussac"
-        },
-        {
-          "original": "de la gorge de Gerudo",
-          "localized": "du fjord de Tadoussac"
-        },
-        {
-          "original": "à la gorge de Gerudo",
-          "localized": "au fjord de Tadoussac"
-        }
-      ]
-    },
-    {
-      "original": "Pics Blancs",
-      "localized": "Appalaches",
-      "terms": [
-        {
-          "original": "Sommet des Pics Blancs",
-          "localized": "Sommet des Appalaches"
-        },
-        {
-          "original": "Ruines des Pics Blancs",
-          "localized": "Chalet des Appalaches"
-        },
-        {
-          "original": "Montagnes des Pics Blancs",
-          "localized": "Montagnes appalachiennes"
-        },
-        {
-          "original": "les ruines des Pics Blancs",
-          "localized": "le Chalet des Appalaches"
-        },
-        {
-          "original": "des ruines des Pics Blancs",
-          "localized": "du Chalet des Appalaches"
-        },
-        {
-          "original": "aux ruines des Pics Blancs",
-          "localized": "au Chalet des Appalaches"
-        },
-        {
-          "original": "dans les ruines des Pics Blancs",
-          "localized": "dans le Chalet des Appalaches"
-        }
-      ]
-    },
-    {
-      "original": "Village oublié",
-      "localized": "Val-Jalbert",
-      "terms": [
-        {
-          "original": "du village oublié",
-          "localized": "de Val-Jalbert"
-        },
-        {
-          "original": "au village oublié",
-          "localized": "à Val-Jalbert"
-        },
-        {
-          "original": "dans le village oublié",
-          "localized": "à Val-Jalbert"
-        },
-        {
-          "original": "vers le village oublié",
-          "localized": "vers Val-Jalbert"
-        },
-        {
-          "original": "le village oublié",
-          "localized": "Val-Jalbert",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "original": "Célestia",
-      "localized": "Sept-Îles",
-      "terms": [
-        {
-          "original": "en Célestia",
-          "localized": "à Sept-Îles"
-        }
-      ]
-    },
-    {
-      "original": "Royaume du Crépuscule",
-      "localized": "L'Autre Bord",
-      "terms": [
-        {
-          "original": "le royaume du Crépuscule",
-          "localized": "L'Autre Bord",
-          "proper": true
-        },
-        {
-          "original": "du royaume du Crépuscule",
-          "localized": "de l'Autre Bord"
-        },
-        {
-          "original": "au royaume du Crépuscule",
-          "localized": "de l'Autre Bord"
-        },
-        {
-          "original": "dans le royaume du Crépuscule",
-          "localized": "de l'Autre Bord"
-        },
-        {
-          "original": "vers le royaume du Crépuscule",
-          "localized": "vers l'Autre Bord"
-        },
-        {
-          "original": "le monde du Crépuscule",
-          "localized": "L'Autre Bord",
-          "proper": true
-        },
-        {
-          "original": "du monde du Crépuscule",
-          "localized": "de l'Autre Bord"
-        },
-        {
-          "original": "au monde du Crépuscule",
-          "localized": "de l'Autre Bord"
-        },
-        {
-          "original": "dans le monde du Crépuscule",
-          "localized": "de l'Autre Bord"
-        },
-        {
-          "original": "vers le monde du Crépuscule",
-          "localized": "vers l'Autre Bord"
-        },
-        {
-          "original": "Monde du Crépuscule",
-          "localized": "L'Autre Bord",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Cave of Ordeals",
-      "original": "Caverne de l'Ordalie",
-      "localized": "Trou du Yable",
-      "terms": [
-        {
-          "original": "Caverne de l’Ordalie",
-          "localized": "Trou du Yable",
-          "proper": true
-        },
-        {
-          "original": "la caverne de l'Ordalie",
-          "localized": "le Trou du Yable"
-        },
-        {
-          "original": "de la caverne de l'Ordalie",
-          "localized": "du Trou du Yable"
-        },
-        {
-          "original": "à la caverne de l'Ordalie",
-          "localized": "au Trou du Yable"
-        },
-        {
-          "original": "dans la caverne de l'Ordalie",
-          "localized": "dans le Trou du Yable"
-        },
-        {
-          "original": "la caverne de l’Ordalie",
-          "localized": "le Trou du Yable"
-        },
-        {
-          "original": "de la caverne de l’Ordalie",
-          "localized": "du Trou du Yable"
-        },
-        {
-          "original": "à la caverne de l’Ordalie",
-          "localized": "au Trou du Yable"
-        },
-        {
-          "original": "dans la caverne de l’Ordalie",
-          "localized": "dans le Trou du Yable"
-        }
-      ]
-    },
-    {
-      "english": "Sacred Grove",
-      "original": "Sanctuaire de la Forêt",
-      "localized": "Forêt enchantée",
-      "terms": [
-        {
-          "original": "le sanctuaire de la forêt",
-          "localized": "la Forêt enchantée"
-        },
-        {
-          "original": "du sanctuaire de la forêt",
-          "localized": "de la Forêt enchantée"
-        },
-        {
-          "original": "au sanctuaire de la forêt",
-          "localized": "à la Forêt enchantée"
-        },
-        {
-          "original": "dans le sanctuaire de la forêt",
-          "localized": "dans la Forêt enchantée"
-        }
-      ]
-    },
-    {
-      "english": "Fishing Hole",
-      "original": "Paradis du Pêcheur",
-      "localized": "Pourvoirie du Lac Perdu",
-      "terms": [
-        {
-          "original": "le paradis du pêcheur",
-          "localized": "la Pourvoirie du Lac Perdu"
-        },
-        {
-          "original": "du paradis du pêcheur",
-          "localized": "de la Pourvoirie du Lac Perdu"
-        },
-        {
-          "original": "au paradis du pêcheur",
-          "localized": "à la Pourvoirie du Lac Perdu"
-        },
-        {
-          "original": "dans le paradis du pêcheur",
-          "localized": "dans la Pourvoirie du Lac Perdu"
-        }
-      ]
-    },
-    {
-      "english": "Forest Temple",
-      "original": "Temple Sylvestre",
-      "localized": "Cabane dans les arbres",
-      "terms": [
-        {
-          "original": "le temple sylvestre",
-          "localized": "la Cabane dans les arbres"
-        },
-        {
-          "original": "du temple sylvestre",
-          "localized": "de la Cabane dans les arbres"
-        },
-        {
-          "original": "au temple sylvestre",
-          "localized": "à la Cabane dans les arbres"
-        },
-        {
-          "original": "dans le temple sylvestre",
-          "localized": "dans la Cabane dans les arbres"
-        }
-      ]
-    },
-    {
-      "english": "Goron Mines",
-      "original": "Mine Goron",
-      "localized": "Mine Noranda",
-      "terms": [
-        {
-          "original": "Mines Goron",
-          "localized": "Mine Noranda"
-        },
-        {
-          "original": "Mines des Gorons",
-          "localized": "Mine Noranda"
-        },
-        {
-          "original": "Mine des Gorons",
-          "localized": "Mine Noranda"
-        },
-        {
-          "original": "les mines Goron",
-          "localized": "la Mine Noranda"
-        },
-        {
-          "original": "des mines Goron",
-          "localized": "de la Mine Noranda"
-        },
-        {
-          "original": "aux mines Goron",
-          "localized": "à la Mine Noranda"
-        },
-        {
-          "original": "dans les mines Goron",
-          "localized": "dans la Mine Noranda"
-        }
-      ]
-    },
-    {
-      "english": "Palace of Twilight",
-      "original": "Palais du Crépuscule",
-      "localized": "Palais de l'Autre Bord"
-    },
-    {
-      "english": "Arbiter's Grounds",
-      "original": "Tour du Jugement",
-      "localized": "Prison de Bordeaux",
-      "terms": [
-        {
-          "original": "la tour du Jugement",
-          "localized": "la Prison de Bordeaux"
-        },
-        {
-          "original": "de la tour du Jugement",
-          "localized": "de la Prison de Bordeaux"
-        },
-        {
-          "original": "à la tour du Jugement",
-          "localized": "à la Prison de Bordeaux"
-        },
-        {
-          "original": "dans la tour du Jugement",
-          "localized": "dans la Prison de Bordeaux"
-        }
-      ]
-    },
-    {
-      "english": "Temple of Time",
-      "original": "Temple du Temps",
-      "localized": "Notre-Dame-d'Antan",
-      "terms": [
-        {
-          "original": "le temple du Temps",
-          "localized": "Notre-Dame-d'Antan",
-          "proper": true
-        },
-        {
-          "original": "du temple du Temps",
-          "localized": "de Notre-Dame-d'Antan"
-        },
-        {
-          "original": "au temple du Temps",
-          "localized": "à Notre-Dame-d'Antan"
-        },
-        {
-          "original": "dans le temple du Temps",
-          "localized": "dans Notre-Dame-d'Antan"
-        },
-        {
-          "original": "vers le temple du Temps",
-          "localized": "vers Notre-Dame-d'Antan"
-        }
-      ]
-    },
-    {
-      "english": "Lakebed Temple",
-      "original": "Temple Abyssal",
-      "localized": "Fond du lac",
-      "terms": [
-        {
-          "original": "le temple abyssal",
-          "localized": "le fond du lac"
-        },
-        {
-          "original": "du temple abyssal",
-          "localized": "du fond du lac"
-        },
-        {
-          "original": "au temple abyssal",
-          "localized": "au fond du lac"
-        },
-        {
-          "original": "dans le temple abyssal",
-          "localized": "au fond du lac"
-        },
-        {
-          "original": "vers le temple abyssal",
-          "localized": "vers le fond du lac"
-        }
-      ]
+    ],
+    "original_demonym": {
+      "masculine": "Toalien",
+      "feminine": "Toalienne",
+      "masculine_plural": "Toaliens",
+      "feminine_plural": "Toaliennes"
     }
-  ],
-  "peoples": [
-    {
-      "forms": [
-        {
-          "original": "Goron",
-          "localized": "Rochon"
-        },
-        {
-          "original": "Gorons",
-          "localized": "Rochons"
-        }
-      ]
+  },
+  {
+    "original": "Hyrule",
+    "localized": "Kébec",
+    "demonym": {
+      "masculine": "Kébécois",
+      "feminine": "Kébécoise",
+      "masculine_plural": "Kébécois",
+      "feminine_plural": "Kébécoises"
     },
-    {
-      "forms": [
-        {
-          "original": "Zora",
-          "localized": "Crapet"
-        },
-        {
-          "original": "Zoras",
-          "localized": "Crapets"
-        },
-        {
-          "original": "Domaine Zora",
-          "localized": "Domaine des Crapets"
-        },
-        {
-          "original": "Rivière Zora",
-          "localized": "Rivière des Crapets"
-        },
-        {
-          "original": "Armure Zora",
-          "localized": "Armure de Crapet"
-        }
-      ]
-    },
-    {
-      "forms": [
-        {
-          "original": "Célestien",
-          "localized": "P'tit poulet"
-        },
-        {
-          "original": "Célestiens",
-          "localized": "P'tits poulets"
-        },
-        {
-          "original": "Célestienne",
-          "localized": "P'tite poulette"
-        },
-        {
-          "original": "Célestiennes",
-          "localized": "P'tites poulettes"
-        }
-      ]
-    },
-    {
-      "forms": [
-        {
-          "original": "Twili",
-          "localized": "Feu follet"
-        },
-        {
-          "original": "Twilis",
-          "localized": "Feux follets"
-        }
-      ]
+    "terms": [
+      {
+        "original": "Royaume d'Hyrule",
+        "localized": "Royaume du Kébec"
+      },
+      {
+        "original": "Royaume d’Hyrule",
+        "localized": "Royaume du Kébec"
+      },
+      {
+        "original": "Château d'Hyrule",
+        "localized": "Château Frontenac"
+      },
+      {
+        "original": "Château d’Hyrule",
+        "localized": "Château Frontenac"
+      },
+      {
+        "original": "Citadelle d'Hyrule",
+        "localized": "Citadelle de Kébec"
+      },
+      {
+        "original": "Citadelle d’Hyrule",
+        "localized": "Citadelle de Kébec"
+      },
+      {
+        "original": "Plaine d'Hyrule",
+        "localized": "Plaine du Kébec"
+      },
+      {
+        "original": "Plaine d’Hyrule",
+        "localized": "Plaine du Kébec"
+      },
+      {
+        "original": "Famille royale d'Hyrule",
+        "localized": "Famille royale du Kébec"
+      },
+      {
+        "original": "Famille royale d’Hyrule",
+        "localized": "Famille royale du Kébec"
+      },
+      {
+        "original": "ville d'Hyrule",
+        "localized": "ville de Kébec"
+      },
+      {
+        "original": "ville d’Hyrule",
+        "localized": "ville de Kébec"
+      },
+      {
+        "original": "roi d'Hyrule",
+        "localized": "roi du Kébec"
+      },
+      {
+        "original": "roi d’Hyrule",
+        "localized": "roi du Kébec"
+      },
+      {
+        "original": "en Hyrule",
+        "localized": "au Kébec"
+      },
+      {
+        "original": "à Hyrule",
+        "localized": "à Kébec"
+      },
+      {
+        "original": "d'Hyrule",
+        "localized": "du Kébec"
+      },
+      {
+        "original": "d’Hyrule",
+        "localized": "du Kébec"
+      }
+    ],
+    "original_demonym": {
+      "masculine": "Hyrulien",
+      "feminine": "Hyrulienne",
+      "masculine_plural": "Hyruliens",
+      "feminine_plural": "Hyruliennes"
     }
-  ],
-  "characters": [
-    {
-      "english": "Midna",
-      "original": "Midona",
-      "localized": "Mélina",
-      "automatic": true
-    },
-    {
-      "english": "Zant",
-      "original": "Xanto",
-      "localized": "Jean",
-      "automatic": true
-    },
-    {
-      "english": "Rusl",
-      "original": "Moï",
-      "localized": "Roussel",
-      "automatic": true
-    },
-    {
-      "english": "Ilia",
-      "original": "Iria",
-      "localized": "Éliane",
-      "automatic": true
-    },
-    {
-      "english": "Malo",
-      "original": "Balder",
-      "localized": "Mâlo",
-      "automatic": true
-    },
-    {
-      "english": "Talo",
-      "original": "Fénir",
-      "localized": "Théo",
-      "automatic": true
-    },
-    {
-      "english": "Mayor Bo",
-      "original": "Bohdan",
-      "localized": "Bob",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Maire Bohdan",
-          "localized": "Bob le maire",
-          "proper": true
-        },
-        {
-          "original": "le maire Bohdan",
-          "localized": "Bob le maire",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Uli",
-      "original": "Ute",
-      "localized": "Julie",
-      "automatic": true
-    },
-    {
-      "english": "Fado",
-      "original": "Fahd",
-      "localized": "Fred",
-      "automatic": true
-    },
-    {
-      "english": "Sera",
-      "original": "Négocia",
-      "localized": "Sarah",
-      "automatic": true
-    },
-    {
-      "english": "Jaggle",
-      "original": "Jaga",
-      "localized": "Jacques",
-      "automatic": true
-    },
-    {
-      "english": "Pergie",
-      "original": "Pia",
-      "localized": "Pierrette",
-      "automatic": true
-    },
-    {
-      "english": "Hanch",
-      "original": "Hanch",
-      "localized": "Henri",
-      "automatic": true
-    },
-    {
-      "english": "Renado",
-      "original": "Reynald",
-      "localized": "René",
-      "automatic": true
-    },
-    {
-      "english": "Barnes",
-      "original": "Crahmé",
-      "localized": "Barnabé",
-      "automatic": true
-    },
-    {
-      "english": "Hena",
-      "original": "Hena",
-      "localized": "Hélène",
-      "automatic": true
-    },
-    {
-      "english": "Iza",
-      "original": "Lise",
-      "localized": "Isabelle",
-      "automatic": false
-    },
-    {
-      "english": "Plumm",
-      "original": "Prune",
-      "localized": "Plume",
-      "automatic": false
-    },
-    {
-      "english": "Falbi",
-      "original": "Lakka",
-      "localized": "Fabien",
-      "automatic": true
-    },
-    {
-      "english": "Telma",
-      "original": "Telma",
-      "localized": "Thérèse",
-      "automatic": true
-    },
-    {
-      "english": "Louise",
-      "original": "Louise",
-      "localized": "Louise",
-      "automatic": false
-    },
-    {
-      "english": "Auru",
-      "original": "Lafrel",
-      "localized": "Aurélien",
-      "automatic": true
-    },
-    {
-      "english": "Shad",
-      "original": "Jehd",
-      "localized": "Chad",
-      "automatic": true
-    },
-    {
-      "english": "Agitha",
-      "original": "Machaon",
-      "localized": "Agathe",
-      "automatic": false,
-      "terms": [
-        {
-          "original": "Princesse Machaon",
-          "localized": "Princesse Agathe"
-        }
-      ]
-    },
-    {
-      "english": "Dr. Borville",
-      "original": "Borville",
-      "localized": "Boisvert",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Dr. Borville",
-          "localized": "Dr. Boisvert"
-        },
-        {
-          "original": "Dr Borville",
-          "localized": "Dr. Boisvert"
-        },
-        {
-          "original": "Docteur Borville",
-          "localized": "Dr. Boisvert"
-        }
-      ]
-    },
-    {
-      "english": "Purlo",
-      "original": "Loyal",
-      "localized": "Popaul",
-      "automatic": false
-    },
-    {
-      "english": "Yeto",
-      "original": "Yéti",
-      "localized": "Yvon",
-      "automatic": false
-    },
-    {
-      "english": "Yeta",
-      "original": "Matornia",
-      "localized": "Yvette",
-      "automatic": true
-    },
-    {
-      "english": "Gor Coron",
-      "original": "Gor Cobalt",
-      "localized": "Roch Lamothe",
-      "automatic": true
-    },
-    {
-      "english": "Gor Amoto",
-      "original": "Gor Granit",
-      "localized": "Roch Aumont",
-      "automatic": true
-    },
-    {
-      "english": "Gor Ebizo",
-      "original": "Gor Syéni",
-      "localized": "Roch Émile",
-      "automatic": true
-    },
-    {
-      "english": "Colin",
-      "original": "Colin",
-      "localized": "Ti-Co",
-      "automatic": true,
-      "case_sensitive": true
-    },
-    {
-      "english": "Beth",
-      "original": "Anaïs",
-      "localized": "Béatrice",
-      "automatic": true
-    },
-    {
-      "english": "Fyer",
-      "original": "Tobi",
-      "localized": "Roger",
-      "automatic": true
-    },
-    {
-      "english": "Ashei",
-      "original": "Ash",
-      "localized": "Audrey",
-      "automatic": true
-    },
-    {
-      "english": "Jovani",
-      "original": "Giovanni",
-      "localized": "Jean-Guy",
-      "automatic": true
-    },
-    {
-      "english": "Impaz",
-      "original": "Impa",
-      "localized": "Bernadette",
-      "automatic": true
-    },
-    {
-      "english": "Trill",
-      "original": "Trille",
-      "localized": "Ti-Pit",
-      "automatic": true,
-      "case_sensitive": true
-    },
-    {
-      "english": "Purdy",
-      "original": "Pirolo",
-      "localized": "Ti-Paul",
-      "automatic": true
-    },
-    {
-      "english": "Ooccoo",
-      "original": "Baba",
-      "localized": "Matante Coucou",
-      "automatic": true,
-      "case_sensitive": true
-    },
-    {
-      "english": "Ooccoo Jr.",
-      "original": "Baba Junior",
-      "localized": "Ti-Coucou",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Fils de Baba",
-          "localized": "Ti-Coucou",
-          "proper": true
-        },
-        {
-          "original": "Baba Jr.",
-          "localized": "Ti-Coucou",
-          "proper": true
-        },
-        {
-          "original": "Baba Jr",
-          "localized": "Ti-Coucou",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Epona",
-      "original": "Epona",
-      "localized": "Epona",
-      "automatic": false
-    },
-    {
-      "english": "Madame Fanadi",
-      "original": "Irimpa",
-      "localized": "Ginette",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Madame Irimpa",
-          "localized": "Madame Ginette",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Ganon",
-      "original": "Ganon",
-      "localized": "Gagnon",
-      "automatic": true
-    },
-    {
-      "english": "Ganondorf",
-      "original": "Ganondorf",
-      "localized": "Gagnondorf",
-      "automatic": true
-    },
-    {
-      "english": "Prince Ralis",
-      "original": "Lars",
-      "localized": "Léopold",
-      "automatic": true
-    },
-    {
-      "english": "Charlo",
-      "original": "Charlo",
-      "localized": "Honoré",
-      "automatic": true
-    },
-    {
-      "english": "Darbus",
-      "original": "Morock",
-      "localized": "Roch Hercules",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Morrock",
-          "localized": "Roch Hercules",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Gengle",
-      "original": "Isidore",
-      "localized": "Ti-Mine",
-      "automatic": true
-    },
-    {
-      "english": "Luda",
-      "original": "Louda",
-      "localized": "Délima",
-      "automatic": true
-    },
-    {
-      "english": "Queen Rutela",
-      "original": "Luterra",
-      "localized": "Victoria",
-      "automatic": true
-    },
-    {
-      "english": "Coro",
-      "original": "Kikolou",
-      "localized": "Séraphin",
-      "automatic": true
-    },
-    {
-      "english": "Chudley",
-      "original": "Chudley",
-      "localized": "Charles",
-      "automatic": true
-    },
-    {
-      "english": "Gor Liggs",
-      "original": "Gor Liggs",
-      "localized": "Roch Lépine",
-      "automatic": true
-    }
-  ],
-  "enemies": [
-    {
-      "english": "Ook",
-      "original": "Alpha",
-      "localized": "Face de pet",
-      "automatic": true,
-      "case_sensitive": true
-    },
-    {
-      "english": "King Bulblin",
-      "original": "Roi Bulblin",
-      "localized": "Chef des bums",
-      "automatic": true
-    },
-    {
-      "english": "Dangoro",
-      "original": "Dangoross",
-      "localized": "Roch Balboa",
-      "automatic": true
-    },
-    {
-      "english": "Deku Toad",
-      "original": "Crapaud Mojo",
-      "localized": "Gros Ouaouaron",
-      "automatic": true
-    },
-    {
-      "english": "Death Sword",
-      "original": "Faucheur",
-      "localized": "Épée du Yable",
-      "automatic": true,
-      "case_sensitive": true
-    },
-    {
-      "english": "Deku Baba",
-      "original": "Mojo Baba",
-      "localized": "Herbe à poux",
-      "automatic": true
-    },
-    {
-      "english": "Diababa",
-      "original": "Dionéa",
-      "localized": "Maudite Herbe à poux",
-      "automatic": true
-    },
-    {
-      "english": "Stallord",
-      "original": "Humbaba",
-      "localized": "Bonhomme Sept-Heures",
-      "automatic": true
-    },
-    {
-      "english": "Blizzeta",
-      "original": "Blizzarnia",
-      "localized": "Reine des neiges",
-      "automatic": true
-    },
-    {
-      "english": "Morpheel",
-      "original": "Octolacanthe",
-      "localized": "Monstre du lac St-Jean",
-      "automatic": true
-    },
-    {
-      "english": "Skull Kid",
-      "original": "Skull Kid",
-      "localized": "Ti-Coune",
-      "automatic": true
-    },
-    {
-      "english": "Armogohma",
-      "original": "Golgohma",
-      "localized": "Grosse Bebitte",
-      "automatic": true
-    },
-    {
-      "english": "Aeralfos",
-      "original": "Aéralfos",
-      "localized": "Couleuvre Volante",
-      "automatic": true
-    },
-    {
-      "english": "Phantom Zant",
-      "original": "Xanto spectral",
-      "localized": "Jean-Fantôme",
-      "automatic": true
-    },
-    {
-      "english": "Fyrus",
-      "original": "Magmaudit",
-      "localized": "Roch Brûlé",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Magdoflamoth",
-          "localized": "Roch Brûlé",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Argorok",
-      "original": "Pyrodactilus",
-      "localized": "Poulet BBQ",
-      "automatic": true
-    },
-    {
-      "english": "Darkhammer",
-      "original": "Marteleur",
-      "localized": "Gros Boulet",
-      "automatic": true,
-      "case_sensitive": true
-    },
-    {
-      "english": "Darknut",
-      "original": "Darknut",
-      "localized": "Boîte de conserve",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Darknuts",
-          "localized": "Boîtes de conserve",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Bokoblin",
-      "original": "Bokoblin",
-      "localized": "Ti-Bum",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Bokoblins",
-          "localized": "Ti-Bums",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Bulblin",
-      "original": "Bulblin",
-      "localized": "Bum",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Bulblins",
-          "localized": "Bums",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Bullbo",
-      "original": "Bullbo",
-      "localized": "Gros Cochon",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Bullbos",
-          "localized": "Gros Cochons",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Chu",
-      "original": "Blob",
-      "localized": "Sloche",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Blobs",
-          "localized": "Sloches",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Lizalfos",
-      "original": "Lézalfos",
-      "localized": "Couleuvre",
-      "automatic": true
-    },
-    {
-      "english": "Dynalfos",
-      "original": "Dinolfos",
-      "localized": "Grosse Couleuvre",
-      "automatic": true
-    },
-    {
-      "english": "Dodongo",
-      "original": "Dodongo",
-      "localized": "Pète-feu",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Dodongos",
-          "localized": "Pète-feu",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Freezard",
-      "original": "Mr. Freezard",
-      "localized": "Bonhomme Frette",
-      "automatic": true
-    },
-    {
-      "english": "Guay",
-      "original": "Kor-Bec",
-      "localized": "Corneille",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Kor-Becs",
-          "localized": "Corneilles",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Kargarok",
-      "original": "Kargoroc",
-      "localized": "Maudit Goéland",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Kargorocs",
-          "localized": "Maudits Goélands",
-          "proper": true
-        },
-        {
-          "original": "Kargaroc des Ombres",
-          "localized": "Maudit Goéland des Ombres",
-          "proper": true
-        },
-        {
-          "original": "Kargorocs des Ombres",
-          "localized": "Maudits Goélands des Ombres",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Keese",
-      "original": "Chauve-Souris",
-      "localized": "Chauve-souris",
-      "automatic": false
-    },
-    {
-      "english": "Poe",
-      "original": "Grand Spectre",
-      "localized": "Revenant",
-      "automatic": true,
-      "case_sensitive": true,
-      "terms": [
-        {
-          "original": "Grands Spectres",
-          "localized": "Revenants",
-          "proper": true,
-          "case_sensitive": true
-        },
-        {
-          "original": "Spectre",
-          "localized": "Revenant",
-          "proper": true,
-          "case_sensitive": true
-        },
-        {
-          "original": "Spectres",
-          "localized": "Revenants",
-          "proper": true,
-          "case_sensitive": true
-        }
-      ]
-    },
-    {
-      "english": "ReDead Knight",
-      "original": "Effroi",
-      "localized": "Croque-mort",
-      "automatic": true,
-      "case_sensitive": true,
-      "terms": [
-        {
-          "original": "Effrois",
-          "localized": "Croque-morts",
-          "proper": true,
-          "case_sensitive": true
-        }
-      ]
-    },
-    {
-      "english": "Skulltula",
-      "original": "Skulltula",
-      "localized": "Bebitte à huit pattes",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Skulltulas",
-          "localized": "Bebittes à huit pattes",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Stalfos",
-      "original": "Stalfos",
-      "localized": "Sac d'os",
-      "automatic": true
-    },
-    {
-      "english": "Stalkin",
-      "original": "Sakdoss",
-      "localized": "Ti-Sac-d'os",
-      "automatic": true
-    },
-    {
-      "english": "Tektite",
-      "original": "Tektite",
-      "localized": "Sauteux",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Tektites",
-          "localized": "Sauteux",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "White Wolfos",
-      "original": "Lobo Blanc",
-      "localized": "Loup-garou",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Lobos Blancs",
-          "localized": "Loups-garous",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Shadow Beast",
-      "original": "Agent du Crépuscule",
-      "localized": "Maudite Bebitte",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Agents du Crépuscule",
-          "localized": "Maudites Bebittes",
-          "proper": true
-        }
-      ]
-    },
-    {
-      "english": "Shadow Insect",
-      "original": "Insecte des Ombres",
-      "localized": "Maringouin",
-      "automatic": true,
-      "terms": [
-        {
-          "original": "Insectes des Ombres",
-          "localized": "Maringouins",
-          "proper": true
-        }
-      ]
-    }
-  ],
-  "items": [
-    {
-      "english": "Slingshot",
-      "original": "Lance-pierres",
-      "localized": "Tire-pois",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "Lance-pierre",
-          "localized": "Tire-pois"
-        }
-      ]
-    },
-    {
-      "english": "Lantern",
-      "original": "Lanterne",
-      "localized": "Fanale",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "huile à lanterne",
-          "localized": "huile à fanale"
-        },
-        {
-          "original": "huile pour lanterne",
-          "localized": "huile pour fanale"
-        },
-        {
-          "original": "lanternes",
-          "localized": "fanales"
-        }
-      ]
-    },
-    {
-      "english": "Fishing Rod",
-      "original": "Canne à pêche",
-      "localized": "Canne à pêche",
-      "automatic": false,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Iron Boots",
-      "original": "Bottes de fer",
-      "localized": "Bottes à cap",
-      "automatic": true,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Hero's Bow",
-      "original": "Arc du Héros",
-      "localized": "Arc à flèches",
-      "automatic": true,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Spinner",
-      "original": "Aérouage",
-      "localized": "Toupie",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "l'aérouage",
-          "localized": "la toupie"
-        },
-        {
-          "original": "l’aérouage",
-          "localized": "la toupie"
-        },
-        {
-          "original": "un aérouage",
-          "localized": "une toupie"
-        },
-        {
-          "original": "cet aérouage",
-          "localized": "cette toupie"
-        },
-        {
-          "original": "de l'aérouage",
-          "localized": "de la toupie"
-        },
-        {
-          "original": "de l’aérouage",
-          "localized": "de la toupie"
-        },
-        {
-          "original": "à l'aérouage",
-          "localized": "à la toupie"
-        },
-        {
-          "original": "à l’aérouage",
-          "localized": "à la toupie"
-        },
-        {
-          "original": "ton aérouage",
-          "localized": "ta toupie"
-        },
-        {
-          "original": "mon aérouage",
-          "localized": "ma toupie"
-        }
-      ]
-    },
-    {
-      "english": "Hawkeye",
-      "original": "Œil de faucon",
-      "localized": "Longue-vue",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "Oeil de faucon",
-          "localized": "Longue-vue"
-        },
-        {
-          "original": "Œil du faucon",
-          "localized": "Longue-vue"
-        },
-        {
-          "original": "Oeil du faucon",
-          "localized": "Longue-vue"
-        },
-        {
-          "original": "l'œil de faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "l’œil de faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "un œil de faucon",
-          "localized": "une longue-vue"
-        },
-        {
-          "original": "cet œil de faucon",
-          "localized": "cette longue-vue"
-        },
-        {
-          "original": "de l'œil de faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "de l’œil de faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "à l'œil de faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "à l’œil de faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "ton œil de faucon",
-          "localized": "ta longue-vue"
-        },
-        {
-          "original": "mon œil de faucon",
-          "localized": "ma longue-vue"
-        },
-        {
-          "original": "l'oeil de faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "l’oeil de faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "un oeil de faucon",
-          "localized": "une longue-vue"
-        },
-        {
-          "original": "cet oeil de faucon",
-          "localized": "cette longue-vue"
-        },
-        {
-          "original": "de l'oeil de faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "de l’oeil de faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "à l'oeil de faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "à l’oeil de faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "ton oeil de faucon",
-          "localized": "ta longue-vue"
-        },
-        {
-          "original": "mon oeil de faucon",
-          "localized": "ma longue-vue"
-        },
-        {
-          "original": "l'œil du faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "l’œil du faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "un œil du faucon",
-          "localized": "une longue-vue"
-        },
-        {
-          "original": "cet œil du faucon",
-          "localized": "cette longue-vue"
-        },
-        {
-          "original": "de l'œil du faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "de l’œil du faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "à l'œil du faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "à l’œil du faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "ton œil du faucon",
-          "localized": "ta longue-vue"
-        },
-        {
-          "original": "mon œil du faucon",
-          "localized": "ma longue-vue"
-        },
-        {
-          "original": "l'oeil du faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "l’oeil du faucon",
-          "localized": "la longue-vue"
-        },
-        {
-          "original": "un oeil du faucon",
-          "localized": "une longue-vue"
-        },
-        {
-          "original": "cet oeil du faucon",
-          "localized": "cette longue-vue"
-        },
-        {
-          "original": "de l'oeil du faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "de l’oeil du faucon",
-          "localized": "de la longue-vue"
-        },
-        {
-          "original": "à l'oeil du faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "à l’oeil du faucon",
-          "localized": "à la longue-vue"
-        },
-        {
-          "original": "ton oeil du faucon",
-          "localized": "ta longue-vue"
-        },
-        {
-          "original": "mon oeil du faucon",
-          "localized": "ma longue-vue"
-        }
-      ]
-    },
-    {
-      "english": "Horse Call",
-      "original": "Lien de l'Amitié",
-      "localized": "Sifflet à joual",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "Lien de l’Amitié",
-          "localized": "Sifflet à joual"
-        }
-      ]
-    },
-    {
-      "english": "Wooden Sword",
-      "original": "Épée de bois",
-      "localized": "Bout de bois",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "l'épée de bois",
-          "localized": "le bout de bois"
-        },
-        {
-          "original": "l’épée de bois",
-          "localized": "le bout de bois"
-        },
-        {
-          "original": "une épée de bois",
-          "localized": "un bout de bois"
-        },
-        {
-          "original": "cette épée de bois",
-          "localized": "ce bout de bois"
-        },
-        {
-          "original": "de l'épée de bois",
-          "localized": "du bout de bois"
-        },
-        {
-          "original": "de l’épée de bois",
-          "localized": "du bout de bois"
-        },
-        {
-          "original": "à l'épée de bois",
-          "localized": "au bout de bois"
-        },
-        {
-          "original": "à l’épée de bois",
-          "localized": "au bout de bois"
-        },
-        {
-          "original": "ton épée de bois",
-          "localized": "ton bout de bois"
-        },
-        {
-          "original": "mon épée de bois",
-          "localized": "mon bout de bois"
-        }
-      ]
-    },
-    {
-      "english": "Wooden Shield",
-      "original": "Bouclier de bois",
-      "localized": "Bouclier en bois",
-      "automatic": true,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Hero's Clothes",
-      "original": "Tenue du héros",
-      "localized": "Soute verte",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "Tenue du héros de légende",
-          "localized": "Soute verte"
-        },
-        {
-          "original": "vêtements du héros",
-          "localized": "soute verte"
-        }
-      ]
-    },
-    {
-      "english": "Magic Armor",
-      "original": "Armure magique",
-      "localized": "Armure de riche",
-      "automatic": true,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Rupee",
-      "original": "Rubis",
-      "localized": "Piastre",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "un rubis",
-          "localized": "une piastre"
-        },
-        {
-          "original": "le rubis",
-          "localized": "la piastre"
-        },
-        {
-          "original": "ce rubis",
-          "localized": "cette piastre"
-        },
-        {
-          "original": "du rubis",
-          "localized": "de la piastre"
-        },
-        {
-          "original": "rubis vert",
-          "localized": "piastre verte"
-        },
-        {
-          "original": "rubis bleu",
-          "localized": "piastre bleue"
-        },
-        {
-          "original": "rubis rouge",
-          "localized": "piastre rouge"
-        },
-        {
-          "original": "rubis jaune",
-          "localized": "piastre jaune"
-        },
-        {
-          "original": "rubis violet",
-          "localized": "piastre violette"
-        },
-        {
-          "original": "rubis orange",
-          "localized": "piastre orange"
-        },
-        {
-          "original": "rubis argenté",
-          "localized": "piastre argentée"
-        },
-        {
-          "original": "des rubis",
-          "localized": "des piastres"
-        },
-        {
-          "original": "les rubis",
-          "localized": "les piastres"
-        },
-        {
-          "original": "2 rubis",
-          "localized": "2 piastres"
-        },
-        {
-          "original": "3 rubis",
-          "localized": "3 piastres"
-        },
-        {
-          "original": "4 rubis",
-          "localized": "4 piastres"
-        },
-        {
-          "original": "5 rubis",
-          "localized": "5 piastres"
-        },
-        {
-          "original": "6 rubis",
-          "localized": "6 piastres"
-        },
-        {
-          "original": "7 rubis",
-          "localized": "7 piastres"
-        },
-        {
-          "original": "8 rubis",
-          "localized": "8 piastres"
-        },
-        {
-          "original": "9 rubis",
-          "localized": "9 piastres"
-        },
-        {
-          "original": "10 rubis",
-          "localized": "10 piastres"
-        },
-        {
-          "original": "10 rubis",
-          "localized": "10 piastres"
-        },
-        {
-          "original": "20 rubis",
-          "localized": "20 piastres"
-        },
-        {
-          "original": "30 rubis",
-          "localized": "30 piastres"
-        },
-        {
-          "original": "50 rubis",
-          "localized": "50 piastres"
-        },
-        {
-          "original": "100 rubis",
-          "localized": "100 piastres"
-        },
-        {
-          "original": "200 rubis",
-          "localized": "200 piastres"
-        },
-        {
-          "original": "300 rubis",
-          "localized": "300 piastres"
-        },
-        {
-          "original": "500 rubis",
-          "localized": "500 piastres"
-        },
-        {
-          "original": "600 rubis",
-          "localized": "600 piastres"
-        },
-        {
-          "original": "1000 rubis",
-          "localized": "1000 piastres"
-        },
-        {
-          "original": "1 rubis",
-          "localized": "1 piastre"
-        },
-        {
-          "original": "un rubis vert",
-          "localized": "une piastre verte"
-        }
-      ]
-    },
-    {
-      "english": "Red Potion",
-      "original": "Potion rouge",
-      "localized": "Sirop rouge",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "une potion rouge",
-          "localized": "un sirop rouge"
-        },
-        {
-          "original": "la potion rouge",
-          "localized": "le sirop rouge"
-        },
-        {
-          "original": "de la potion rouge",
-          "localized": "du sirop rouge"
-        },
-        {
-          "original": "cette potion rouge",
-          "localized": "ce sirop rouge"
-        },
-        {
-          "original": "potions rouges",
-          "localized": "sirops rouges"
-        }
-      ]
-    },
-    {
-      "english": "Blue Potion",
-      "original": "Potion bleue",
-      "localized": "Sirop bleu",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "une potion bleue",
-          "localized": "un sirop bleu"
-        },
-        {
-          "original": "la potion bleue",
-          "localized": "le sirop bleu"
-        },
-        {
-          "original": "de la potion bleue",
-          "localized": "du sirop bleu"
-        },
-        {
-          "original": "cette potion bleue",
-          "localized": "ce sirop bleu"
-        },
-        {
-          "original": "potions bleues",
-          "localized": "sirops bleus"
-        }
-      ]
-    },
-    {
-      "english": "Bee Larva",
-      "original": "Larve d'abeille",
-      "localized": "Ver blanc",
-      "automatic": false,
-      "proper": false,
-      "note": "Appellation française à confirmer dans les BMG avant activation.",
-      "terms": []
-    },
-    {
-      "english": "Worm",
-      "original": "Ver de terre",
-      "localized": "Ver de terre",
-      "automatic": false,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Lantern Oil",
-      "original": "Huile de lanterne",
-      "localized": "Huile à fanale",
-      "automatic": true,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Chu Jelly",
-      "original": "Gelée de Blob",
-      "localized": "Sloche",
-      "automatic": false,
-      "proper": false,
-      "note": "Appellation française à confirmer dans les BMG avant activation.",
-      "terms": []
-    },
-    {
-      "english": "Empty Bottle",
-      "original": "Bouteille vide",
-      "localized": "Bouteille vide",
-      "automatic": false,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Wallet",
-      "original": "Bourse",
-      "localized": "Porte-piasses",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "une bourse",
-          "localized": "un porte-piasses"
-        },
-        {
-          "original": "la bourse",
-          "localized": "le porte-piasses"
-        },
-        {
-          "original": "de la bourse",
-          "localized": "du porte-piasses"
-        }
-      ]
-    },
-    {
-      "english": "Quiver",
-      "original": "Carquois",
-      "localized": "Carquois",
-      "automatic": false,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Water Bomb",
-      "original": "Bombe aquatique",
-      "localized": "Torpille",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "bombes aquatiques",
-          "localized": "torpilles"
-        }
-      ]
-    },
-    {
-      "english": "Bombling",
-      "original": "Bombinsecte",
-      "localized": "Bebitte explosive",
-      "automatic": false,
-      "proper": false,
-      "note": "Appellation française à confirmer dans les BMG avant activation.",
-      "terms": []
-    },
-    {
-      "english": "Hot Spring Water",
-      "original": "Eau thermale",
-      "localized": "Eau de spa",
-      "automatic": true,
-      "proper": false,
-      "terms": []
-    },
-    {
-      "english": "Fused Shadow",
-      "original": "Cristal d'ombre",
-      "localized": "Masque du Yable",
-      "automatic": false,
-      "proper": false,
-      "note": "Appellation française à confirmer dans les BMG avant activation.",
-      "terms": []
-    },
-    {
-      "english": "Mirror of Twilight",
-      "original": "Miroir des Ombres",
-      "localized": "Miroir de l'Autre Bord",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "Miroir du Crépuscule",
-          "localized": "Miroir de l'Autre Bord"
-        }
-      ]
-    },
-    {
-      "english": "Shadow Crystal",
-      "original": "Cristal noir",
-      "localized": "Roche du Yable",
-      "automatic": false,
-      "proper": false,
-      "note": "Appellation française à confirmer dans les BMG avant activation.",
-      "terms": []
-    },
-    {
-      "english": "Tears of Light",
-      "original": "Perle de lumière",
-      "localized": "Goutte de lumière",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "perles de lumière",
-          "localized": "gouttes de lumière"
-        }
-      ]
-    },
-    {
-      "english": "Piece of Heart",
-      "original": "Fragment de cœur",
-      "localized": "Morceau de cœur",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "fragments de cœur",
-          "localized": "morceaux de cœur"
-        },
-        {
-          "original": "fragment de coeur",
-          "localized": "morceau de coeur"
-        },
-        {
-          "original": "fragments de coeur",
-          "localized": "morceaux de coeur"
-        }
-      ]
-    },
-    {
-      "english": "Heart Container",
-      "original": "Réceptacle de cœur",
-      "localized": "Gros cœur",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "réceptacles de cœur",
-          "localized": "gros cœurs"
-        },
-        {
-          "original": "réceptacle de coeur",
-          "localized": "gros coeur"
-        }
-      ]
-    },
-    {
-      "english": "Golden Bugs",
-      "original": "Insecte doré",
-      "localized": "Bebitte en or",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "insectes dorés",
-          "localized": "bebittes en or"
-        },
-        {
-          "original": "un insecte doré",
-          "localized": "une bebitte en or"
-        },
-        {
-          "original": "l'insecte doré",
-          "localized": "la bebitte en or"
-        },
-        {
-          "original": "l’insecte doré",
-          "localized": "la bebitte en or"
-        }
-      ]
-    },
-    {
-      "english": "Poe Soul",
-      "original": "Âme de spectre",
-      "localized": "Âme de revenant",
-      "automatic": true,
-      "proper": false,
-      "terms": [
-        {
-          "original": "âmes de spectre",
-          "localized": "âmes de revenant"
-        }
-      ]
-    },
-    {
-      "english": "Horse Grass",
-      "original": "Herbe à cheval",
-      "localized": "Herbe à joual",
-      "automatic": false,
-      "proper": false,
-      "note": "Appellation française à confirmer dans les BMG avant activation.",
-      "terms": []
-    },
-    {
-      "english": "Hawk Grass",
-      "original": "Herbe à faucon",
-      "localized": "Herbe à faucon",
-      "automatic": false,
-      "proper": false,
-      "note": "Appellation française à confirmer dans les BMG avant activation.",
-      "terms": []
-    }
-  ]
-}
+  },
+  {
+    "original": "Cocorico",
+    "localized": "Val-d'Or"
+  },
+  {
+    "original": "Montagne de la Mort",
+    "localized": "Mont Chaudron",
+    "terms": [
+      {
+        "original": "de la montagne de la Mort",
+        "localized": "du mont Chaudron"
+      },
+      {
+        "original": "à la montagne de la Mort",
+        "localized": "au mont Chaudron"
+      },
+      {
+        "original": "la montagne de la Mort",
+        "localized": "le mont Chaudron"
+      }
+    ]
+  },
+  {
+    "original": "Lac Hylia",
+    "localized": "Lac St-Jean"
+  },
+  {
+    "original": "Latouane",
+    "localized": "Lanaudière",
+    "terms": [
+      {
+        "original": "à Latouane",
+        "localized": "dans Lanaudière"
+      },
+      {
+        "original": "en Latouane",
+        "localized": "dans Lanaudière"
+      }
+    ]
+  },
+  {
+    "original": "Firone",
+    "localized": "Laurentides",
+    "terms": [
+      {
+        "original": "de Firone",
+        "localized": "des Laurentides"
+      },
+      {
+        "original": "en Firone",
+        "localized": "dans les Laurentides"
+      },
+      {
+        "original": "à Firone",
+        "localized": "dans les Laurentides"
+      },
+      {
+        "original": "dans Firone",
+        "localized": "dans les Laurentides"
+      },
+      {
+        "original": "vers Firone",
+        "localized": "vers les Laurentides"
+      }
+    ]
+  },
+  {
+    "original": "Ordinn",
+    "localized": "Abitibi",
+    "terms": [
+      {
+        "original": "d'Ordinn",
+        "localized": "de l'Abitibi"
+      },
+      {
+        "original": "d’Ordinn",
+        "localized": "de l'Abitibi"
+      },
+      {
+        "original": "de Ordinn",
+        "localized": "de l'Abitibi"
+      },
+      {
+        "original": "à Ordinn",
+        "localized": "en Abitibi"
+      },
+      {
+        "original": "dans Ordinn",
+        "localized": "en Abitibi"
+      }
+    ]
+  },
+  {
+    "original": "Lanelle",
+    "localized": "Saguenay",
+    "terms": [
+      {
+        "original": "de Lanelle",
+        "localized": "du Saguenay"
+      },
+      {
+        "original": "en Lanelle",
+        "localized": "au Saguenay"
+      },
+      {
+        "original": "à Lanelle",
+        "localized": "au Saguenay"
+      },
+      {
+        "original": "dans Lanelle",
+        "localized": "au Saguenay"
+      },
+      {
+        "original": "vers Lanelle",
+        "localized": "vers le Saguenay"
+      }
+    ]
+  },
+  {
+    "original": "Désert Gerudo",
+    "localized": "Dunes de Tadoussac",
+    "terms": [
+      {
+        "original": "le désert Gerudo",
+        "localized": "les dunes de Tadoussac"
+      },
+      {
+        "original": "du désert Gerudo",
+        "localized": "des dunes de Tadoussac"
+      },
+      {
+        "original": "au désert Gerudo",
+        "localized": "aux dunes de Tadoussac"
+      },
+      {
+        "original": "désert de Gerudo",
+        "localized": "dunes de Tadoussac"
+      },
+      {
+        "original": "le désert de Gerudo",
+        "localized": "les dunes de Tadoussac"
+      },
+      {
+        "original": "du désert de Gerudo",
+        "localized": "des dunes de Tadoussac"
+      },
+      {
+        "original": "au désert de Gerudo",
+        "localized": "aux dunes de Tadoussac"
+      }
+    ]
+  },
+  {
+    "original": "Gorge Gerudo",
+    "localized": "Fjord de Tadoussac",
+    "terms": [
+      {
+        "original": "la gorge Gerudo",
+        "localized": "le fjord de Tadoussac"
+      },
+      {
+        "original": "de la gorge Gerudo",
+        "localized": "du fjord de Tadoussac"
+      },
+      {
+        "original": "à la gorge Gerudo",
+        "localized": "au fjord de Tadoussac"
+      },
+      {
+        "original": "gorge de Gerudo",
+        "localized": "fjord de Tadoussac"
+      },
+      {
+        "original": "la gorge de Gerudo",
+        "localized": "le fjord de Tadoussac"
+      },
+      {
+        "original": "de la gorge de Gerudo",
+        "localized": "du fjord de Tadoussac"
+      },
+      {
+        "original": "à la gorge de Gerudo",
+        "localized": "au fjord de Tadoussac"
+      }
+    ]
+  },
+  {
+    "original": "Pics Blancs",
+    "localized": "Appalaches",
+    "terms": [
+      {
+        "original": "Sommet des Pics Blancs",
+        "localized": "Sommet des Appalaches"
+      },
+      {
+        "original": "Ruines des Pics Blancs",
+        "localized": "Chalet des Appalaches"
+      },
+      {
+        "original": "Montagnes des Pics Blancs",
+        "localized": "Montagnes appalachiennes"
+      },
+      {
+        "original": "les ruines des Pics Blancs",
+        "localized": "le Chalet des Appalaches"
+      },
+      {
+        "original": "des ruines des Pics Blancs",
+        "localized": "du Chalet des Appalaches"
+      },
+      {
+        "original": "aux ruines des Pics Blancs",
+        "localized": "au Chalet des Appalaches"
+      },
+      {
+        "original": "dans les ruines des Pics Blancs",
+        "localized": "dans le Chalet des Appalaches"
+      }
+    ]
+  },
+  {
+    "original": "Village oublié",
+    "localized": "Val-Jalbert",
+    "terms": [
+      {
+        "original": "du village oublié",
+        "localized": "de Val-Jalbert"
+      },
+      {
+        "original": "au village oublié",
+        "localized": "à Val-Jalbert"
+      },
+      {
+        "original": "dans le village oublié",
+        "localized": "à Val-Jalbert"
+      },
+      {
+        "original": "vers le village oublié",
+        "localized": "vers Val-Jalbert"
+      },
+      {
+        "original": "le village oublié",
+        "localized": "Val-Jalbert",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "original": "Célestia",
+    "localized": "Sept-Îles",
+    "terms": [
+      {
+        "original": "en Célestia",
+        "localized": "à Sept-Îles"
+      }
+    ]
+  },
+  {
+    "original": "Royaume du Crépuscule",
+    "localized": "L'Autre Bord",
+    "terms": [
+      {
+        "original": "le royaume du Crépuscule",
+        "localized": "L'Autre Bord",
+        "proper": true
+      },
+      {
+        "original": "du royaume du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "au royaume du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "dans le royaume du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "vers le royaume du Crépuscule",
+        "localized": "vers l'Autre Bord"
+      },
+      {
+        "original": "le monde du Crépuscule",
+        "localized": "L'Autre Bord",
+        "proper": true
+      },
+      {
+        "original": "du monde du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "au monde du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "dans le monde du Crépuscule",
+        "localized": "de l'Autre Bord"
+      },
+      {
+        "original": "vers le monde du Crépuscule",
+        "localized": "vers l'Autre Bord"
+      },
+      {
+        "original": "Monde du Crépuscule",
+        "localized": "L'Autre Bord",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Cave of Ordeals",
+    "original": "Caverne de l'Ordalie",
+    "localized": "Trou du Yable",
+    "terms": [
+      {
+        "original": "Caverne de l’Ordalie",
+        "localized": "Trou du Yable",
+        "proper": true
+      },
+      {
+        "original": "la caverne de l'Ordalie",
+        "localized": "le Trou du Yable"
+      },
+      {
+        "original": "de la caverne de l'Ordalie",
+        "localized": "du Trou du Yable"
+      },
+      {
+        "original": "à la caverne de l'Ordalie",
+        "localized": "au Trou du Yable"
+      },
+      {
+        "original": "dans la caverne de l'Ordalie",
+        "localized": "dans le Trou du Yable"
+      },
+      {
+        "original": "la caverne de l’Ordalie",
+        "localized": "le Trou du Yable"
+      },
+      {
+        "original": "de la caverne de l’Ordalie",
+        "localized": "du Trou du Yable"
+      },
+      {
+        "original": "à la caverne de l’Ordalie",
+        "localized": "au Trou du Yable"
+      },
+      {
+        "original": "dans la caverne de l’Ordalie",
+        "localized": "dans le Trou du Yable"
+      }
+    ]
+  },
+  {
+    "english": "Sacred Grove",
+    "original": "Sanctuaire de la Forêt",
+    "localized": "Forêt enchantée",
+    "terms": [
+      {
+        "original": "le sanctuaire de la forêt",
+        "localized": "la Forêt enchantée"
+      },
+      {
+        "original": "du sanctuaire de la forêt",
+        "localized": "de la Forêt enchantée"
+      },
+      {
+        "original": "au sanctuaire de la forêt",
+        "localized": "à la Forêt enchantée"
+      },
+      {
+        "original": "dans le sanctuaire de la forêt",
+        "localized": "dans la Forêt enchantée"
+      }
+    ]
+  },
+  {
+    "english": "Fishing Hole",
+    "original": "Paradis du Pêcheur",
+    "localized": "Pourvoirie du Lac Perdu",
+    "terms": [
+      {
+        "original": "le paradis du pêcheur",
+        "localized": "la Pourvoirie du Lac Perdu"
+      },
+      {
+        "original": "du paradis du pêcheur",
+        "localized": "de la Pourvoirie du Lac Perdu"
+      },
+      {
+        "original": "au paradis du pêcheur",
+        "localized": "à la Pourvoirie du Lac Perdu"
+      },
+      {
+        "original": "dans le paradis du pêcheur",
+        "localized": "dans la Pourvoirie du Lac Perdu"
+      }
+    ]
+  },
+  {
+    "english": "Forest Temple",
+    "original": "Temple Sylvestre",
+    "localized": "Cabane dans les arbres",
+    "terms": [
+      {
+        "original": "le temple sylvestre",
+        "localized": "la Cabane dans les arbres"
+      },
+      {
+        "original": "du temple sylvestre",
+        "localized": "de la Cabane dans les arbres"
+      },
+      {
+        "original": "au temple sylvestre",
+        "localized": "à la Cabane dans les arbres"
+      },
+      {
+        "original": "dans le temple sylvestre",
+        "localized": "dans la Cabane dans les arbres"
+      }
+    ]
+  },
+  {
+    "english": "Goron Mines",
+    "original": "Mine Goron",
+    "localized": "Mine Noranda",
+    "terms": [
+      {
+        "original": "Mines Goron",
+        "localized": "Mine Noranda"
+      },
+      {
+        "original": "Mines des Gorons",
+        "localized": "Mine Noranda"
+      },
+      {
+        "original": "Mine des Gorons",
+        "localized": "Mine Noranda"
+      },
+      {
+        "original": "les mines Goron",
+        "localized": "la Mine Noranda"
+      },
+      {
+        "original": "des mines Goron",
+        "localized": "de la Mine Noranda"
+      },
+      {
+        "original": "aux mines Goron",
+        "localized": "à la Mine Noranda"
+      },
+      {
+        "original": "dans les mines Goron",
+        "localized": "dans la Mine Noranda"
+      }
+    ]
+  },
+  {
+    "english": "Palace of Twilight",
+    "original": "Palais du Crépuscule",
+    "localized": "Palais de l'Autre Bord"
+  },
+  {
+    "english": "Arbiter's Grounds",
+    "original": "Tour du Jugement",
+    "localized": "Prison de Bordeaux",
+    "terms": [
+      {
+        "original": "la tour du Jugement",
+        "localized": "la Prison de Bordeaux"
+      },
+      {
+        "original": "de la tour du Jugement",
+        "localized": "de la Prison de Bordeaux"
+      },
+      {
+        "original": "à la tour du Jugement",
+        "localized": "à la Prison de Bordeaux"
+      },
+      {
+        "original": "dans la tour du Jugement",
+        "localized": "dans la Prison de Bordeaux"
+      }
+    ]
+  },
+  {
+    "english": "Temple of Time",
+    "original": "Temple du Temps",
+    "localized": "Notre-Dame-d'Antan",
+    "terms": [
+      {
+        "original": "le temple du Temps",
+        "localized": "Notre-Dame-d'Antan",
+        "proper": true
+      },
+      {
+        "original": "du temple du Temps",
+        "localized": "de Notre-Dame-d'Antan"
+      },
+      {
+        "original": "au temple du Temps",
+        "localized": "à Notre-Dame-d'Antan"
+      },
+      {
+        "original": "dans le temple du Temps",
+        "localized": "dans Notre-Dame-d'Antan"
+      },
+      {
+        "original": "vers le temple du Temps",
+        "localized": "vers Notre-Dame-d'Antan"
+      }
+    ]
+  },
+  {
+    "english": "Lakebed Temple",
+    "original": "Temple Abyssal",
+    "localized": "Fond du lac",
+    "terms": [
+      {
+        "original": "le temple abyssal",
+        "localized": "le fond du lac"
+      },
+      {
+        "original": "du temple abyssal",
+        "localized": "du fond du lac"
+      },
+      {
+        "original": "au temple abyssal",
+        "localized": "au fond du lac"
+      },
+      {
+        "original": "dans le temple abyssal",
+        "localized": "au fond du lac"
+      },
+      {
+        "original": "vers le temple abyssal",
+        "localized": "vers le fond du lac"
+      }
+    ]
+  }
+]

@@ -64,7 +64,15 @@ pas les BMG reconstruits ni les exports intégraux.
 
 ## Glossaire
 
-Le fichier `glossary/places.json` contient les conventions géographiques, les peuples et les personnages.
+Le glossaire est réparti en cinq fichiers JSON, chacun contenant une liste d’entrées :
+
+- `glossary/places.json` : lieux et gentilés.
+- `glossary/peoples.json` : peuples et espèces.
+- `glossary/characters.json` : personnages.
+- `glossary/enemies.json` : monstres et ennemis.
+- `glossary/items.json` : objets et équipements.
+
+Les outils chargent automatiquement toutes ces catégories.
 Les personnages sont répertoriés par nom anglais, nom français et nom localisé. Les entrées
 `automatic: false` nécessitent une adaptation manuelle en contexte (sauf leurs expressions
 explicites dans `terms`), afin de ne pas remplacer des mots ordinaires comme « loyal »,

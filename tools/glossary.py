@@ -6,7 +6,20 @@ from pathlib import Path
 from bmg import read_bmg
 
 ROOT = Path(__file__).resolve().parents[1]
-GLOSSARY = ROOT / "glossary" / "places.json"
+GLOSSARY_DIR = ROOT / "glossary"
+GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items")
+
+
+def load_glossary(directory=GLOSSARY_DIR):
+    """Charger les catégories dans leur ordre historique."""
+    document = {}
+    for section in GLOSSARY_SECTIONS:
+        path = directory / f"{section}.json"
+        entries = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(entries, list):
+            raise ValueError(f"Une liste JSON est attendue dans {path}")
+        document[section] = entries
+    return document
 
 def compile_rules(document):
     rules = {}
@@ -104,7 +117,7 @@ def substitute(text, compiled, matched=None):
 
 def generate(entries, source, *, document=None, include_matches=False):
     if document is None:
-        document = json.loads(GLOSSARY.read_text(encoding="utf-8"))
+        document = load_glossary()
     compiled = compile_rules(document)
     for entry in entries:
         name = Path(entry["entry"]).name

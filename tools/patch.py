@@ -240,8 +240,8 @@ def main():
         elif args.command == "preview-glossary":
             preview_glossary(args.limit, args.output, args.readable, args.revised_only, args.preserve_lines)
         elif args.command == "preview-terms":
-            from glossary import GLOSSARY
-            document = json.loads(GLOSSARY.read_text(encoding="utf-8"))
+            from glossary import load_glossary
+            document = load_glossary()
             count = write_term_reports(args.output_dir, inventory(), source, document, args.by_rule, args.preserve_lines)
             print(f"{count} rapport(s) dans {args.output_dir}. Aucun BMG modifié.")
         else:

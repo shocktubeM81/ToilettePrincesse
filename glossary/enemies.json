@@ -1,0 +1,371 @@
+[
+  {
+    "english": "Ook",
+    "original": "Alpha",
+    "localized": "Face de pet",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "King Bulblin",
+    "original": "Roi Bulblin",
+    "localized": "Chef des bums",
+    "automatic": true
+  },
+  {
+    "english": "Dangoro",
+    "original": "Dangoross",
+    "localized": "Roch Balboa",
+    "automatic": true
+  },
+  {
+    "english": "Deku Toad",
+    "original": "Crapaud Mojo",
+    "localized": "Gros Ouaouaron",
+    "automatic": true
+  },
+  {
+    "english": "Death Sword",
+    "original": "Faucheur",
+    "localized": "Épée du Yable",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "Deku Baba",
+    "original": "Mojo Baba",
+    "localized": "Herbe à poux",
+    "automatic": true
+  },
+  {
+    "english": "Diababa",
+    "original": "Dionéa",
+    "localized": "Maudite Herbe à poux",
+    "automatic": true
+  },
+  {
+    "english": "Stallord",
+    "original": "Humbaba",
+    "localized": "Bonhomme Sept-Heures",
+    "automatic": true
+  },
+  {
+    "english": "Blizzeta",
+    "original": "Blizzarnia",
+    "localized": "Reine des neiges",
+    "automatic": true
+  },
+  {
+    "english": "Morpheel",
+    "original": "Octolacanthe",
+    "localized": "Monstre du lac St-Jean",
+    "automatic": true
+  },
+  {
+    "english": "Skull Kid",
+    "original": "Skull Kid",
+    "localized": "Ti-Coune",
+    "automatic": true
+  },
+  {
+    "english": "Armogohma",
+    "original": "Golgohma",
+    "localized": "Grosse Bebitte",
+    "automatic": true
+  },
+  {
+    "english": "Aeralfos",
+    "original": "Aéralfos",
+    "localized": "Couleuvre Volante",
+    "automatic": true
+  },
+  {
+    "english": "Phantom Zant",
+    "original": "Xanto spectral",
+    "localized": "Jean-Fantôme",
+    "automatic": true
+  },
+  {
+    "english": "Fyrus",
+    "original": "Magmaudit",
+    "localized": "Roch Brûlé",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Magdoflamoth",
+        "localized": "Roch Brûlé",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Argorok",
+    "original": "Pyrodactilus",
+    "localized": "Poulet BBQ",
+    "automatic": true
+  },
+  {
+    "english": "Darkhammer",
+    "original": "Marteleur",
+    "localized": "Gros Boulet",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "Darknut",
+    "original": "Darknut",
+    "localized": "Boîte de conserve",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Darknuts",
+        "localized": "Boîtes de conserve",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Bokoblin",
+    "original": "Bokoblin",
+    "localized": "Ti-Bum",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Bokoblins",
+        "localized": "Ti-Bums",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Bulblin",
+    "original": "Bulblin",
+    "localized": "Bum",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Bulblins",
+        "localized": "Bums",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Bullbo",
+    "original": "Bullbo",
+    "localized": "Gros Cochon",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Bullbos",
+        "localized": "Gros Cochons",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Chu",
+    "original": "Blob",
+    "localized": "Sloche",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Blobs",
+        "localized": "Sloches",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Lizalfos",
+    "original": "Lézalfos",
+    "localized": "Couleuvre",
+    "automatic": true
+  },
+  {
+    "english": "Dynalfos",
+    "original": "Dinolfos",
+    "localized": "Grosse Couleuvre",
+    "automatic": true
+  },
+  {
+    "english": "Dodongo",
+    "original": "Dodongo",
+    "localized": "Pète-feu",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Dodongos",
+        "localized": "Pète-feu",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Freezard",
+    "original": "Mr. Freezard",
+    "localized": "Bonhomme Frette",
+    "automatic": true
+  },
+  {
+    "english": "Guay",
+    "original": "Kor-Bec",
+    "localized": "Corneille",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Kor-Becs",
+        "localized": "Corneilles",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Kargarok",
+    "original": "Kargoroc",
+    "localized": "Maudit Goéland",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Kargorocs",
+        "localized": "Maudits Goélands",
+        "proper": true
+      },
+      {
+        "original": "Kargaroc des Ombres",
+        "localized": "Maudit Goéland des Ombres",
+        "proper": true
+      },
+      {
+        "original": "Kargorocs des Ombres",
+        "localized": "Maudits Goélands des Ombres",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Keese",
+    "original": "Chauve-Souris",
+    "localized": "Chauve-souris",
+    "automatic": false
+  },
+  {
+    "english": "Poe",
+    "original": "Grand Spectre",
+    "localized": "Revenant",
+    "automatic": true,
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "Grands Spectres",
+        "localized": "Revenants",
+        "proper": true,
+        "case_sensitive": true
+      },
+      {
+        "original": "Spectre",
+        "localized": "Revenant",
+        "proper": true,
+        "case_sensitive": true
+      },
+      {
+        "original": "Spectres",
+        "localized": "Revenants",
+        "proper": true,
+        "case_sensitive": true
+      }
+    ]
+  },
+  {
+    "english": "ReDead Knight",
+    "original": "Effroi",
+    "localized": "Croque-mort",
+    "automatic": true,
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "Effrois",
+        "localized": "Croque-morts",
+        "proper": true,
+        "case_sensitive": true
+      }
+    ]
+  },
+  {
+    "english": "Skulltula",
+    "original": "Skulltula",
+    "localized": "Bebitte à huit pattes",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Skulltulas",
+        "localized": "Bebittes à huit pattes",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Stalfos",
+    "original": "Stalfos",
+    "localized": "Sac d'os",
+    "automatic": true
+  },
+  {
+    "english": "Stalkin",
+    "original": "Sakdoss",
+    "localized": "Ti-Sac-d'os",
+    "automatic": true
+  },
+  {
+    "english": "Tektite",
+    "original": "Tektite",
+    "localized": "Sauteux",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Tektites",
+        "localized": "Sauteux",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "White Wolfos",
+    "original": "Lobo Blanc",
+    "localized": "Loup-garou",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Lobos Blancs",
+        "localized": "Loups-garous",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Shadow Beast",
+    "original": "Agent du Crépuscule",
+    "localized": "Maudite Bebitte",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Agents du Crépuscule",
+        "localized": "Maudites Bebittes",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Shadow Insect",
+    "original": "Insecte des Ombres",
+    "localized": "Maringouin",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Insectes des Ombres",
+        "localized": "Maringouins",
+        "proper": true
+      }
+    ]
+  }
+]

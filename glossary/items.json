@@ -1,0 +1,827 @@
+[
+  {
+    "english": "Slingshot",
+    "original": "Lance-pierres",
+    "localized": "Tire-pois",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Lance-pierre",
+        "localized": "Tire-pois"
+      }
+    ]
+  },
+  {
+    "english": "Lantern",
+    "original": "Lanterne",
+    "localized": "Fanale",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "huile à lanterne",
+        "localized": "huile à fanale"
+      },
+      {
+        "original": "huile pour lanterne",
+        "localized": "huile pour fanale"
+      },
+      {
+        "original": "lanternes",
+        "localized": "fanales"
+      }
+    ]
+  },
+  {
+    "english": "Fishing Rod",
+    "original": "Canne à pêche",
+    "localized": "Canne à pêche",
+    "automatic": false,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Iron Boots",
+    "original": "Bottes de fer",
+    "localized": "Bottes à cap",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Hero's Bow",
+    "original": "Arc du Héros",
+    "localized": "Arc à flèches",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Spinner",
+    "original": "Aérouage",
+    "localized": "Toupie",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "l'aérouage",
+        "localized": "la toupie"
+      },
+      {
+        "original": "l’aérouage",
+        "localized": "la toupie"
+      },
+      {
+        "original": "un aérouage",
+        "localized": "une toupie"
+      },
+      {
+        "original": "cet aérouage",
+        "localized": "cette toupie"
+      },
+      {
+        "original": "de l'aérouage",
+        "localized": "de la toupie"
+      },
+      {
+        "original": "de l’aérouage",
+        "localized": "de la toupie"
+      },
+      {
+        "original": "à l'aérouage",
+        "localized": "à la toupie"
+      },
+      {
+        "original": "à l’aérouage",
+        "localized": "à la toupie"
+      },
+      {
+        "original": "ton aérouage",
+        "localized": "ta toupie"
+      },
+      {
+        "original": "mon aérouage",
+        "localized": "ma toupie"
+      }
+    ]
+  },
+  {
+    "english": "Hawkeye",
+    "original": "Œil de faucon",
+    "localized": "Longue-vue",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Oeil de faucon",
+        "localized": "Longue-vue"
+      },
+      {
+        "original": "Œil du faucon",
+        "localized": "Longue-vue"
+      },
+      {
+        "original": "Oeil du faucon",
+        "localized": "Longue-vue"
+      },
+      {
+        "original": "l'œil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’œil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un œil de faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet œil de faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'œil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’œil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'œil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’œil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton œil de faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon œil de faucon",
+        "localized": "ma longue-vue"
+      },
+      {
+        "original": "l'oeil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’oeil de faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un oeil de faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet oeil de faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'oeil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’oeil de faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'oeil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’oeil de faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton oeil de faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon oeil de faucon",
+        "localized": "ma longue-vue"
+      },
+      {
+        "original": "l'œil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’œil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un œil du faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet œil du faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'œil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’œil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'œil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’œil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton œil du faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon œil du faucon",
+        "localized": "ma longue-vue"
+      },
+      {
+        "original": "l'oeil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "l’oeil du faucon",
+        "localized": "la longue-vue"
+      },
+      {
+        "original": "un oeil du faucon",
+        "localized": "une longue-vue"
+      },
+      {
+        "original": "cet oeil du faucon",
+        "localized": "cette longue-vue"
+      },
+      {
+        "original": "de l'oeil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "de l’oeil du faucon",
+        "localized": "de la longue-vue"
+      },
+      {
+        "original": "à l'oeil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "à l’oeil du faucon",
+        "localized": "à la longue-vue"
+      },
+      {
+        "original": "ton oeil du faucon",
+        "localized": "ta longue-vue"
+      },
+      {
+        "original": "mon oeil du faucon",
+        "localized": "ma longue-vue"
+      }
+    ]
+  },
+  {
+    "english": "Horse Call",
+    "original": "Lien de l'Amitié",
+    "localized": "Sifflet à joual",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Lien de l’Amitié",
+        "localized": "Sifflet à joual"
+      }
+    ]
+  },
+  {
+    "english": "Wooden Sword",
+    "original": "Épée de bois",
+    "localized": "Bout de bois",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "l'épée de bois",
+        "localized": "le bout de bois"
+      },
+      {
+        "original": "l’épée de bois",
+        "localized": "le bout de bois"
+      },
+      {
+        "original": "une épée de bois",
+        "localized": "un bout de bois"
+      },
+      {
+        "original": "cette épée de bois",
+        "localized": "ce bout de bois"
+      },
+      {
+        "original": "de l'épée de bois",
+        "localized": "du bout de bois"
+      },
+      {
+        "original": "de l’épée de bois",
+        "localized": "du bout de bois"
+      },
+      {
+        "original": "à l'épée de bois",
+        "localized": "au bout de bois"
+      },
+      {
+        "original": "à l’épée de bois",
+        "localized": "au bout de bois"
+      },
+      {
+        "original": "ton épée de bois",
+        "localized": "ton bout de bois"
+      },
+      {
+        "original": "mon épée de bois",
+        "localized": "mon bout de bois"
+      }
+    ]
+  },
+  {
+    "english": "Wooden Shield",
+    "original": "Bouclier de bois",
+    "localized": "Bouclier en bois",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Hero's Clothes",
+    "original": "Tenue du héros",
+    "localized": "Soute verte",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Tenue du héros de légende",
+        "localized": "Soute verte"
+      },
+      {
+        "original": "vêtements du héros",
+        "localized": "soute verte"
+      }
+    ]
+  },
+  {
+    "english": "Magic Armor",
+    "original": "Armure magique",
+    "localized": "Armure de riche",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Rupee",
+    "original": "Rubis",
+    "localized": "Piastre",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "un rubis",
+        "localized": "une piastre"
+      },
+      {
+        "original": "le rubis",
+        "localized": "la piastre"
+      },
+      {
+        "original": "ce rubis",
+        "localized": "cette piastre"
+      },
+      {
+        "original": "du rubis",
+        "localized": "de la piastre"
+      },
+      {
+        "original": "rubis vert",
+        "localized": "piastre verte"
+      },
+      {
+        "original": "rubis bleu",
+        "localized": "piastre bleue"
+      },
+      {
+        "original": "rubis rouge",
+        "localized": "piastre rouge"
+      },
+      {
+        "original": "rubis jaune",
+        "localized": "piastre jaune"
+      },
+      {
+        "original": "rubis violet",
+        "localized": "piastre violette"
+      },
+      {
+        "original": "rubis orange",
+        "localized": "piastre orange"
+      },
+      {
+        "original": "rubis argenté",
+        "localized": "piastre argentée"
+      },
+      {
+        "original": "des rubis",
+        "localized": "des piastres"
+      },
+      {
+        "original": "les rubis",
+        "localized": "les piastres"
+      },
+      {
+        "original": "2 rubis",
+        "localized": "2 piastres"
+      },
+      {
+        "original": "3 rubis",
+        "localized": "3 piastres"
+      },
+      {
+        "original": "4 rubis",
+        "localized": "4 piastres"
+      },
+      {
+        "original": "5 rubis",
+        "localized": "5 piastres"
+      },
+      {
+        "original": "6 rubis",
+        "localized": "6 piastres"
+      },
+      {
+        "original": "7 rubis",
+        "localized": "7 piastres"
+      },
+      {
+        "original": "8 rubis",
+        "localized": "8 piastres"
+      },
+      {
+        "original": "9 rubis",
+        "localized": "9 piastres"
+      },
+      {
+        "original": "10 rubis",
+        "localized": "10 piastres"
+      },
+      {
+        "original": "10 rubis",
+        "localized": "10 piastres"
+      },
+      {
+        "original": "20 rubis",
+        "localized": "20 piastres"
+      },
+      {
+        "original": "30 rubis",
+        "localized": "30 piastres"
+      },
+      {
+        "original": "50 rubis",
+        "localized": "50 piastres"
+      },
+      {
+        "original": "100 rubis",
+        "localized": "100 piastres"
+      },
+      {
+        "original": "200 rubis",
+        "localized": "200 piastres"
+      },
+      {
+        "original": "300 rubis",
+        "localized": "300 piastres"
+      },
+      {
+        "original": "500 rubis",
+        "localized": "500 piastres"
+      },
+      {
+        "original": "600 rubis",
+        "localized": "600 piastres"
+      },
+      {
+        "original": "1000 rubis",
+        "localized": "1000 piastres"
+      },
+      {
+        "original": "1 rubis",
+        "localized": "1 piastre"
+      },
+      {
+        "original": "un rubis vert",
+        "localized": "une piastre verte"
+      }
+    ]
+  },
+  {
+    "english": "Red Potion",
+    "original": "Potion rouge",
+    "localized": "Sirop rouge",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "une potion rouge",
+        "localized": "un sirop rouge"
+      },
+      {
+        "original": "la potion rouge",
+        "localized": "le sirop rouge"
+      },
+      {
+        "original": "de la potion rouge",
+        "localized": "du sirop rouge"
+      },
+      {
+        "original": "cette potion rouge",
+        "localized": "ce sirop rouge"
+      },
+      {
+        "original": "potions rouges",
+        "localized": "sirops rouges"
+      }
+    ]
+  },
+  {
+    "english": "Blue Potion",
+    "original": "Potion bleue",
+    "localized": "Sirop bleu",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "une potion bleue",
+        "localized": "un sirop bleu"
+      },
+      {
+        "original": "la potion bleue",
+        "localized": "le sirop bleu"
+      },
+      {
+        "original": "de la potion bleue",
+        "localized": "du sirop bleu"
+      },
+      {
+        "original": "cette potion bleue",
+        "localized": "ce sirop bleu"
+      },
+      {
+        "original": "potions bleues",
+        "localized": "sirops bleus"
+      }
+    ]
+  },
+  {
+    "english": "Bee Larva",
+    "original": "Larve d'abeille",
+    "localized": "Ver blanc",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Worm",
+    "original": "Ver de terre",
+    "localized": "Ver de terre",
+    "automatic": false,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Lantern Oil",
+    "original": "Huile de lanterne",
+    "localized": "Huile à fanale",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Chu Jelly",
+    "original": "Gelée de Blob",
+    "localized": "Sloche",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Empty Bottle",
+    "original": "Bouteille vide",
+    "localized": "Bouteille vide",
+    "automatic": false,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Wallet",
+    "original": "Bourse",
+    "localized": "Porte-piasses",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "une bourse",
+        "localized": "un porte-piasses"
+      },
+      {
+        "original": "la bourse",
+        "localized": "le porte-piasses"
+      },
+      {
+        "original": "de la bourse",
+        "localized": "du porte-piasses"
+      }
+    ]
+  },
+  {
+    "english": "Quiver",
+    "original": "Carquois",
+    "localized": "Carquois",
+    "automatic": false,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Water Bomb",
+    "original": "Bombe aquatique",
+    "localized": "Torpille",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "bombes aquatiques",
+        "localized": "torpilles"
+      }
+    ]
+  },
+  {
+    "english": "Bombling",
+    "original": "Bombinsecte",
+    "localized": "Bebitte explosive",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Hot Spring Water",
+    "original": "Eau thermale",
+    "localized": "Eau de spa",
+    "automatic": true,
+    "proper": false,
+    "terms": []
+  },
+  {
+    "english": "Fused Shadow",
+    "original": "Cristal d'ombre",
+    "localized": "Masque du Yable",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Mirror of Twilight",
+    "original": "Miroir des Ombres",
+    "localized": "Miroir de l'Autre Bord",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "Miroir du Crépuscule",
+        "localized": "Miroir de l'Autre Bord"
+      }
+    ]
+  },
+  {
+    "english": "Shadow Crystal",
+    "original": "Cristal noir",
+    "localized": "Roche du Yable",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Tears of Light",
+    "original": "Perle de lumière",
+    "localized": "Goutte de lumière",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "perles de lumière",
+        "localized": "gouttes de lumière"
+      }
+    ]
+  },
+  {
+    "english": "Piece of Heart",
+    "original": "Fragment de cœur",
+    "localized": "Morceau de cœur",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "fragments de cœur",
+        "localized": "morceaux de cœur"
+      },
+      {
+        "original": "fragment de coeur",
+        "localized": "morceau de coeur"
+      },
+      {
+        "original": "fragments de coeur",
+        "localized": "morceaux de coeur"
+      }
+    ]
+  },
+  {
+    "english": "Heart Container",
+    "original": "Réceptacle de cœur",
+    "localized": "Gros cœur",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "réceptacles de cœur",
+        "localized": "gros cœurs"
+      },
+      {
+        "original": "réceptacle de coeur",
+        "localized": "gros coeur"
+      }
+    ]
+  },
+  {
+    "english": "Golden Bugs",
+    "original": "Insecte doré",
+    "localized": "Bebitte en or",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "insectes dorés",
+        "localized": "bebittes en or"
+      },
+      {
+        "original": "un insecte doré",
+        "localized": "une bebitte en or"
+      },
+      {
+        "original": "l'insecte doré",
+        "localized": "la bebitte en or"
+      },
+      {
+        "original": "l’insecte doré",
+        "localized": "la bebitte en or"
+      }
+    ]
+  },
+  {
+    "english": "Poe Soul",
+    "original": "Âme de spectre",
+    "localized": "Âme de revenant",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "âmes de spectre",
+        "localized": "âmes de revenant"
+      }
+    ]
+  },
+  {
+    "english": "Horse Grass",
+    "original": "Herbe à cheval",
+    "localized": "Herbe à joual",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  },
+  {
+    "english": "Hawk Grass",
+    "original": "Herbe à faucon",
+    "localized": "Herbe à faucon",
+    "automatic": false,
+    "proper": false,
+    "note": "Appellation française à confirmer dans les BMG avant activation.",
+    "terms": []
+  }
+]
