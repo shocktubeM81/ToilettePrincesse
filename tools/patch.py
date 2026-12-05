@@ -193,7 +193,7 @@ def write_term_reports(directory, entries, source_fn, document, by_rule=False, p
     directory = Path(directory)
     if directory.exists() and (not directory.is_dir() or any(directory.iterdir())):
         raise ValueError(f"Dossier non vide : {directory}. Choisissez un autre dossier pour conserver vos notes.")
-    rules, _ = compile_rules(document)
+    rules, _ = compile_rules(document, include_interface=bool(document.get("interface")))
     owners = rule_groups(document)
     grouped = {}
     width_warnings = []
@@ -257,6 +257,60 @@ def write_term_reports(directory, entries, source_fn, document, by_rule=False, p
     return len(grouped)
 
 
+def preview_interface(output):
+    from glossary import (approved_interface_indices, compile_rules,
+                          interface_candidates, load_glossary, load_interface_scope)
+    document = load_glossary()
+    normal = compile_rules(document)
+    interface = compile_rules(document, include_interface=True)
+    scope = load_interface_scope()
+    rows = []
+    for entry in inventory():
+        name = Path(entry["entry"]).name
+        data = source(entry)
+        parsed = read_bmg(data)
+        if parsed["entry_size"] != 20:
+            continue
+        approved = approved_interface_indices(scope, name, data, parsed)
+        for message, revised in interface_candidates(parsed, normal, interface):
+            old = message["text"]
+            index = message["index"]
+            title = bool(re.search(r"appuyez", old, re.IGNORECASE) and
+                         re.search(r"start", old, re.IGNORECASE))
+            rows.append((not title, name, index, message["id"], old, revised, index in approved))
+    lines = ["INTERFACE — CANDIDATS À VÉRIFIER", "",
+             "Les candidats peuvent contenir des dialogues. Seuls les index approuvés seront modifiés.",
+             "Les messages contenant Appuyez et START sont présentés en premier.", ""]
+    for _, name, index, mid, old, new, approved in sorted(rows):
+        lines.extend([f"{name} | index={index} | id={mid} | " +
+                      ("APPROUVÉ" if approved else "À VÉRIFIER"),
+                      growth_note(old, new), "AVANT", readable_text(old, True),
+                      "", "APRÈS", readable_text(new, True), "", "-" * 72, ""])
+    Path(output).write_text("\n".join(lines) + "\n", encoding="utf-8-sig")
+    print(f"{len(rows)} candidat(s) : {output}. Aucun BMG modifié.")
+
+
+def approve_interface(name, indices):
+    from glossary import (INTERFACE_SCOPE, compile_rules, interface_candidates,
+                          load_glossary, load_interface_scope, approved_interface_indices)
+    entry = lookup(name)
+    data = source(entry)
+    parsed = read_bmg(data)
+    if parsed["entry_size"] != 20:
+        raise ValueError("BMG non modifiable")
+    document = load_glossary()
+    candidates = {message["index"] for message, _ in interface_candidates(
+        parsed, compile_rules(document), compile_rules(document, include_interface=True))}
+    if not set(indices) <= candidates:
+        raise ValueError("Index absent des candidats d'interface")
+    scope = load_interface_scope()
+    approved = approved_interface_indices(scope, name, data, parsed)
+    scope[name] = {"sha256": digest(data), "indices": sorted(approved | set(indices))}
+    INTERFACE_SCOPE.parent.mkdir(parents=True, exist_ok=True)
+    INTERFACE_SCOPE.write_text(json.dumps(scope, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"{name} : {len(scope[name]['indices'])} message(s) d'interface autorisé(s).")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -280,12 +334,21 @@ def main():
     terms_cmd.add_argument("--by-rule", action="store_true", help="Un rapport par règle exacte plutôt que par entrée")
     terms_cmd.add_argument("--preserve-lines", action="store_true")
     terms_cmd.add_argument("--contextual", action="store_true", help="Prévisualiser uniquement les entrées linguistiques contextuelles, sans les appliquer")
+    interface_cmd = sub.add_parser("preview-interface", help="Repérer les candidats au tutoiement")
+    interface_cmd.add_argument("--output", type=Path, default=Path("preview-interface.txt"))
+    approve_cmd = sub.add_parser("approve-interface", help="Autoriser les index d\'interface confirmés")
+    approve_cmd.add_argument("file")
+    approve_cmd.add_argument("indices", type=int, nargs="+")
     args = parser.parse_args()
     try:
         if args.command == "find":
             find(args.query, args.limit)
         elif args.command == "set":
             set_patch(args.file, args.index, args.text)
+        elif args.command == "preview-interface":
+            preview_interface(args.output)
+        elif args.command == "approve-interface":
+            approve_interface(args.file, args.indices)
         elif args.command == "preview-glossary":
             preview_glossary(args.limit, args.output, args.readable, args.revised_only, args.preserve_lines)
         elif args.command == "preview-terms":

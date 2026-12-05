@@ -1,0 +1,491 @@
+[
+  {
+    "original": "Écran de quête",
+    "localized": "Aventure",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "écrans de quête",
+        "localized": "aventures",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Inventaire",
+    "localized": "Équipement",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Paramètres",
+    "localized": "Réglages",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "paramètre",
+        "localized": "réglage",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Carte du monde",
+    "localized": "Carte du Kébec",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Carte du donjon",
+    "localized": "Plan du donjon",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Fichier",
+    "localized": "Partie",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "fichiers",
+        "localized": "parties",
+        "proper": false
+      },
+      {
+        "original": "un fichier",
+        "localized": "une partie",
+        "proper": false
+      },
+      {
+        "original": "le fichier",
+        "localized": "la partie",
+        "proper": false
+      },
+      {
+        "original": "ce fichier",
+        "localized": "cette partie",
+        "proper": false
+      },
+      {
+        "original": "du fichier",
+        "localized": "de la partie",
+        "proper": false
+      },
+      {
+        "original": "au fichier",
+        "localized": "à la partie",
+        "proper": false
+      },
+      {
+        "original": "mon fichier",
+        "localized": "ma partie",
+        "proper": false
+      },
+      {
+        "original": "ton fichier",
+        "localized": "ta partie",
+        "proper": false
+      },
+      {
+        "original": "son fichier",
+        "localized": "sa partie",
+        "proper": false
+      },
+      {
+        "original": "tous les fichiers",
+        "localized": "toutes les parties",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Temps de jeu",
+    "localized": "Temps joué",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Slot A",
+    "localized": "Fente A",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Slot B",
+    "localized": "Fente B",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Objets ramassés",
+    "localized": "Objets trouvés",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "objet ramassé",
+        "localized": "objet trouvé",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Carnet de pêche au coup",
+    "localized": "Journal de pêche",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Sélectionner",
+    "localized": "Choisir",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Valider",
+    "localized": "Confirmer",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Assigner",
+    "localized": "Attribuer",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Cibler",
+    "localized": "Viser",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Rétrécir",
+    "localized": "Réduire",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Appuyez",
+    "localized": "Pèse",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "Appuyez sur START",
+        "localized": "Pèse sur START",
+        "proper": false
+      },
+      {
+        "original": "Appuyez sur la touche START",
+        "localized": "Pèse sur START",
+        "proper": false
+      },
+      {
+        "original": "Appuyez sur le bouton START",
+        "localized": "Pèse sur START",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Maintenez enfoncé",
+    "localized": "Tiens",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "maintenez enfoncée",
+        "localized": "tiens",
+        "proper": false
+      },
+      {
+        "original": "maintenez enfoncés",
+        "localized": "tiens",
+        "proper": false
+      },
+      {
+        "original": "maintenez enfoncées",
+        "localized": "tiens",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Relâchez",
+    "localized": "Relâche",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Sélectionnez",
+    "localized": "Choisis",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Choisissez",
+    "localized": "Choisis",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Validez",
+    "localized": "Confirme",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Confirmez",
+    "localized": "Confirme",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Déplacez",
+    "localized": "Déplace",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Inclinez",
+    "localized": "Incline",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Utilisez",
+    "localized": "Utilise",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Équipez",
+    "localized": "Équipe",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Visez",
+    "localized": "Vise",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Attendez",
+    "localized": "Attends",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Tournez",
+    "localized": "Tourne",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Secouez",
+    "localized": "Secoue",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Suivez",
+    "localized": "Suis",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Essayez",
+    "localized": "Essaie",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Revenez",
+    "localized": "Reviens",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "N'oubliez pas",
+    "localized": "Oublie pas",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "N’oubliez pas",
+        "localized": "Oublie pas",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Veuillez patienter",
+    "localized": "Un instant",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Votre partie",
+    "localized": "Ta partie",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "vos parties",
+        "localized": "tes parties",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Votre équipement",
+    "localized": "Équipement",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Votre progression",
+    "localized": "Progression",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Voulez-vous sauvegarder ?",
+    "localized": "Tu veux-tu sauvegarder?",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "Voulez-vous sauvegarder?",
+        "localized": "Tu veux-tu sauvegarder?",
+        "proper": false
+      },
+      {
+        "original": "Voulez-vous sauvegarder votre partie ?",
+        "localized": "Tu veux-tu sauvegarder ta partie?",
+        "proper": false
+      },
+      {
+        "original": "Voulez-vous sauvegarder votre partie?",
+        "localized": "Tu veux-tu sauvegarder ta partie?",
+        "proper": false
+      },
+      {
+        "original": "Voulez-vous sauvegarder la partie ?",
+        "localized": "Tu veux-tu sauvegarder la partie?",
+        "proper": false
+      },
+      {
+        "original": "Voulez-vous sauvegarder la partie?",
+        "localized": "Tu veux-tu sauvegarder la partie?",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Êtes-vous sûr ?",
+    "localized": "T’es-tu sûr?",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "Êtes-vous sûr?",
+        "localized": "T’es-tu sûr?",
+        "proper": false
+      },
+      {
+        "original": "Êtes-vous sûre ?",
+        "localized": "T’es-tu sûre?",
+        "proper": false
+      },
+      {
+        "original": "Êtes-vous sûre?",
+        "localized": "T’es-tu sûre?",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Souhaitez-vous continuer ?",
+    "localized": "Tu veux-tu continuer?",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "Souhaitez-vous continuer?",
+        "localized": "Tu veux-tu continuer?",
+        "proper": false
+      }
+    ]
+  },
+  {
+    "original": "Vous avez obtenu",
+    "localized": "T’as obtenu",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Vous pouvez maintenant",
+    "localized": "Tu peux maintenant",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Vous ne pouvez pas",
+    "localized": "Tu peux pas",
+    "scope": "interface",
+    "proper": false,
+    "terms": []
+  },
+  {
+    "original": "Vous n'avez pas",
+    "localized": "T'as pas",
+    "scope": "interface",
+    "proper": false,
+    "terms": [
+      {
+        "original": "Vous n’avez pas",
+        "localized": "T'as pas",
+        "proper": false
+      }
+    ]
+  }
+]

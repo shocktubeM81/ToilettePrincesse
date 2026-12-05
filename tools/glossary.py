@@ -1,4 +1,5 @@
 """Remplacements terminologiques locaux, sans publier les dialogues sources."""
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -7,7 +8,8 @@ from bmg import read_bmg
 
 ROOT = Path(__file__).resolve().parents[1]
 GLOSSARY_DIR = ROOT / "glossary"
-GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions", "vocabulary", "syntax", "fish")
+GLOSSARY_SECTIONS = ("places", "peoples", "characters", "enemies", "items", "expressions", "vocabulary", "syntax", "fish", "interface")
+INTERFACE_SCOPE = ROOT / "translations" / "interface_messages.json"
 LINGUISTIC_SECTIONS = ("expressions", "vocabulary", "syntax")
 
 
@@ -48,7 +50,7 @@ def contextual_document(document):
     }
 
 
-def compile_rules(document, *, protect_context=True):
+def compile_rules(document, *, protect_context=True, include_interface=False):
     rules = {}
     case_sensitive = set()
     def add(old, new, proper=False):
@@ -78,6 +80,10 @@ def compile_rules(document, *, protect_context=True):
     # Les variantes contextuelles restent elles aussi manuelles.
     for old, new, proper in linguistic_forms(document, True):
         add(old, new, proper)
+    if include_interface:
+        for entry in document.get("interface", []):
+            for form in (entry, *entry.get("terms", [])):
+                add(form["original"], form["localized"], form.get("proper", False))
     if protect_context:
         # Une forme plus longue du mode opposé ne doit pas être absorbée par
         # une contraction plus courte qui commence au même endroit.
@@ -129,7 +135,8 @@ def rule_groups(document):
     for section, category in (("characters", "personnages"),
                               ("enemies", "monstres"), ("items", "objets"),
                               ("expressions", "expressions"), ("vocabulary", "vocabulaire"),
-                              ("syntax", "syntaxe"), ("fish", "peche")):
+                              ("syntax", "syntaxe"), ("fish", "peche"),
+                              ("interface", "interface")):
         for entry in document.get(section, []):
             register(category, entry, [entry["original"],
                 *(term["original"] for term in entry.get("terms", []))])
@@ -166,21 +173,74 @@ def substitute(text, compiled, matched=None):
     return "".join(chunk if i % 2 else expression.sub(replace, chunk)
                    for i, chunk in enumerate(chunks))
 
-def generate(entries, source, *, document=None, include_matches=False):
+def load_interface_scope(path=None):
+    path = INTERFACE_SCOPE if path is None else Path(path)
+    if not path.exists():
+        return {}
+    scope = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(scope, dict):
+        raise ValueError("Liste d'interface invalide")
+    for name, record in scope.items():
+        if (not isinstance(record, dict)
+                or not isinstance(record.get("sha256"), str)
+                or not re.fullmatch(r"[0-9a-f]{64}", record["sha256"])
+                or not isinstance(record.get("indices"), list)
+                or any(type(i) is not int or i < 0 for i in record["indices"])):
+            raise ValueError(f"Liste d'interface invalide : {name}")
+    return scope
+
+
+def approved_interface_indices(scope, name, data, parsed):
+    record = scope.get(name)
+    if record is None:
+        return set()
+    if record["sha256"] != hashlib.sha256(data).hexdigest():
+        raise ValueError(f"Version BMG différente pour l'interface : {name}")
+    indices = set(record["indices"])
+    valid = {message["index"] for message in parsed["messages"]}
+    if not indices <= valid:
+        raise ValueError(f"Index d'interface invalide : {name}")
+    return indices
+
+
+def interface_candidates(parsed, normal, interface):
+    """Comparer les deux modes sur le texte original, sans autoriser de message."""
+    for message in parsed["messages"]:
+        original = message["text"]
+        general = substitute(original, normal)
+        revised = substitute(original, interface)
+        if general != revised:
+            yield message, revised
+
+
+def generate(entries, source, *, document=None, include_matches=False, interface_scope=None):
     if document is None:
         document = load_glossary()
     compiled = compile_rules(document)
+    interface = None
+    scope = {}
+    if document.get("interface"):
+        interface = compile_rules(document, include_interface=True)
+        scope = load_interface_scope() if interface_scope is None else interface_scope
+    entries = list(entries)
+    names = [Path(entry["entry"]).name for entry in entries]
+    if any(names.count(name) != 1 for name in scope):
+        raise ValueError("BMG d'interface absent ou ambigu")
     for entry in entries:
         name = Path(entry["entry"]).name
         data = source(entry)
         parsed = read_bmg(data)
         if parsed["entry_size"] != 20:
+            if name in scope:
+                raise ValueError(f"BMG d\'interface non modifiable : {name}")
             continue
+        approved = approved_interface_indices(scope, name, data, parsed)
         changes = {}
         for message in parsed["messages"]:
             old = message["text"]
             matched = [] if include_matches else None
-            new = substitute(old, compiled, matched)
+            active = interface if message["index"] in approved else compiled
+            new = substitute(old, active, matched)
             if new != old:
                 changes[message["index"]] = (old, new, matched) if include_matches else (old, new)
         if changes:

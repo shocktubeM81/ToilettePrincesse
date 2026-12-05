@@ -64,7 +64,7 @@ pas les BMG reconstruits ni les exports intégraux.
 
 ## Glossaire
 
-Le glossaire est réparti en neuf fichiers JSON, chacun contenant une liste d’entrées :
+Le glossaire est réparti en dix fichiers JSON, chacun contenant une liste d’entrées :
 
 - `glossary/places.json` : lieux et gentilés.
 - `glossary/peoples.json` : peuples et espèces.
@@ -75,6 +75,7 @@ Le glossaire est réparti en neuf fichiers JSON, chacun contenant une liste d’
 - `glossary/vocabulary.json` : vocabulaire courant et variantes grammaticales.
 - `glossary/syntax.json` : contractions, négations, pronoms et interjections.
 - `glossary/fish.json` : poissons, appâts, matériel et termes de pêche.
+- `glossary/interface.json` : menus et tutoiement des instructions au joueur.
 
 Les outils chargent automatiquement toutes ces catégories.
 Les personnages sont répertoriés par nom anglais, nom français et nom localisé. Les entrées
@@ -123,6 +124,29 @@ Les conflits exacts entre traductions actives ou entre modes déclenchent une er
 Les repas, les changements de genre et les termes ambigus restent contextuels afin de
 préserver le sens et les accords. Les variantes couvrent les formes courantes, mais ne
 constituent pas un analyseur grammatical complet.
+
+### Menus et tutoiement
+
+Les règles d'interface ne sont jamais utilisées dans les messages non autorisés.
+Le fichier `translations/interface_messages.json` contient les noms des BMG,
+leur SHA-256 et les index INF1 confirmés. Il est initialement vide : les BMG originaux
+ne sont pas inclus dans le dépôt.
+
+```bash
+python tools/patch.py preview-interface
+# Après vérification du rapport preview-interface.txt :
+# python tools/patch.py approve-interface zel_00.bmg INDEX [AUTRE_INDEX ...]
+python tools/patch.py apply --glossary
+```
+
+Remplacer INDEX par les index réellement confirmés. Les candidats incluent parfois des
+dialogues : ne pas les approuver en bloc sans vérification. Le rapport place les
+messages contenant « Appuyez » et « START » en premier. Si START est encodé dans
+un contrôle, la règle « Appuyez » s'applique seule et conserve ce contrôle.
+Une empreinte différente ou un index invalide bloque l'application. Les autorisations
+ne contiennent pas les textes originaux ; les rapports locaux restent ignorés par Git.
+Les substitutions approuvées sont combinées avec le glossaire en une seule passe.
+Pour retirer une autorisation, retirer l'index correspondant du fichier JSON.
 
 ### Largeur des textes
 
