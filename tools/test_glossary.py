@@ -446,6 +446,43 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_additional_equipment(self):
+        cases = {
+            "Couffin": "Berceau",
+            "des couffins": "des berceaux",
+            "Graines de potiron": "Graines de citrouille",
+            "une graine de potiron": "une graine de citrouille",
+            "un flacon plein": "une bouteille pleine",
+            "ce flacon": "cette bouteille",
+            "les flacons": "les bouteilles",
+            "Bottes de plomb": "Bottes à cap",
+            "Bottes de fer": "Bottes à cap",
+            "une botte de plomb": "une botte à cap",
+            "Boomerang Tornade": "Boomerang",
+            "le boomerang tornade": "le boomerang",
+            "Bouclier hylien": "Bouclier du Kébec",
+            "des boucliers hyliens": "des boucliers du Kébec",
+            "Tenue Zora": "Soute Zora",
+            "tenue des Zoras": "soute Zora",
+            "Zoras": "Crapets",
+            "Armure Zora": "Armure de Crapet",
+            "Grappin": "Crochet",
+            "Double grappin": "Double crochet",
+            "des doubles grappins": "des doubles crochets",
+            "Boulet": "Boule",
+            "un Boulet": "une Boule",
+            "un boulet": "un boulet",
+            "Boulet et chaîne": "Boule et chaîne",
+            "Bâton Anima": "Bâton enchanté",
+            "des bâtons Anima": "des bâtons enchantés",
+            "Soupe de mémé": "Soupe de grand-mère",
+            "la soupe de mémé": "la soupe de grand-mère",
+            "Marteleur": "Gros Boulet",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
     def test_consumables_and_quest_items(self):
         cases = {
             "Rubis": "Piasse",

@@ -183,7 +183,20 @@
     "localized": "Bottes à cap",
     "automatic": true,
     "proper": false,
-    "terms": []
+    "terms": [
+      {
+        "original": "Bottes de plomb",
+        "localized": "Bottes à cap"
+      },
+      {
+        "original": "botte de plomb",
+        "localized": "botte à cap"
+      },
+      {
+        "original": "botte de fer",
+        "localized": "botte à cap"
+      }
+    ]
   },
   {
     "english": "Hero's Bow",
@@ -2035,5 +2048,1196 @@
     "proper": false,
     "note": "Appellation française à confirmer dans les BMG avant activation.",
     "terms": []
+  },
+  {
+    "english": "Cradle",
+    "original": "Couffin",
+    "localized": "Berceau",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "couffins",
+        "localized": "berceaux"
+      },
+      {
+        "original": "un couffin",
+        "localized": "un berceau"
+      },
+      {
+        "original": "le couffin",
+        "localized": "le berceau"
+      },
+      {
+        "original": "ce couffin",
+        "localized": "ce berceau"
+      },
+      {
+        "original": "mon couffin",
+        "localized": "mon berceau"
+      },
+      {
+        "original": "ton couffin",
+        "localized": "ton berceau"
+      },
+      {
+        "original": "son couffin",
+        "localized": "son berceau"
+      },
+      {
+        "original": "du couffin",
+        "localized": "du berceau"
+      },
+      {
+        "original": "au couffin",
+        "localized": "au berceau"
+      },
+      {
+        "original": "aucun couffin",
+        "localized": "aucun berceau"
+      },
+      {
+        "original": "tout couffin",
+        "localized": "tout berceau"
+      },
+      {
+        "original": "chaque couffin",
+        "localized": "chaque berceau"
+      },
+      {
+        "original": "les couffins",
+        "localized": "les berceaux"
+      },
+      {
+        "original": "des couffins",
+        "localized": "des berceaux"
+      },
+      {
+        "original": "ces couffins",
+        "localized": "ces berceaux"
+      },
+      {
+        "original": "mes couffins",
+        "localized": "mes berceaux"
+      },
+      {
+        "original": "tes couffins",
+        "localized": "tes berceaux"
+      },
+      {
+        "original": "ses couffins",
+        "localized": "ses berceaux"
+      },
+      {
+        "original": "aux couffins",
+        "localized": "aux berceaux"
+      },
+      {
+        "original": "deux couffins",
+        "localized": "deux berceaux"
+      },
+      {
+        "original": "plusieurs couffins",
+        "localized": "plusieurs berceaux"
+      },
+      {
+        "original": "tous les couffins",
+        "localized": "tous les berceaux"
+      }
+    ]
+  },
+  {
+    "english": "Pumpkin Seeds",
+    "original": "Graines de potiron",
+    "localized": "Graines de citrouille",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "graine de potiron",
+        "localized": "graine de citrouille"
+      },
+      {
+        "original": "graines de potirons",
+        "localized": "graines de citrouilles"
+      },
+      {
+        "original": "une graine de potiron",
+        "localized": "une graine de citrouille"
+      },
+      {
+        "original": "la graine de potiron",
+        "localized": "la graine de citrouille"
+      },
+      {
+        "original": "cette graine de potiron",
+        "localized": "cette graine de citrouille"
+      },
+      {
+        "original": "ma graine de potiron",
+        "localized": "ma graine de citrouille"
+      },
+      {
+        "original": "ta graine de potiron",
+        "localized": "ta graine de citrouille"
+      },
+      {
+        "original": "sa graine de potiron",
+        "localized": "sa graine de citrouille"
+      },
+      {
+        "original": "de la graine de potiron",
+        "localized": "de la graine de citrouille"
+      },
+      {
+        "original": "à la graine de potiron",
+        "localized": "à la graine de citrouille"
+      },
+      {
+        "original": "aucune graine de potiron",
+        "localized": "aucune graine de citrouille"
+      },
+      {
+        "original": "toute graine de potiron",
+        "localized": "toute graine de citrouille"
+      },
+      {
+        "original": "chaque graine de potiron",
+        "localized": "chaque graine de citrouille"
+      },
+      {
+        "original": "les graines de potiron",
+        "localized": "les graines de citrouille"
+      },
+      {
+        "original": "des graines de potiron",
+        "localized": "des graines de citrouille"
+      },
+      {
+        "original": "ces graines de potiron",
+        "localized": "ces graines de citrouille"
+      },
+      {
+        "original": "mes graines de potiron",
+        "localized": "mes graines de citrouille"
+      },
+      {
+        "original": "tes graines de potiron",
+        "localized": "tes graines de citrouille"
+      },
+      {
+        "original": "ses graines de potiron",
+        "localized": "ses graines de citrouille"
+      },
+      {
+        "original": "aux graines de potiron",
+        "localized": "aux graines de citrouille"
+      },
+      {
+        "original": "deux graines de potiron",
+        "localized": "deux graines de citrouille"
+      },
+      {
+        "original": "plusieurs graines de potiron",
+        "localized": "plusieurs graines de citrouille"
+      },
+      {
+        "original": "toutes les graines de potiron",
+        "localized": "toutes les graines de citrouille"
+      }
+    ]
+  },
+  {
+    "english": "Bottle",
+    "original": "Flacon",
+    "localized": "Bouteille",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "flacons",
+        "localized": "bouteilles"
+      },
+      {
+        "original": "flacon vide",
+        "localized": "bouteille vide"
+      },
+      {
+        "original": "flacons vides",
+        "localized": "bouteilles vides"
+      },
+      {
+        "original": "un flacon vide",
+        "localized": "une bouteille vide"
+      },
+      {
+        "original": "le flacon vide",
+        "localized": "la bouteille vide"
+      },
+      {
+        "original": "flacon plein",
+        "localized": "bouteille pleine"
+      },
+      {
+        "original": "flacons pleins",
+        "localized": "bouteilles pleines"
+      },
+      {
+        "original": "un flacon plein",
+        "localized": "une bouteille pleine"
+      },
+      {
+        "original": "le flacon plein",
+        "localized": "la bouteille pleine"
+      },
+      {
+        "original": "ce flacon plein",
+        "localized": "cette bouteille pleine"
+      },
+      {
+        "original": "mon flacon plein",
+        "localized": "ma bouteille pleine"
+      },
+      {
+        "original": "un petit flacon",
+        "localized": "une petite bouteille"
+      },
+      {
+        "original": "des petits flacons",
+        "localized": "des petites bouteilles"
+      },
+      {
+        "original": "un flacon",
+        "localized": "une bouteille"
+      },
+      {
+        "original": "le flacon",
+        "localized": "la bouteille"
+      },
+      {
+        "original": "ce flacon",
+        "localized": "cette bouteille"
+      },
+      {
+        "original": "mon flacon",
+        "localized": "ma bouteille"
+      },
+      {
+        "original": "ton flacon",
+        "localized": "ta bouteille"
+      },
+      {
+        "original": "son flacon",
+        "localized": "sa bouteille"
+      },
+      {
+        "original": "du flacon",
+        "localized": "de la bouteille"
+      },
+      {
+        "original": "au flacon",
+        "localized": "à la bouteille"
+      },
+      {
+        "original": "aucun flacon",
+        "localized": "aucune bouteille"
+      },
+      {
+        "original": "tout flacon",
+        "localized": "toute bouteille"
+      },
+      {
+        "original": "chaque flacon",
+        "localized": "chaque bouteille"
+      },
+      {
+        "original": "les flacons",
+        "localized": "les bouteilles"
+      },
+      {
+        "original": "des flacons",
+        "localized": "des bouteilles"
+      },
+      {
+        "original": "ces flacons",
+        "localized": "ces bouteilles"
+      },
+      {
+        "original": "mes flacons",
+        "localized": "mes bouteilles"
+      },
+      {
+        "original": "tes flacons",
+        "localized": "tes bouteilles"
+      },
+      {
+        "original": "ses flacons",
+        "localized": "ses bouteilles"
+      },
+      {
+        "original": "aux flacons",
+        "localized": "aux bouteilles"
+      },
+      {
+        "original": "deux flacons",
+        "localized": "deux bouteilles"
+      },
+      {
+        "original": "plusieurs flacons",
+        "localized": "plusieurs bouteilles"
+      },
+      {
+        "original": "tous les flacons",
+        "localized": "toutes les bouteilles"
+      }
+    ],
+    "note": "Les adjectifs non répertoriés nécessitent une révision."
+  },
+  {
+    "english": "Gale Boomerang",
+    "original": "Boomerang Tornade",
+    "localized": "Boomerang",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "boomerangs tornade",
+        "localized": "boomerangs"
+      },
+      {
+        "original": "boomerang de tornade",
+        "localized": "boomerang"
+      },
+      {
+        "original": "boomerangs tornades",
+        "localized": "boomerangs"
+      },
+      {
+        "original": "un boomerang tornade",
+        "localized": "un boomerang"
+      },
+      {
+        "original": "le boomerang tornade",
+        "localized": "le boomerang"
+      },
+      {
+        "original": "ce boomerang tornade",
+        "localized": "ce boomerang"
+      },
+      {
+        "original": "mon boomerang tornade",
+        "localized": "mon boomerang"
+      },
+      {
+        "original": "ton boomerang tornade",
+        "localized": "ton boomerang"
+      },
+      {
+        "original": "son boomerang tornade",
+        "localized": "son boomerang"
+      },
+      {
+        "original": "du boomerang tornade",
+        "localized": "du boomerang"
+      },
+      {
+        "original": "au boomerang tornade",
+        "localized": "au boomerang"
+      },
+      {
+        "original": "aucun boomerang tornade",
+        "localized": "aucun boomerang"
+      },
+      {
+        "original": "tout boomerang tornade",
+        "localized": "tout boomerang"
+      },
+      {
+        "original": "chaque boomerang tornade",
+        "localized": "chaque boomerang"
+      },
+      {
+        "original": "les boomerangs tornade",
+        "localized": "les boomerangs"
+      },
+      {
+        "original": "des boomerangs tornade",
+        "localized": "des boomerangs"
+      },
+      {
+        "original": "ces boomerangs tornade",
+        "localized": "ces boomerangs"
+      },
+      {
+        "original": "mes boomerangs tornade",
+        "localized": "mes boomerangs"
+      },
+      {
+        "original": "tes boomerangs tornade",
+        "localized": "tes boomerangs"
+      },
+      {
+        "original": "ses boomerangs tornade",
+        "localized": "ses boomerangs"
+      },
+      {
+        "original": "aux boomerangs tornade",
+        "localized": "aux boomerangs"
+      },
+      {
+        "original": "deux boomerangs tornade",
+        "localized": "deux boomerangs"
+      },
+      {
+        "original": "plusieurs boomerangs tornade",
+        "localized": "plusieurs boomerangs"
+      },
+      {
+        "original": "tous les boomerangs tornade",
+        "localized": "tous les boomerangs"
+      }
+    ]
+  },
+  {
+    "english": "Hylian Shield",
+    "original": "Bouclier hylien",
+    "localized": "Bouclier du Kébec",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "boucliers hyliens",
+        "localized": "boucliers du Kébec"
+      },
+      {
+        "original": "un bouclier hylien",
+        "localized": "un bouclier du Kébec"
+      },
+      {
+        "original": "le bouclier hylien",
+        "localized": "le bouclier du Kébec"
+      },
+      {
+        "original": "ce bouclier hylien",
+        "localized": "ce bouclier du Kébec"
+      },
+      {
+        "original": "mon bouclier hylien",
+        "localized": "mon bouclier du Kébec"
+      },
+      {
+        "original": "ton bouclier hylien",
+        "localized": "ton bouclier du Kébec"
+      },
+      {
+        "original": "son bouclier hylien",
+        "localized": "son bouclier du Kébec"
+      },
+      {
+        "original": "du bouclier hylien",
+        "localized": "du bouclier du Kébec"
+      },
+      {
+        "original": "au bouclier hylien",
+        "localized": "au bouclier du Kébec"
+      },
+      {
+        "original": "aucun bouclier hylien",
+        "localized": "aucun bouclier du Kébec"
+      },
+      {
+        "original": "tout bouclier hylien",
+        "localized": "tout bouclier du Kébec"
+      },
+      {
+        "original": "chaque bouclier hylien",
+        "localized": "chaque bouclier du Kébec"
+      },
+      {
+        "original": "les boucliers hyliens",
+        "localized": "les boucliers du Kébec"
+      },
+      {
+        "original": "des boucliers hyliens",
+        "localized": "des boucliers du Kébec"
+      },
+      {
+        "original": "ces boucliers hyliens",
+        "localized": "ces boucliers du Kébec"
+      },
+      {
+        "original": "mes boucliers hyliens",
+        "localized": "mes boucliers du Kébec"
+      },
+      {
+        "original": "tes boucliers hyliens",
+        "localized": "tes boucliers du Kébec"
+      },
+      {
+        "original": "ses boucliers hyliens",
+        "localized": "ses boucliers du Kébec"
+      },
+      {
+        "original": "aux boucliers hyliens",
+        "localized": "aux boucliers du Kébec"
+      },
+      {
+        "original": "deux boucliers hyliens",
+        "localized": "deux boucliers du Kébec"
+      },
+      {
+        "original": "plusieurs boucliers hyliens",
+        "localized": "plusieurs boucliers du Kébec"
+      },
+      {
+        "original": "tous les boucliers hyliens",
+        "localized": "tous les boucliers du Kébec"
+      }
+    ]
+  },
+  {
+    "english": "Zora Armor",
+    "original": "Tenue Zora",
+    "localized": "Soute Zora",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "tenues Zora",
+        "localized": "soutes Zora"
+      },
+      {
+        "original": "tenue des Zoras",
+        "localized": "soute Zora"
+      },
+      {
+        "original": "tenues des Zoras",
+        "localized": "soutes Zora"
+      },
+      {
+        "original": "une tenue Zora",
+        "localized": "une soute Zora"
+      },
+      {
+        "original": "la tenue Zora",
+        "localized": "la soute Zora"
+      },
+      {
+        "original": "cette tenue Zora",
+        "localized": "cette soute Zora"
+      },
+      {
+        "original": "ma tenue Zora",
+        "localized": "ma soute Zora"
+      },
+      {
+        "original": "ta tenue Zora",
+        "localized": "ta soute Zora"
+      },
+      {
+        "original": "sa tenue Zora",
+        "localized": "sa soute Zora"
+      },
+      {
+        "original": "de la tenue Zora",
+        "localized": "de la soute Zora"
+      },
+      {
+        "original": "à la tenue Zora",
+        "localized": "à la soute Zora"
+      },
+      {
+        "original": "aucune tenue Zora",
+        "localized": "aucune soute Zora"
+      },
+      {
+        "original": "toute tenue Zora",
+        "localized": "toute soute Zora"
+      },
+      {
+        "original": "chaque tenue Zora",
+        "localized": "chaque soute Zora"
+      },
+      {
+        "original": "les tenues Zora",
+        "localized": "les soutes Zora"
+      },
+      {
+        "original": "des tenues Zora",
+        "localized": "des soutes Zora"
+      },
+      {
+        "original": "ces tenues Zora",
+        "localized": "ces soutes Zora"
+      },
+      {
+        "original": "mes tenues Zora",
+        "localized": "mes soutes Zora"
+      },
+      {
+        "original": "tes tenues Zora",
+        "localized": "tes soutes Zora"
+      },
+      {
+        "original": "ses tenues Zora",
+        "localized": "ses soutes Zora"
+      },
+      {
+        "original": "aux tenues Zora",
+        "localized": "aux soutes Zora"
+      },
+      {
+        "original": "deux tenues Zora",
+        "localized": "deux soutes Zora"
+      },
+      {
+        "original": "plusieurs tenues Zora",
+        "localized": "plusieurs soutes Zora"
+      },
+      {
+        "original": "toutes les tenues Zora",
+        "localized": "toutes les soutes Zora"
+      }
+    ],
+    "note": "Le nom demandé conserve Zora pour cet objet ; les noms du peuple restent Crapet/Crapets."
+  },
+  {
+    "english": "Clawshot",
+    "original": "Grappin",
+    "localized": "Crochet",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "grappins",
+        "localized": "crochets"
+      },
+      {
+        "original": "un grappin",
+        "localized": "un crochet"
+      },
+      {
+        "original": "le grappin",
+        "localized": "le crochet"
+      },
+      {
+        "original": "ce grappin",
+        "localized": "ce crochet"
+      },
+      {
+        "original": "mon grappin",
+        "localized": "mon crochet"
+      },
+      {
+        "original": "ton grappin",
+        "localized": "ton crochet"
+      },
+      {
+        "original": "son grappin",
+        "localized": "son crochet"
+      },
+      {
+        "original": "du grappin",
+        "localized": "du crochet"
+      },
+      {
+        "original": "au grappin",
+        "localized": "au crochet"
+      },
+      {
+        "original": "aucun grappin",
+        "localized": "aucun crochet"
+      },
+      {
+        "original": "tout grappin",
+        "localized": "tout crochet"
+      },
+      {
+        "original": "chaque grappin",
+        "localized": "chaque crochet"
+      },
+      {
+        "original": "les grappins",
+        "localized": "les crochets"
+      },
+      {
+        "original": "des grappins",
+        "localized": "des crochets"
+      },
+      {
+        "original": "ces grappins",
+        "localized": "ces crochets"
+      },
+      {
+        "original": "mes grappins",
+        "localized": "mes crochets"
+      },
+      {
+        "original": "tes grappins",
+        "localized": "tes crochets"
+      },
+      {
+        "original": "ses grappins",
+        "localized": "ses crochets"
+      },
+      {
+        "original": "aux grappins",
+        "localized": "aux crochets"
+      },
+      {
+        "original": "deux grappins",
+        "localized": "deux crochets"
+      },
+      {
+        "original": "plusieurs grappins",
+        "localized": "plusieurs crochets"
+      },
+      {
+        "original": "tous les grappins",
+        "localized": "tous les crochets"
+      }
+    ]
+  },
+  {
+    "english": "Double Clawshots",
+    "original": "Double grappin",
+    "localized": "Double crochet",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "doubles grappins",
+        "localized": "doubles crochets"
+      },
+      {
+        "original": "un double grappin",
+        "localized": "un double crochet"
+      },
+      {
+        "original": "le double grappin",
+        "localized": "le double crochet"
+      },
+      {
+        "original": "ce double grappin",
+        "localized": "ce double crochet"
+      },
+      {
+        "original": "mon double grappin",
+        "localized": "mon double crochet"
+      },
+      {
+        "original": "ton double grappin",
+        "localized": "ton double crochet"
+      },
+      {
+        "original": "son double grappin",
+        "localized": "son double crochet"
+      },
+      {
+        "original": "du double grappin",
+        "localized": "du double crochet"
+      },
+      {
+        "original": "au double grappin",
+        "localized": "au double crochet"
+      },
+      {
+        "original": "aucun double grappin",
+        "localized": "aucun double crochet"
+      },
+      {
+        "original": "tout double grappin",
+        "localized": "tout double crochet"
+      },
+      {
+        "original": "chaque double grappin",
+        "localized": "chaque double crochet"
+      },
+      {
+        "original": "les doubles grappins",
+        "localized": "les doubles crochets"
+      },
+      {
+        "original": "des doubles grappins",
+        "localized": "des doubles crochets"
+      },
+      {
+        "original": "ces doubles grappins",
+        "localized": "ces doubles crochets"
+      },
+      {
+        "original": "mes doubles grappins",
+        "localized": "mes doubles crochets"
+      },
+      {
+        "original": "tes doubles grappins",
+        "localized": "tes doubles crochets"
+      },
+      {
+        "original": "ses doubles grappins",
+        "localized": "ses doubles crochets"
+      },
+      {
+        "original": "aux doubles grappins",
+        "localized": "aux doubles crochets"
+      },
+      {
+        "original": "deux doubles grappins",
+        "localized": "deux doubles crochets"
+      },
+      {
+        "original": "plusieurs doubles grappins",
+        "localized": "plusieurs doubles crochets"
+      },
+      {
+        "original": "tous les doubles grappins",
+        "localized": "tous les doubles crochets"
+      }
+    ]
+  },
+  {
+    "english": "Ball and Chain",
+    "original": "Boulet",
+    "localized": "Boule",
+    "automatic": true,
+    "proper": false,
+    "case_sensitive": true,
+    "terms": [
+      {
+        "original": "Boulets",
+        "localized": "Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulet et chaîne",
+        "localized": "Boule et chaîne",
+        "case_sensitive": true
+      },
+      {
+        "original": "un Boulet et chaîne",
+        "localized": "une Boule et chaîne",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulet et chaine",
+        "localized": "Boule et chaîne",
+        "case_sensitive": true
+      },
+      {
+        "original": "un Boulet lourd",
+        "localized": "une Boule lourde",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulet lourd",
+        "localized": "Boule lourde",
+        "case_sensitive": true
+      },
+      {
+        "original": "Boulets lourds",
+        "localized": "Boules lourdes",
+        "case_sensitive": true
+      },
+      {
+        "original": "un Boulet",
+        "localized": "une Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "le Boulet",
+        "localized": "la Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "ce Boulet",
+        "localized": "cette Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "mon Boulet",
+        "localized": "ma Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "ton Boulet",
+        "localized": "ta Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "son Boulet",
+        "localized": "sa Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "du Boulet",
+        "localized": "de la Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "au Boulet",
+        "localized": "à la Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "aucun Boulet",
+        "localized": "aucune Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "tout Boulet",
+        "localized": "toute Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "chaque Boulet",
+        "localized": "chaque Boule",
+        "case_sensitive": true
+      },
+      {
+        "original": "les Boulets",
+        "localized": "les Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "des Boulets",
+        "localized": "des Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "ces Boulets",
+        "localized": "ces Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "mes Boulets",
+        "localized": "mes Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "tes Boulets",
+        "localized": "tes Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "ses Boulets",
+        "localized": "ses Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "aux Boulets",
+        "localized": "aux Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "deux Boulets",
+        "localized": "deux Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "plusieurs Boulets",
+        "localized": "plusieurs Boules",
+        "case_sensitive": true
+      },
+      {
+        "original": "tous les Boulets",
+        "localized": "toutes les Boules",
+        "case_sensitive": true
+      }
+    ],
+    "note": "Casse sensible : protéger les usages ordinaires du nom commun « boulet » ; les formes avec majuscule et les capitales sont adaptées."
+  },
+  {
+    "english": "Dominion Rod",
+    "original": "Bâton Anima",
+    "localized": "Bâton enchanté",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "bâtons Anima",
+        "localized": "bâtons enchantés"
+      },
+      {
+        "original": "un bâton Anima",
+        "localized": "un bâton enchanté"
+      },
+      {
+        "original": "le bâton Anima",
+        "localized": "le bâton enchanté"
+      },
+      {
+        "original": "ce bâton Anima",
+        "localized": "ce bâton enchanté"
+      },
+      {
+        "original": "mon bâton Anima",
+        "localized": "mon bâton enchanté"
+      },
+      {
+        "original": "ton bâton Anima",
+        "localized": "ton bâton enchanté"
+      },
+      {
+        "original": "son bâton Anima",
+        "localized": "son bâton enchanté"
+      },
+      {
+        "original": "du bâton Anima",
+        "localized": "du bâton enchanté"
+      },
+      {
+        "original": "au bâton Anima",
+        "localized": "au bâton enchanté"
+      },
+      {
+        "original": "aucun bâton Anima",
+        "localized": "aucun bâton enchanté"
+      },
+      {
+        "original": "tout bâton Anima",
+        "localized": "tout bâton enchanté"
+      },
+      {
+        "original": "chaque bâton Anima",
+        "localized": "chaque bâton enchanté"
+      },
+      {
+        "original": "les bâtons Anima",
+        "localized": "les bâtons enchantés"
+      },
+      {
+        "original": "des bâtons Anima",
+        "localized": "des bâtons enchantés"
+      },
+      {
+        "original": "ces bâtons Anima",
+        "localized": "ces bâtons enchantés"
+      },
+      {
+        "original": "mes bâtons Anima",
+        "localized": "mes bâtons enchantés"
+      },
+      {
+        "original": "tes bâtons Anima",
+        "localized": "tes bâtons enchantés"
+      },
+      {
+        "original": "ses bâtons Anima",
+        "localized": "ses bâtons enchantés"
+      },
+      {
+        "original": "aux bâtons Anima",
+        "localized": "aux bâtons enchantés"
+      },
+      {
+        "original": "deux bâtons Anima",
+        "localized": "deux bâtons enchantés"
+      },
+      {
+        "original": "plusieurs bâtons Anima",
+        "localized": "plusieurs bâtons enchantés"
+      },
+      {
+        "original": "tous les bâtons Anima",
+        "localized": "tous les bâtons enchantés"
+      }
+    ]
+  },
+  {
+    "english": "Grandma's Soup",
+    "original": "Soupe de mémé",
+    "localized": "Soupe de grand-mère",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "soupes de mémé",
+        "localized": "soupes de grand-mère"
+      },
+      {
+        "original": "une soupe de mémé",
+        "localized": "une soupe de grand-mère"
+      },
+      {
+        "original": "la soupe de mémé",
+        "localized": "la soupe de grand-mère"
+      },
+      {
+        "original": "cette soupe de mémé",
+        "localized": "cette soupe de grand-mère"
+      },
+      {
+        "original": "ma soupe de mémé",
+        "localized": "ma soupe de grand-mère"
+      },
+      {
+        "original": "ta soupe de mémé",
+        "localized": "ta soupe de grand-mère"
+      },
+      {
+        "original": "sa soupe de mémé",
+        "localized": "sa soupe de grand-mère"
+      },
+      {
+        "original": "de la soupe de mémé",
+        "localized": "de la soupe de grand-mère"
+      },
+      {
+        "original": "à la soupe de mémé",
+        "localized": "à la soupe de grand-mère"
+      },
+      {
+        "original": "aucune soupe de mémé",
+        "localized": "aucune soupe de grand-mère"
+      },
+      {
+        "original": "toute soupe de mémé",
+        "localized": "toute soupe de grand-mère"
+      },
+      {
+        "original": "chaque soupe de mémé",
+        "localized": "chaque soupe de grand-mère"
+      },
+      {
+        "original": "les soupes de mémé",
+        "localized": "les soupes de grand-mère"
+      },
+      {
+        "original": "des soupes de mémé",
+        "localized": "des soupes de grand-mère"
+      },
+      {
+        "original": "ces soupes de mémé",
+        "localized": "ces soupes de grand-mère"
+      },
+      {
+        "original": "mes soupes de mémé",
+        "localized": "mes soupes de grand-mère"
+      },
+      {
+        "original": "tes soupes de mémé",
+        "localized": "tes soupes de grand-mère"
+      },
+      {
+        "original": "ses soupes de mémé",
+        "localized": "ses soupes de grand-mère"
+      },
+      {
+        "original": "aux soupes de mémé",
+        "localized": "aux soupes de grand-mère"
+      },
+      {
+        "original": "deux soupes de mémé",
+        "localized": "deux soupes de grand-mère"
+      },
+      {
+        "original": "plusieurs soupes de mémé",
+        "localized": "plusieurs soupes de grand-mère"
+      },
+      {
+        "original": "toutes les soupes de mémé",
+        "localized": "toutes les soupes de grand-mère"
+      }
+    ]
   }
 ]
