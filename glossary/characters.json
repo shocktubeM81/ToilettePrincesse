@@ -1,0 +1,392 @@
+[
+  {
+    "english": "Midna",
+    "original": "Midona",
+    "localized": "Mélina",
+    "automatic": true
+  },
+  {
+    "english": "Zant",
+    "original": "Xanto",
+    "localized": "Jean",
+    "automatic": true
+  },
+  {
+    "english": "Rusl",
+    "original": "Moï",
+    "localized": "Roussel",
+    "automatic": true
+  },
+  {
+    "english": "Ilia",
+    "original": "Iria",
+    "localized": "Éliane",
+    "automatic": true
+  },
+  {
+    "english": "Malo",
+    "original": "Balder",
+    "localized": "Mâlo",
+    "automatic": true
+  },
+  {
+    "english": "Talo",
+    "original": "Fénir",
+    "localized": "Théo",
+    "automatic": true
+  },
+  {
+    "english": "Mayor Bo",
+    "original": "Bohdan",
+    "localized": "Bob",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Maire Bohdan",
+        "localized": "Bob le maire",
+        "proper": true
+      },
+      {
+        "original": "le maire Bohdan",
+        "localized": "Bob le maire",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Uli",
+    "original": "Ute",
+    "localized": "Julie",
+    "automatic": true
+  },
+  {
+    "english": "Fado",
+    "original": "Fahd",
+    "localized": "Fred",
+    "automatic": true
+  },
+  {
+    "english": "Sera",
+    "original": "Négocia",
+    "localized": "Sarah",
+    "automatic": true
+  },
+  {
+    "english": "Jaggle",
+    "original": "Jaga",
+    "localized": "Jacques",
+    "automatic": true
+  },
+  {
+    "english": "Pergie",
+    "original": "Pia",
+    "localized": "Pierrette",
+    "automatic": true
+  },
+  {
+    "english": "Hanch",
+    "original": "Hanch",
+    "localized": "Henri",
+    "automatic": true
+  },
+  {
+    "english": "Renado",
+    "original": "Reynald",
+    "localized": "René",
+    "automatic": true
+  },
+  {
+    "english": "Barnes",
+    "original": "Crahmé",
+    "localized": "Barnabé",
+    "automatic": true
+  },
+  {
+    "english": "Hena",
+    "original": "Hena",
+    "localized": "Hélène",
+    "automatic": true
+  },
+  {
+    "english": "Iza",
+    "original": "Lise",
+    "localized": "Isabelle",
+    "automatic": false
+  },
+  {
+    "english": "Plumm",
+    "original": "Prune",
+    "localized": "Plume",
+    "automatic": false
+  },
+  {
+    "english": "Falbi",
+    "original": "Lakka",
+    "localized": "Fabien",
+    "automatic": true
+  },
+  {
+    "english": "Telma",
+    "original": "Telma",
+    "localized": "Thérèse",
+    "automatic": true
+  },
+  {
+    "english": "Louise",
+    "original": "Louise",
+    "localized": "Louise",
+    "automatic": false
+  },
+  {
+    "english": "Auru",
+    "original": "Lafrel",
+    "localized": "Aurélien",
+    "automatic": true
+  },
+  {
+    "english": "Shad",
+    "original": "Jehd",
+    "localized": "Chad",
+    "automatic": true
+  },
+  {
+    "english": "Agitha",
+    "original": "Machaon",
+    "localized": "Agathe",
+    "automatic": false,
+    "terms": [
+      {
+        "original": "Princesse Machaon",
+        "localized": "Princesse Agathe"
+      }
+    ]
+  },
+  {
+    "english": "Dr. Borville",
+    "original": "Borville",
+    "localized": "Boisvert",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Dr. Borville",
+        "localized": "Dr. Boisvert"
+      },
+      {
+        "original": "Dr Borville",
+        "localized": "Dr. Boisvert"
+      },
+      {
+        "original": "Docteur Borville",
+        "localized": "Dr. Boisvert"
+      }
+    ]
+  },
+  {
+    "english": "Purlo",
+    "original": "Loyal",
+    "localized": "Popaul",
+    "automatic": false
+  },
+  {
+    "english": "Yeto",
+    "original": "Yéti",
+    "localized": "Yvon",
+    "automatic": false
+  },
+  {
+    "english": "Yeta",
+    "original": "Matornia",
+    "localized": "Yvette",
+    "automatic": true
+  },
+  {
+    "english": "Gor Coron",
+    "original": "Gor Cobalt",
+    "localized": "Roch Lamothe",
+    "automatic": true
+  },
+  {
+    "english": "Gor Amoto",
+    "original": "Gor Granit",
+    "localized": "Roch Aumont",
+    "automatic": true
+  },
+  {
+    "english": "Gor Ebizo",
+    "original": "Gor Syéni",
+    "localized": "Roch Émile",
+    "automatic": true
+  },
+  {
+    "english": "Colin",
+    "original": "Colin",
+    "localized": "Ti-Co",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "Beth",
+    "original": "Anaïs",
+    "localized": "Béatrice",
+    "automatic": true
+  },
+  {
+    "english": "Fyer",
+    "original": "Tobi",
+    "localized": "Roger",
+    "automatic": true
+  },
+  {
+    "english": "Ashei",
+    "original": "Ash",
+    "localized": "Audrey",
+    "automatic": true
+  },
+  {
+    "english": "Jovani",
+    "original": "Giovanni",
+    "localized": "Jean-Guy",
+    "automatic": true
+  },
+  {
+    "english": "Impaz",
+    "original": "Impa",
+    "localized": "Bernadette",
+    "automatic": true
+  },
+  {
+    "english": "Trill",
+    "original": "Trille",
+    "localized": "Ti-Pit",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "Purdy",
+    "original": "Pirolo",
+    "localized": "Ti-Paul",
+    "automatic": true
+  },
+  {
+    "english": "Ooccoo",
+    "original": "Baba",
+    "localized": "Coucou",
+    "automatic": true,
+    "case_sensitive": true
+  },
+  {
+    "english": "Ooccoo Jr.",
+    "original": "Baba Junior",
+    "localized": "Ti-Coucou",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Fils de Baba",
+        "localized": "Ti-Coucou",
+        "proper": true
+      },
+      {
+        "original": "Baba Jr.",
+        "localized": "Ti-Coucou",
+        "proper": true
+      },
+      {
+        "original": "Baba Jr",
+        "localized": "Ti-Coucou",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Epona",
+    "original": "Epona",
+    "localized": "Epona",
+    "automatic": false
+  },
+  {
+    "english": "Madame Fanadi",
+    "original": "Irimpa",
+    "localized": "Ginette",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Madame Irimpa",
+        "localized": "Madame Ginette",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Ganon",
+    "original": "Ganon",
+    "localized": "Gagnon",
+    "automatic": true
+  },
+  {
+    "english": "Ganondorf",
+    "original": "Ganondorf",
+    "localized": "Gagnondorf",
+    "automatic": true
+  },
+  {
+    "english": "Prince Ralis",
+    "original": "Lars",
+    "localized": "Léopold",
+    "automatic": true
+  },
+  {
+    "english": "Charlo",
+    "original": "Charlo",
+    "localized": "Honoré",
+    "automatic": true
+  },
+  {
+    "english": "Darbus",
+    "original": "Morock",
+    "localized": "Roch Hercules",
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Morrock",
+        "localized": "Roch Hercules",
+        "proper": true
+      }
+    ]
+  },
+  {
+    "english": "Gengle",
+    "original": "Isidore",
+    "localized": "Ti-Mine",
+    "automatic": true
+  },
+  {
+    "english": "Luda",
+    "original": "Louda",
+    "localized": "Délima",
+    "automatic": true
+  },
+  {
+    "english": "Queen Rutela",
+    "original": "Luterra",
+    "localized": "Victoria",
+    "automatic": true
+  },
+  {
+    "english": "Coro",
+    "original": "Kikolou",
+    "localized": "Séraphin",
+    "automatic": true
+  },
+  {
+    "english": "Chudley",
+    "original": "Chudley",
+    "localized": "Charles",
+    "automatic": true
+  },
+  {
+    "english": "Gor Liggs",
+    "original": "Gor Liggs",
+    "localized": "Roch Lépine",
+    "automatic": true
+  }
+]

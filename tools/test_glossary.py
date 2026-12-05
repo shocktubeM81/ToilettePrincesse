@@ -1,10 +1,12 @@
 import json
+import tempfile
 import unittest
-from glossary import GLOSSARY, compile_rules, substitute
+from pathlib import Path
+from glossary import GLOSSARY_DIR, GLOSSARY_SECTIONS, compile_rules, load_glossary, rule_groups, substitute
 
 class GlossaryTests(unittest.TestCase):
     def setUp(self):
-        self.rules = compile_rules(json.loads(GLOSSARY.read_text(encoding="utf-8")))
+        self.rules = compile_rules(load_glossary())
 
     def test_place(self):
         self.assertEqual(substitute("Toal et Toalien", self.rules), "St-Lin et Linois")
@@ -219,7 +221,7 @@ class GlossaryTests(unittest.TestCase):
                 self.assertEqual(substitute(old, self.rules), expected)
 
     def test_characters(self):
-        for character in json.loads(GLOSSARY.read_text(encoding="utf-8"))["characters"]:
+        for character in load_glossary()["characters"]:
             if character["automatic"]:
                 with self.subTest(name=character["original"]):
                     self.assertEqual(substitute(character["original"], self.rules), character["localized"])
@@ -233,7 +235,10 @@ class GlossaryTests(unittest.TestCase):
             "une prune, un yéti, un ami loyal": "une prune, un yéti, un ami loyal",
             "que je lise": "que je lise",
             "un papillon Machaon": "un papillon Machaon",
-            "Baba et Baba Junior": "Matante Coucou et Ti-Coucou",
+            "Baba et Baba Junior": "Coucou et Ti-Coucou",
+            "Baba": "Coucou",
+            "BABA": "COUCOU",
+            "un baba": "un baba",
             "Louise": "Louise",
             "Gor Granit": "Roch Aumont",
             "Gor Cobalt": "Roch Lamothe",
@@ -300,9 +305,24 @@ class GlossaryTests(unittest.TestCase):
             "Dionéa": "Maudite Herbe à poux",
             "Mojo Baba": "Herbe à poux",
             "Humbaba": "Bonhomme Sept-Heures",
-            "Blizzarnia": "Reine des neiges",
-            "Octolacanthe": "Monstre du lac St-Jean",
-            "Skull Kid": "Ti-Coune",
+            "Blizzarnia": "Dame Blanche",
+            "Octolacanthe": "Ashuaps",
+            "Skull Kid": "Ti-Lutin",
+            "Pyrodactilus": "Grand-Queue",
+            "Agent du Crépuscule": "Bête noire",
+            "Agents du Crépuscule": "Bêtes noires",
+            "un Agent du Crépuscule": "une Bête noire",
+            "cet Agent du Crépuscule": "cette Bête noire",
+            "l’Agent du Crépuscule": "la Bête noire",
+            "de l'Agent du Crépuscule": "de la Bête noire",
+            "les Agents du Crépuscule": "les Bêtes noires",
+            "le Faucheur": "l'Épée du Yable",
+            "un Faucheur": "une Épée du Yable",
+            "un faucheur": "un faucheur",
+            "Effroi": "Croque-mort",
+            "Effrois": "Croque-morts",
+            "un effroi": "un effroi",
+            "SKULL KID": "TI-LUTIN",
             "Golgohma": "Grosse Bebitte",
             "Aéralfos": "Couleuvre Volante",
             "Xanto spectral": "Jean-Fantôme",
@@ -313,7 +333,7 @@ class GlossaryTests(unittest.TestCase):
                 self.assertEqual(substitute(old, self.rules), expected)
 
     def test_all_enemy_names(self):
-        for enemy in json.loads(GLOSSARY.read_text(encoding="utf-8"))["enemies"]:
+        for enemy in load_glossary()["enemies"]:
             if enemy["automatic"]:
                 with self.subTest(name=enemy["original"]):
                     self.assertEqual(substitute(enemy["original"], self.rules), enemy["localized"])
@@ -323,6 +343,36 @@ class GlossaryTests(unittest.TestCase):
         self.assertEqual(substitute("un sentiment d’effroi et un spectre de fréquences", self.rules), "un sentiment d’effroi et un spectre de fréquences")
         self.assertEqual(substitute("Roi Bulblin et Bulblins", self.rules), "Chef des bums et Bums")
         self.assertEqual(substitute("Chauve-souris", self.rules), "Chauve-souris")
+
+    def test_enemy_animal_and_armor_names(self):
+        cases = {
+            "Bullbo": "Cochon bleu",
+            "Bullbos": "Cochons bleus",
+            "un Bullbo": "un Cochon bleu",
+            "les Bullbos": "les Cochons bleus",
+            "Darknut": "Chevalier noir",
+            "Darknuts": "Chevaliers noirs",
+            "un Darknut": "un Chevalier noir",
+            "les Darknuts": "les Chevaliers noirs",
+            "Kargoroc": "Mouette",
+            "Kargorocs": "Mouettes",
+            "un Kargoroc": "une Mouette",
+            "le Kargoroc": "la Mouette",
+            "ce Kargoroc": "cette Mouette",
+            "du Kargoroc": "de la Mouette",
+            "au Kargoroc": "à la Mouette",
+            "mon Kargoroc": "ma Mouette",
+            "les Kargorocs": "les Mouettes",
+            "tous les Kargorocs": "toutes les Mouettes",
+            "Kargaroc des Ombres": "Mouette des Ombres",
+            "Kargorocs des Ombres": "Mouettes des Ombres",
+            "un Kargaroc des Ombres": "une Mouette des Ombres",
+            "tous les Kargorocs des Ombres": "toutes les Mouettes des Ombres",
+            "KARGOROC": "MOUETTE",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
 
     def test_dungeon_names(self):
         cases = {
@@ -361,7 +411,7 @@ class GlossaryTests(unittest.TestCase):
                 self.assertEqual(substitute(old, self.rules), expected)
 
     def test_item_names(self):
-        for item in json.loads(GLOSSARY.read_text(encoding="utf-8"))["items"]:
+        for item in load_glossary()["items"]:
             if not item.get("automatic", True) and item["original"] != item["localized"]:
                 continue
             with self.subTest(name=item["original"]):
@@ -371,7 +421,23 @@ class GlossaryTests(unittest.TestCase):
             "l'épée de bois": "le bout de bois",
             "à l’aérouage": "à la toupie",
             "un oeil du faucon": "une longue-vue",
-            "huile à lanterne": "huile à fanale",
+            "huile à lanterne": "huile à fanal",
+            "huile pour lanterne": "huile pour fanal",
+            "Huile de lanterne": "Huile à fanal",
+            "une lanterne": "un fanal",
+            "la lanterne": "le fanal",
+            "cette lanterne": "ce fanal",
+            "ma lanterne": "mon fanal",
+            "ta lanterne": "ton fanal",
+            "sa lanterne": "son fanal",
+            "de la lanterne": "du fanal",
+            "à la lanterne": "au fanal",
+            "lanternes": "fanaux",
+            "lanterne allumée": "fanal allumé",
+            "lanterne éteinte": "fanal éteint",
+            "une lanterne allumée": "un fanal allumé",
+            "ta lanterne éteinte": "ton fanal éteint",
+            "les lanternes allumées": "les fanaux allumés",
             "Lien de l’Amitié": "Sifflet à joual",
             "Épée de Toal": "Épée de St-Lin",
             "un bout de bois": "un bout de bois",
@@ -380,10 +446,61 @@ class GlossaryTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
 
+    def test_additional_equipment(self):
+        cases = {
+            "Couffin": "Berceau",
+            "des couffins": "des berceaux",
+            "Graines de potiron": "Graines de citrouille",
+            "une graine de potiron": "une graine de citrouille",
+            "un flacon plein": "une bouteille pleine",
+            "ce flacon": "cette bouteille",
+            "les flacons": "les bouteilles",
+            "Bottes de plomb": "Bottes à cap",
+            "Bottes de fer": "Bottes à cap",
+            "une botte de plomb": "une botte à cap",
+            "Boomerang Tornade": "Boomerang",
+            "le boomerang tornade": "le boomerang",
+            "Bouclier hylien": "Bouclier du Kébec",
+            "des boucliers hyliens": "des boucliers du Kébec",
+            "Tenue Zora": "Soute Zora",
+            "tenue des Zoras": "soute Zora",
+            "Zoras": "Crapets",
+            "Armure Zora": "Armure de Crapet",
+            "Grappin": "Crochet",
+            "Double grappin": "Double crochet",
+            "des doubles grappins": "des doubles crochets",
+            "Boulet": "Boule",
+            "un Boulet": "une Boule",
+            "un boulet": "un boulet",
+            "Boulet et chaîne": "Boule et chaîne",
+            "Bâton Anima": "Bâton enchanté",
+            "des bâtons Anima": "des bâtons enchantés",
+            "Soupe de mémé": "Soupe de grand-mère",
+            "la soupe de mémé": "la soupe de grand-mère",
+            "Marteleur": "Gros Boulet",
+        }
+        for old, expected in cases.items():
+            with self.subTest(old=old):
+                self.assertEqual(substitute(old, self.rules), expected)
+
     def test_consumables_and_quest_items(self):
         cases = {
-            "rubis vert": "piastre verte",
-            "20 rubis": "20 piastres",
+            "Rubis": "Piasse",
+            "rubis vert": "piasse verte",
+            "20 rubis": "20 piasses",
+            "1 rubis": "1 piasse",
+            "1000 rubis": "1000 piasses",
+            "un rubis bleu": "une piasse bleue",
+            "ce rubis violet": "cette piasse violette",
+            "du rubis": "de la piasse",
+            "mon rubis": "ma piasse",
+            "rubis verts": "piasses vertes",
+            "les rubis bleus": "les piasses bleues",
+            "ces rubis orange": "ces piasses orange",
+            "quelques rubis": "quelques piasses",
+            "tous les rubis": "toutes les piasses",
+            "UN RUBIS VERT": "UNE PIASSE VERTE",
+            "un rubis\nvert": "une piasse\nverte",
             "une potion bleue": "un sirop bleu",
             "une bourse": "un porte-piasses",
             "bombes aquatiques": "torpilles",
@@ -395,6 +512,25 @@ class GlossaryTests(unittest.TestCase):
         for old, expected in cases.items():
             with self.subTest(old=old):
                 self.assertEqual(substitute(old, self.rules), expected)
+
+    def test_load_categories(self):
+        document = load_glossary()
+        self.assertEqual(tuple(document), GLOSSARY_SECTIONS)
+        for section in GLOSSARY_SECTIONS:
+            with self.subTest(section=section):
+                expected = json.loads((GLOSSARY_DIR / f"{section}.json").read_text(encoding="utf-8"))
+                self.assertEqual(document[section], expected)
+        self.assertIn("toal", rule_groups(document))
+
+    def test_reject_invalid_category(self):
+        with tempfile.TemporaryDirectory() as directory:
+            directory = Path(directory)
+            for section in GLOSSARY_SECTIONS:
+                (directory / f"{section}.json").write_text("[]", encoding="utf-8")
+            (directory / "items.json").write_text("{}", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                load_glossary(directory)
+
 
 if __name__ == "__main__":
     unittest.main()

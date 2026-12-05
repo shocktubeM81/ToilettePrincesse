@@ -1,0 +1,3860 @@
+[
+  {
+    "original": "Chaussures",
+    "localized": "Souliers",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "chaussure",
+        "localized": "soulier",
+        "proper": false
+      },
+      {
+        "original": "une chaussure",
+        "localized": "un soulier",
+        "proper": false
+      },
+      {
+        "original": "la chaussure",
+        "localized": "le soulier",
+        "proper": false
+      },
+      {
+        "original": "cette chaussure",
+        "localized": "ce soulier",
+        "proper": false
+      },
+      {
+        "original": "ma chaussure",
+        "localized": "mon soulier",
+        "proper": false
+      },
+      {
+        "original": "ta chaussure",
+        "localized": "ton soulier",
+        "proper": false
+      },
+      {
+        "original": "sa chaussure",
+        "localized": "son soulier",
+        "proper": false
+      },
+      {
+        "original": "de la chaussure",
+        "localized": "du soulier",
+        "proper": false
+      },
+      {
+        "original": "à la chaussure",
+        "localized": "au soulier",
+        "proper": false
+      },
+      {
+        "original": "aucune chaussure",
+        "localized": "aucun soulier",
+        "proper": false
+      },
+      {
+        "original": "toute chaussure",
+        "localized": "tout soulier",
+        "proper": false
+      },
+      {
+        "original": "les chaussures",
+        "localized": "les souliers",
+        "proper": false
+      },
+      {
+        "original": "des chaussures",
+        "localized": "des souliers",
+        "proper": false
+      },
+      {
+        "original": "ces chaussures",
+        "localized": "ces souliers",
+        "proper": false
+      },
+      {
+        "original": "mes chaussures",
+        "localized": "mes souliers",
+        "proper": false
+      },
+      {
+        "original": "tes chaussures",
+        "localized": "tes souliers",
+        "proper": false
+      },
+      {
+        "original": "ses chaussures",
+        "localized": "ses souliers",
+        "proper": false
+      },
+      {
+        "original": "aux chaussures",
+        "localized": "aux souliers",
+        "proper": false
+      },
+      {
+        "original": "plusieurs chaussures",
+        "localized": "plusieurs souliers",
+        "proper": false
+      },
+      {
+        "original": "deux chaussures",
+        "localized": "deux souliers",
+        "proper": false
+      },
+      {
+        "original": "trois chaussures",
+        "localized": "trois souliers",
+        "proper": false
+      },
+      {
+        "original": "quelques chaussures",
+        "localized": "quelques souliers",
+        "proper": false
+      },
+      {
+        "original": "toutes les chaussures",
+        "localized": "tous les souliers",
+        "proper": false
+      }
+    ],
+    "note": "Changement de genre ; vérifier les adjectifs et le type de chaussure."
+  },
+  {
+    "original": "Chaussettes",
+    "localized": "Bas",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "chaussette",
+        "localized": "bas",
+        "proper": false
+      },
+      {
+        "original": "une chaussette",
+        "localized": "un bas",
+        "proper": false
+      },
+      {
+        "original": "la chaussette",
+        "localized": "le bas",
+        "proper": false
+      },
+      {
+        "original": "cette chaussette",
+        "localized": "ce bas",
+        "proper": false
+      },
+      {
+        "original": "ma chaussette",
+        "localized": "mon bas",
+        "proper": false
+      },
+      {
+        "original": "ta chaussette",
+        "localized": "ton bas",
+        "proper": false
+      },
+      {
+        "original": "sa chaussette",
+        "localized": "son bas",
+        "proper": false
+      },
+      {
+        "original": "de la chaussette",
+        "localized": "du bas",
+        "proper": false
+      },
+      {
+        "original": "à la chaussette",
+        "localized": "au bas",
+        "proper": false
+      },
+      {
+        "original": "aucune chaussette",
+        "localized": "aucun bas",
+        "proper": false
+      },
+      {
+        "original": "toute chaussette",
+        "localized": "tout bas",
+        "proper": false
+      },
+      {
+        "original": "les chaussettes",
+        "localized": "les bas",
+        "proper": false
+      },
+      {
+        "original": "des chaussettes",
+        "localized": "des bas",
+        "proper": false
+      },
+      {
+        "original": "ces chaussettes",
+        "localized": "ces bas",
+        "proper": false
+      },
+      {
+        "original": "mes chaussettes",
+        "localized": "mes bas",
+        "proper": false
+      },
+      {
+        "original": "tes chaussettes",
+        "localized": "tes bas",
+        "proper": false
+      },
+      {
+        "original": "ses chaussettes",
+        "localized": "ses bas",
+        "proper": false
+      },
+      {
+        "original": "aux chaussettes",
+        "localized": "aux bas",
+        "proper": false
+      },
+      {
+        "original": "plusieurs chaussettes",
+        "localized": "plusieurs bas",
+        "proper": false
+      },
+      {
+        "original": "deux chaussettes",
+        "localized": "deux bas",
+        "proper": false
+      },
+      {
+        "original": "trois chaussettes",
+        "localized": "trois bas",
+        "proper": false
+      },
+      {
+        "original": "quelques chaussettes",
+        "localized": "quelques bas",
+        "proper": false
+      },
+      {
+        "original": "toutes les chaussettes",
+        "localized": "tous les bas",
+        "proper": false
+      }
+    ],
+    "note": "Changement de genre et pluriel invariant ; vérifier les accords."
+  },
+  {
+    "original": "Pull",
+    "localized": "Chandail",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "pulls",
+        "localized": "chandails",
+        "proper": false
+      },
+      {
+        "original": "un pull",
+        "localized": "un chandail",
+        "proper": false
+      },
+      {
+        "original": "le pull",
+        "localized": "le chandail",
+        "proper": false
+      },
+      {
+        "original": "ce pull",
+        "localized": "ce chandail",
+        "proper": false
+      },
+      {
+        "original": "mon pull",
+        "localized": "mon chandail",
+        "proper": false
+      },
+      {
+        "original": "ton pull",
+        "localized": "ton chandail",
+        "proper": false
+      },
+      {
+        "original": "son pull",
+        "localized": "son chandail",
+        "proper": false
+      },
+      {
+        "original": "du pull",
+        "localized": "du chandail",
+        "proper": false
+      },
+      {
+        "original": "au pull",
+        "localized": "au chandail",
+        "proper": false
+      },
+      {
+        "original": "aucun pull",
+        "localized": "aucun chandail",
+        "proper": false
+      },
+      {
+        "original": "tout pull",
+        "localized": "tout chandail",
+        "proper": false
+      },
+      {
+        "original": "les pulls",
+        "localized": "les chandails",
+        "proper": false
+      },
+      {
+        "original": "des pulls",
+        "localized": "des chandails",
+        "proper": false
+      },
+      {
+        "original": "ces pulls",
+        "localized": "ces chandails",
+        "proper": false
+      },
+      {
+        "original": "mes pulls",
+        "localized": "mes chandails",
+        "proper": false
+      },
+      {
+        "original": "tes pulls",
+        "localized": "tes chandails",
+        "proper": false
+      },
+      {
+        "original": "ses pulls",
+        "localized": "ses chandails",
+        "proper": false
+      },
+      {
+        "original": "aux pulls",
+        "localized": "aux chandails",
+        "proper": false
+      },
+      {
+        "original": "plusieurs pulls",
+        "localized": "plusieurs chandails",
+        "proper": false
+      },
+      {
+        "original": "deux pulls",
+        "localized": "deux chandails",
+        "proper": false
+      },
+      {
+        "original": "trois pulls",
+        "localized": "trois chandails",
+        "proper": false
+      },
+      {
+        "original": "quelques pulls",
+        "localized": "quelques chandails",
+        "proper": false
+      },
+      {
+        "original": "tous les pulls",
+        "localized": "tous les chandails",
+        "proper": false
+      }
+    ],
+    "note": "Vêtement ; sens et genre conservés."
+  },
+  {
+    "original": "Bonnet",
+    "localized": "Tuque",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "bonnets",
+        "localized": "tuques",
+        "proper": false
+      },
+      {
+        "original": "un bonnet",
+        "localized": "une tuque",
+        "proper": false
+      },
+      {
+        "original": "le bonnet",
+        "localized": "la tuque",
+        "proper": false
+      },
+      {
+        "original": "ce bonnet",
+        "localized": "cette tuque",
+        "proper": false
+      },
+      {
+        "original": "mon bonnet",
+        "localized": "ma tuque",
+        "proper": false
+      },
+      {
+        "original": "ton bonnet",
+        "localized": "ta tuque",
+        "proper": false
+      },
+      {
+        "original": "son bonnet",
+        "localized": "sa tuque",
+        "proper": false
+      },
+      {
+        "original": "du bonnet",
+        "localized": "de la tuque",
+        "proper": false
+      },
+      {
+        "original": "au bonnet",
+        "localized": "à la tuque",
+        "proper": false
+      },
+      {
+        "original": "aucun bonnet",
+        "localized": "aucune tuque",
+        "proper": false
+      },
+      {
+        "original": "tout bonnet",
+        "localized": "toute tuque",
+        "proper": false
+      },
+      {
+        "original": "les bonnets",
+        "localized": "les tuques",
+        "proper": false
+      },
+      {
+        "original": "des bonnets",
+        "localized": "des tuques",
+        "proper": false
+      },
+      {
+        "original": "ces bonnets",
+        "localized": "ces tuques",
+        "proper": false
+      },
+      {
+        "original": "mes bonnets",
+        "localized": "mes tuques",
+        "proper": false
+      },
+      {
+        "original": "tes bonnets",
+        "localized": "tes tuques",
+        "proper": false
+      },
+      {
+        "original": "ses bonnets",
+        "localized": "ses tuques",
+        "proper": false
+      },
+      {
+        "original": "aux bonnets",
+        "localized": "aux tuques",
+        "proper": false
+      },
+      {
+        "original": "plusieurs bonnets",
+        "localized": "plusieurs tuques",
+        "proper": false
+      },
+      {
+        "original": "deux bonnets",
+        "localized": "deux tuques",
+        "proper": false
+      },
+      {
+        "original": "trois bonnets",
+        "localized": "trois tuques",
+        "proper": false
+      },
+      {
+        "original": "quelques bonnets",
+        "localized": "quelques tuques",
+        "proper": false
+      },
+      {
+        "original": "tous les bonnets",
+        "localized": "toutes les tuques",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le type de couvre-chef et les accords."
+  },
+  {
+    "original": "Moufles",
+    "localized": "Mitaines",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "moufle",
+        "localized": "mitaine",
+        "proper": false
+      },
+      {
+        "original": "une moufle",
+        "localized": "une mitaine",
+        "proper": false
+      },
+      {
+        "original": "la moufle",
+        "localized": "la mitaine",
+        "proper": false
+      },
+      {
+        "original": "cette moufle",
+        "localized": "cette mitaine",
+        "proper": false
+      },
+      {
+        "original": "ma moufle",
+        "localized": "ma mitaine",
+        "proper": false
+      },
+      {
+        "original": "ta moufle",
+        "localized": "ta mitaine",
+        "proper": false
+      },
+      {
+        "original": "sa moufle",
+        "localized": "sa mitaine",
+        "proper": false
+      },
+      {
+        "original": "de la moufle",
+        "localized": "de la mitaine",
+        "proper": false
+      },
+      {
+        "original": "à la moufle",
+        "localized": "à la mitaine",
+        "proper": false
+      },
+      {
+        "original": "aucune moufle",
+        "localized": "aucune mitaine",
+        "proper": false
+      },
+      {
+        "original": "toute moufle",
+        "localized": "toute mitaine",
+        "proper": false
+      },
+      {
+        "original": "les moufles",
+        "localized": "les mitaines",
+        "proper": false
+      },
+      {
+        "original": "des moufles",
+        "localized": "des mitaines",
+        "proper": false
+      },
+      {
+        "original": "ces moufles",
+        "localized": "ces mitaines",
+        "proper": false
+      },
+      {
+        "original": "mes moufles",
+        "localized": "mes mitaines",
+        "proper": false
+      },
+      {
+        "original": "tes moufles",
+        "localized": "tes mitaines",
+        "proper": false
+      },
+      {
+        "original": "ses moufles",
+        "localized": "ses mitaines",
+        "proper": false
+      },
+      {
+        "original": "aux moufles",
+        "localized": "aux mitaines",
+        "proper": false
+      },
+      {
+        "original": "plusieurs moufles",
+        "localized": "plusieurs mitaines",
+        "proper": false
+      },
+      {
+        "original": "deux moufles",
+        "localized": "deux mitaines",
+        "proper": false
+      },
+      {
+        "original": "trois moufles",
+        "localized": "trois mitaines",
+        "proper": false
+      },
+      {
+        "original": "quelques moufles",
+        "localized": "quelques mitaines",
+        "proper": false
+      },
+      {
+        "original": "toutes les moufles",
+        "localized": "toutes les mitaines",
+        "proper": false
+      }
+    ],
+    "note": "Vêtements ; vérifier les éventuels sens techniques."
+  },
+  {
+    "original": "Écharpe",
+    "localized": "Foulard",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "écharpes",
+        "localized": "foulards",
+        "proper": false
+      },
+      {
+        "original": "une écharpe",
+        "localized": "un foulard",
+        "proper": false
+      },
+      {
+        "original": "l'écharpe",
+        "localized": "le foulard",
+        "proper": false
+      },
+      {
+        "original": "l’écharpe",
+        "localized": "le foulard",
+        "proper": false
+      },
+      {
+        "original": "cette écharpe",
+        "localized": "ce foulard",
+        "proper": false
+      },
+      {
+        "original": "mon écharpe",
+        "localized": "mon foulard",
+        "proper": false
+      },
+      {
+        "original": "ton écharpe",
+        "localized": "ton foulard",
+        "proper": false
+      },
+      {
+        "original": "son écharpe",
+        "localized": "son foulard",
+        "proper": false
+      },
+      {
+        "original": "de l'écharpe",
+        "localized": "du foulard",
+        "proper": false
+      },
+      {
+        "original": "de l’écharpe",
+        "localized": "du foulard",
+        "proper": false
+      },
+      {
+        "original": "à l'écharpe",
+        "localized": "au foulard",
+        "proper": false
+      },
+      {
+        "original": "à l’écharpe",
+        "localized": "au foulard",
+        "proper": false
+      },
+      {
+        "original": "aucune écharpe",
+        "localized": "aucun foulard",
+        "proper": false
+      },
+      {
+        "original": "toute écharpe",
+        "localized": "tout foulard",
+        "proper": false
+      },
+      {
+        "original": "les écharpes",
+        "localized": "les foulards",
+        "proper": false
+      },
+      {
+        "original": "des écharpes",
+        "localized": "des foulards",
+        "proper": false
+      },
+      {
+        "original": "ces écharpes",
+        "localized": "ces foulards",
+        "proper": false
+      },
+      {
+        "original": "mes écharpes",
+        "localized": "mes foulards",
+        "proper": false
+      },
+      {
+        "original": "tes écharpes",
+        "localized": "tes foulards",
+        "proper": false
+      },
+      {
+        "original": "ses écharpes",
+        "localized": "ses foulards",
+        "proper": false
+      },
+      {
+        "original": "aux écharpes",
+        "localized": "aux foulards",
+        "proper": false
+      },
+      {
+        "original": "plusieurs écharpes",
+        "localized": "plusieurs foulards",
+        "proper": false
+      },
+      {
+        "original": "deux écharpes",
+        "localized": "deux foulards",
+        "proper": false
+      },
+      {
+        "original": "trois écharpes",
+        "localized": "trois foulards",
+        "proper": false
+      },
+      {
+        "original": "quelques écharpes",
+        "localized": "quelques foulards",
+        "proper": false
+      },
+      {
+        "original": "toutes les écharpes",
+        "localized": "tous les foulards",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier s'il s'agit d'un vêtement, d'un bandage ou d'un autre usage."
+  },
+  {
+    "original": "Pomme de terre",
+    "localized": "Patate",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "pommes de terre",
+        "localized": "patates",
+        "proper": false
+      },
+      {
+        "original": "une pomme de terre",
+        "localized": "une patate",
+        "proper": false
+      },
+      {
+        "original": "la pomme de terre",
+        "localized": "la patate",
+        "proper": false
+      },
+      {
+        "original": "cette pomme de terre",
+        "localized": "cette patate",
+        "proper": false
+      },
+      {
+        "original": "ma pomme de terre",
+        "localized": "ma patate",
+        "proper": false
+      },
+      {
+        "original": "ta pomme de terre",
+        "localized": "ta patate",
+        "proper": false
+      },
+      {
+        "original": "sa pomme de terre",
+        "localized": "sa patate",
+        "proper": false
+      },
+      {
+        "original": "de la pomme de terre",
+        "localized": "de la patate",
+        "proper": false
+      },
+      {
+        "original": "à la pomme de terre",
+        "localized": "à la patate",
+        "proper": false
+      },
+      {
+        "original": "aucune pomme de terre",
+        "localized": "aucune patate",
+        "proper": false
+      },
+      {
+        "original": "toute pomme de terre",
+        "localized": "toute patate",
+        "proper": false
+      },
+      {
+        "original": "les pommes de terre",
+        "localized": "les patates",
+        "proper": false
+      },
+      {
+        "original": "des pommes de terre",
+        "localized": "des patates",
+        "proper": false
+      },
+      {
+        "original": "ces pommes de terre",
+        "localized": "ces patates",
+        "proper": false
+      },
+      {
+        "original": "mes pommes de terre",
+        "localized": "mes patates",
+        "proper": false
+      },
+      {
+        "original": "tes pommes de terre",
+        "localized": "tes patates",
+        "proper": false
+      },
+      {
+        "original": "ses pommes de terre",
+        "localized": "ses patates",
+        "proper": false
+      },
+      {
+        "original": "aux pommes de terre",
+        "localized": "aux patates",
+        "proper": false
+      },
+      {
+        "original": "plusieurs pommes de terre",
+        "localized": "plusieurs patates",
+        "proper": false
+      },
+      {
+        "original": "deux pommes de terre",
+        "localized": "deux patates",
+        "proper": false
+      },
+      {
+        "original": "trois pommes de terre",
+        "localized": "trois patates",
+        "proper": false
+      },
+      {
+        "original": "quelques pommes de terre",
+        "localized": "quelques patates",
+        "proper": false
+      },
+      {
+        "original": "toutes les pommes de terre",
+        "localized": "toutes les patates",
+        "proper": false
+      }
+    ],
+    "note": "Aliment ; genre conservé."
+  },
+  {
+    "original": "Maïs",
+    "localized": "Blé d'Inde",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "du maïs",
+        "localized": "du blé d'Inde",
+        "proper": false
+      },
+      {
+        "original": "le maïs",
+        "localized": "le blé d'Inde",
+        "proper": false
+      },
+      {
+        "original": "grain de maïs",
+        "localized": "grain de blé d'Inde",
+        "proper": false
+      },
+      {
+        "original": "grains de maïs",
+        "localized": "grains de blé d'Inde",
+        "proper": false
+      }
+    ],
+    "note": "Aliment ; nom collectif masculin."
+  },
+  {
+    "original": "Myrtille",
+    "localized": "Bleuet",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "myrtilles",
+        "localized": "bleuets",
+        "proper": false
+      },
+      {
+        "original": "une myrtille",
+        "localized": "un bleuet",
+        "proper": false
+      },
+      {
+        "original": "la myrtille",
+        "localized": "le bleuet",
+        "proper": false
+      },
+      {
+        "original": "cette myrtille",
+        "localized": "ce bleuet",
+        "proper": false
+      },
+      {
+        "original": "ma myrtille",
+        "localized": "mon bleuet",
+        "proper": false
+      },
+      {
+        "original": "ta myrtille",
+        "localized": "ton bleuet",
+        "proper": false
+      },
+      {
+        "original": "sa myrtille",
+        "localized": "son bleuet",
+        "proper": false
+      },
+      {
+        "original": "de la myrtille",
+        "localized": "du bleuet",
+        "proper": false
+      },
+      {
+        "original": "à la myrtille",
+        "localized": "au bleuet",
+        "proper": false
+      },
+      {
+        "original": "aucune myrtille",
+        "localized": "aucun bleuet",
+        "proper": false
+      },
+      {
+        "original": "toute myrtille",
+        "localized": "tout bleuet",
+        "proper": false
+      },
+      {
+        "original": "les myrtilles",
+        "localized": "les bleuets",
+        "proper": false
+      },
+      {
+        "original": "des myrtilles",
+        "localized": "des bleuets",
+        "proper": false
+      },
+      {
+        "original": "ces myrtilles",
+        "localized": "ces bleuets",
+        "proper": false
+      },
+      {
+        "original": "mes myrtilles",
+        "localized": "mes bleuets",
+        "proper": false
+      },
+      {
+        "original": "tes myrtilles",
+        "localized": "tes bleuets",
+        "proper": false
+      },
+      {
+        "original": "ses myrtilles",
+        "localized": "ses bleuets",
+        "proper": false
+      },
+      {
+        "original": "aux myrtilles",
+        "localized": "aux bleuets",
+        "proper": false
+      },
+      {
+        "original": "plusieurs myrtilles",
+        "localized": "plusieurs bleuets",
+        "proper": false
+      },
+      {
+        "original": "deux myrtilles",
+        "localized": "deux bleuets",
+        "proper": false
+      },
+      {
+        "original": "trois myrtilles",
+        "localized": "trois bleuets",
+        "proper": false
+      },
+      {
+        "original": "quelques myrtilles",
+        "localized": "quelques bleuets",
+        "proper": false
+      },
+      {
+        "original": "toutes les myrtilles",
+        "localized": "tous les bleuets",
+        "proper": false
+      }
+    ],
+    "note": "Adaptation culinaire ; vérifier les accords."
+  },
+  {
+    "original": "Pastèque",
+    "localized": "Melon d'eau",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "pastèques",
+        "localized": "melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "une pastèque",
+        "localized": "un melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "la pastèque",
+        "localized": "le melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "cette pastèque",
+        "localized": "ce melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "ma pastèque",
+        "localized": "mon melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "ta pastèque",
+        "localized": "ton melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "sa pastèque",
+        "localized": "son melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "de la pastèque",
+        "localized": "du melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "à la pastèque",
+        "localized": "au melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "aucune pastèque",
+        "localized": "aucun melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "toute pastèque",
+        "localized": "tout melon d'eau",
+        "proper": false
+      },
+      {
+        "original": "les pastèques",
+        "localized": "les melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "des pastèques",
+        "localized": "des melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "ces pastèques",
+        "localized": "ces melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "mes pastèques",
+        "localized": "mes melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "tes pastèques",
+        "localized": "tes melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "ses pastèques",
+        "localized": "ses melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "aux pastèques",
+        "localized": "aux melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "plusieurs pastèques",
+        "localized": "plusieurs melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "deux pastèques",
+        "localized": "deux melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "trois pastèques",
+        "localized": "trois melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "quelques pastèques",
+        "localized": "quelques melons d'eau",
+        "proper": false
+      },
+      {
+        "original": "toutes les pastèques",
+        "localized": "tous les melons d'eau",
+        "proper": false
+      }
+    ],
+    "note": "Changement de genre ; vérifier les accords."
+  },
+  {
+    "original": "Potiron",
+    "localized": "Citrouille",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "potirons",
+        "localized": "citrouilles",
+        "proper": false
+      },
+      {
+        "original": "un potiron",
+        "localized": "une citrouille",
+        "proper": false
+      },
+      {
+        "original": "le potiron",
+        "localized": "la citrouille",
+        "proper": false
+      },
+      {
+        "original": "ce potiron",
+        "localized": "cette citrouille",
+        "proper": false
+      },
+      {
+        "original": "mon potiron",
+        "localized": "ma citrouille",
+        "proper": false
+      },
+      {
+        "original": "ton potiron",
+        "localized": "ta citrouille",
+        "proper": false
+      },
+      {
+        "original": "son potiron",
+        "localized": "sa citrouille",
+        "proper": false
+      },
+      {
+        "original": "du potiron",
+        "localized": "de la citrouille",
+        "proper": false
+      },
+      {
+        "original": "au potiron",
+        "localized": "à la citrouille",
+        "proper": false
+      },
+      {
+        "original": "aucun potiron",
+        "localized": "aucune citrouille",
+        "proper": false
+      },
+      {
+        "original": "tout potiron",
+        "localized": "toute citrouille",
+        "proper": false
+      },
+      {
+        "original": "les potirons",
+        "localized": "les citrouilles",
+        "proper": false
+      },
+      {
+        "original": "des potirons",
+        "localized": "des citrouilles",
+        "proper": false
+      },
+      {
+        "original": "ces potirons",
+        "localized": "ces citrouilles",
+        "proper": false
+      },
+      {
+        "original": "mes potirons",
+        "localized": "mes citrouilles",
+        "proper": false
+      },
+      {
+        "original": "tes potirons",
+        "localized": "tes citrouilles",
+        "proper": false
+      },
+      {
+        "original": "ses potirons",
+        "localized": "ses citrouilles",
+        "proper": false
+      },
+      {
+        "original": "aux potirons",
+        "localized": "aux citrouilles",
+        "proper": false
+      },
+      {
+        "original": "plusieurs potirons",
+        "localized": "plusieurs citrouilles",
+        "proper": false
+      },
+      {
+        "original": "deux potirons",
+        "localized": "deux citrouilles",
+        "proper": false
+      },
+      {
+        "original": "trois potirons",
+        "localized": "trois citrouilles",
+        "proper": false
+      },
+      {
+        "original": "quelques potirons",
+        "localized": "quelques citrouilles",
+        "proper": false
+      },
+      {
+        "original": "tous les potirons",
+        "localized": "toutes les citrouilles",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier les accords et conserver les noms d'objets spécifiques."
+  },
+  {
+    "original": "Friandises",
+    "localized": "Bonbons",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "friandise",
+        "localized": "bonbon",
+        "proper": false
+      },
+      {
+        "original": "une friandise",
+        "localized": "un bonbon",
+        "proper": false
+      },
+      {
+        "original": "la friandise",
+        "localized": "le bonbon",
+        "proper": false
+      },
+      {
+        "original": "cette friandise",
+        "localized": "ce bonbon",
+        "proper": false
+      },
+      {
+        "original": "ma friandise",
+        "localized": "mon bonbon",
+        "proper": false
+      },
+      {
+        "original": "ta friandise",
+        "localized": "ton bonbon",
+        "proper": false
+      },
+      {
+        "original": "sa friandise",
+        "localized": "son bonbon",
+        "proper": false
+      },
+      {
+        "original": "de la friandise",
+        "localized": "du bonbon",
+        "proper": false
+      },
+      {
+        "original": "à la friandise",
+        "localized": "au bonbon",
+        "proper": false
+      },
+      {
+        "original": "aucune friandise",
+        "localized": "aucun bonbon",
+        "proper": false
+      },
+      {
+        "original": "toute friandise",
+        "localized": "tout bonbon",
+        "proper": false
+      },
+      {
+        "original": "les friandises",
+        "localized": "les bonbons",
+        "proper": false
+      },
+      {
+        "original": "des friandises",
+        "localized": "des bonbons",
+        "proper": false
+      },
+      {
+        "original": "ces friandises",
+        "localized": "ces bonbons",
+        "proper": false
+      },
+      {
+        "original": "mes friandises",
+        "localized": "mes bonbons",
+        "proper": false
+      },
+      {
+        "original": "tes friandises",
+        "localized": "tes bonbons",
+        "proper": false
+      },
+      {
+        "original": "ses friandises",
+        "localized": "ses bonbons",
+        "proper": false
+      },
+      {
+        "original": "aux friandises",
+        "localized": "aux bonbons",
+        "proper": false
+      },
+      {
+        "original": "plusieurs friandises",
+        "localized": "plusieurs bonbons",
+        "proper": false
+      },
+      {
+        "original": "deux friandises",
+        "localized": "deux bonbons",
+        "proper": false
+      },
+      {
+        "original": "trois friandises",
+        "localized": "trois bonbons",
+        "proper": false
+      },
+      {
+        "original": "quelques friandises",
+        "localized": "quelques bonbons",
+        "proper": false
+      },
+      {
+        "original": "toutes les friandises",
+        "localized": "tous les bonbons",
+        "proper": false
+      }
+    ],
+    "note": "Friandise peut désigner autre chose qu'un bonbon."
+  },
+  {
+    "original": "Petit déjeuner",
+    "localized": "Déjeuner",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "petit-déjeuner",
+        "localized": "déjeuner",
+        "proper": false
+      },
+      {
+        "original": "petits déjeuners",
+        "localized": "déjeuners",
+        "proper": false
+      },
+      {
+        "original": "petits-déjeuners",
+        "localized": "déjeuners",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le moment de la journée et si le mot est un nom ou un verbe. Substitution en une seule passe."
+  },
+  {
+    "original": "Déjeuner",
+    "localized": "Dîner",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "déjeuners",
+        "localized": "dîners",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le moment de la journée et si le mot est un nom ou un verbe. Substitution en une seule passe."
+  },
+  {
+    "original": "Dîner",
+    "localized": "Souper",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "dîners",
+        "localized": "soupers",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le moment de la journée et si le mot est un nom ou un verbe. Substitution en une seule passe."
+  },
+  {
+    "original": "Seau",
+    "localized": "Chaudière",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "seaux",
+        "localized": "chaudières",
+        "proper": false
+      },
+      {
+        "original": "un seau",
+        "localized": "une chaudière",
+        "proper": false
+      },
+      {
+        "original": "le seau",
+        "localized": "la chaudière",
+        "proper": false
+      },
+      {
+        "original": "ce seau",
+        "localized": "cette chaudière",
+        "proper": false
+      },
+      {
+        "original": "mon seau",
+        "localized": "ma chaudière",
+        "proper": false
+      },
+      {
+        "original": "ton seau",
+        "localized": "ta chaudière",
+        "proper": false
+      },
+      {
+        "original": "son seau",
+        "localized": "sa chaudière",
+        "proper": false
+      },
+      {
+        "original": "du seau",
+        "localized": "de la chaudière",
+        "proper": false
+      },
+      {
+        "original": "au seau",
+        "localized": "à la chaudière",
+        "proper": false
+      },
+      {
+        "original": "aucun seau",
+        "localized": "aucune chaudière",
+        "proper": false
+      },
+      {
+        "original": "tout seau",
+        "localized": "toute chaudière",
+        "proper": false
+      },
+      {
+        "original": "les seaux",
+        "localized": "les chaudières",
+        "proper": false
+      },
+      {
+        "original": "des seaux",
+        "localized": "des chaudières",
+        "proper": false
+      },
+      {
+        "original": "ces seaux",
+        "localized": "ces chaudières",
+        "proper": false
+      },
+      {
+        "original": "mes seaux",
+        "localized": "mes chaudières",
+        "proper": false
+      },
+      {
+        "original": "tes seaux",
+        "localized": "tes chaudières",
+        "proper": false
+      },
+      {
+        "original": "ses seaux",
+        "localized": "ses chaudières",
+        "proper": false
+      },
+      {
+        "original": "aux seaux",
+        "localized": "aux chaudières",
+        "proper": false
+      },
+      {
+        "original": "plusieurs seaux",
+        "localized": "plusieurs chaudières",
+        "proper": false
+      },
+      {
+        "original": "deux seaux",
+        "localized": "deux chaudières",
+        "proper": false
+      },
+      {
+        "original": "trois seaux",
+        "localized": "trois chaudières",
+        "proper": false
+      },
+      {
+        "original": "quelques seaux",
+        "localized": "quelques chaudières",
+        "proper": false
+      },
+      {
+        "original": "tous les seaux",
+        "localized": "toutes les chaudières",
+        "proper": false
+      }
+    ],
+    "note": "Changement de genre ; vérifier les accords."
+  },
+  {
+    "original": "Serpillière",
+    "localized": "Vadrouille",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "serpillières",
+        "localized": "vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "une serpillière",
+        "localized": "une vadrouille",
+        "proper": false
+      },
+      {
+        "original": "la serpillière",
+        "localized": "la vadrouille",
+        "proper": false
+      },
+      {
+        "original": "cette serpillière",
+        "localized": "cette vadrouille",
+        "proper": false
+      },
+      {
+        "original": "ma serpillière",
+        "localized": "ma vadrouille",
+        "proper": false
+      },
+      {
+        "original": "ta serpillière",
+        "localized": "ta vadrouille",
+        "proper": false
+      },
+      {
+        "original": "sa serpillière",
+        "localized": "sa vadrouille",
+        "proper": false
+      },
+      {
+        "original": "de la serpillière",
+        "localized": "de la vadrouille",
+        "proper": false
+      },
+      {
+        "original": "à la serpillière",
+        "localized": "à la vadrouille",
+        "proper": false
+      },
+      {
+        "original": "aucune serpillière",
+        "localized": "aucune vadrouille",
+        "proper": false
+      },
+      {
+        "original": "toute serpillière",
+        "localized": "toute vadrouille",
+        "proper": false
+      },
+      {
+        "original": "les serpillières",
+        "localized": "les vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "des serpillières",
+        "localized": "des vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "ces serpillières",
+        "localized": "ces vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "mes serpillières",
+        "localized": "mes vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "tes serpillières",
+        "localized": "tes vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "ses serpillières",
+        "localized": "ses vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "aux serpillières",
+        "localized": "aux vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "plusieurs serpillières",
+        "localized": "plusieurs vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "deux serpillières",
+        "localized": "deux vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "trois serpillières",
+        "localized": "trois vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "quelques serpillières",
+        "localized": "quelques vadrouilles",
+        "proper": false
+      },
+      {
+        "original": "toutes les serpillières",
+        "localized": "toutes les vadrouilles",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le type d'outil de nettoyage."
+  },
+  {
+    "original": "Balayette",
+    "localized": "Petit balai",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "balayettes",
+        "localized": "petits balais",
+        "proper": false
+      },
+      {
+        "original": "une balayette",
+        "localized": "un petit balai",
+        "proper": false
+      },
+      {
+        "original": "la balayette",
+        "localized": "le petit balai",
+        "proper": false
+      },
+      {
+        "original": "cette balayette",
+        "localized": "ce petit balai",
+        "proper": false
+      },
+      {
+        "original": "ma balayette",
+        "localized": "mon petit balai",
+        "proper": false
+      },
+      {
+        "original": "ta balayette",
+        "localized": "ton petit balai",
+        "proper": false
+      },
+      {
+        "original": "sa balayette",
+        "localized": "son petit balai",
+        "proper": false
+      },
+      {
+        "original": "de la balayette",
+        "localized": "du petit balai",
+        "proper": false
+      },
+      {
+        "original": "à la balayette",
+        "localized": "au petit balai",
+        "proper": false
+      },
+      {
+        "original": "aucune balayette",
+        "localized": "aucun petit balai",
+        "proper": false
+      },
+      {
+        "original": "toute balayette",
+        "localized": "tout petit balai",
+        "proper": false
+      },
+      {
+        "original": "les balayettes",
+        "localized": "les petits balais",
+        "proper": false
+      },
+      {
+        "original": "des balayettes",
+        "localized": "des petits balais",
+        "proper": false
+      },
+      {
+        "original": "ces balayettes",
+        "localized": "ces petits balais",
+        "proper": false
+      },
+      {
+        "original": "mes balayettes",
+        "localized": "mes petits balais",
+        "proper": false
+      },
+      {
+        "original": "tes balayettes",
+        "localized": "tes petits balais",
+        "proper": false
+      },
+      {
+        "original": "ses balayettes",
+        "localized": "ses petits balais",
+        "proper": false
+      },
+      {
+        "original": "aux balayettes",
+        "localized": "aux petits balais",
+        "proper": false
+      },
+      {
+        "original": "plusieurs balayettes",
+        "localized": "plusieurs petits balais",
+        "proper": false
+      },
+      {
+        "original": "deux balayettes",
+        "localized": "deux petits balais",
+        "proper": false
+      },
+      {
+        "original": "trois balayettes",
+        "localized": "trois petits balais",
+        "proper": false
+      },
+      {
+        "original": "quelques balayettes",
+        "localized": "quelques petits balais",
+        "proper": false
+      },
+      {
+        "original": "toutes les balayettes",
+        "localized": "tous les petits balais",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le type d'outil et les accords."
+  },
+  {
+    "original": "Placard",
+    "localized": "Armoire",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "placards",
+        "localized": "armoires",
+        "proper": false
+      },
+      {
+        "original": "un placard",
+        "localized": "une armoire",
+        "proper": false
+      },
+      {
+        "original": "le placard",
+        "localized": "l'armoire",
+        "proper": false
+      },
+      {
+        "original": "ce placard",
+        "localized": "cette armoire",
+        "proper": false
+      },
+      {
+        "original": "mon placard",
+        "localized": "mon armoire",
+        "proper": false
+      },
+      {
+        "original": "ton placard",
+        "localized": "ton armoire",
+        "proper": false
+      },
+      {
+        "original": "son placard",
+        "localized": "son armoire",
+        "proper": false
+      },
+      {
+        "original": "du placard",
+        "localized": "de l'armoire",
+        "proper": false
+      },
+      {
+        "original": "au placard",
+        "localized": "à l'armoire",
+        "proper": false
+      },
+      {
+        "original": "aucun placard",
+        "localized": "aucune armoire",
+        "proper": false
+      },
+      {
+        "original": "tout placard",
+        "localized": "toute armoire",
+        "proper": false
+      },
+      {
+        "original": "les placards",
+        "localized": "les armoires",
+        "proper": false
+      },
+      {
+        "original": "des placards",
+        "localized": "des armoires",
+        "proper": false
+      },
+      {
+        "original": "ces placards",
+        "localized": "ces armoires",
+        "proper": false
+      },
+      {
+        "original": "mes placards",
+        "localized": "mes armoires",
+        "proper": false
+      },
+      {
+        "original": "tes placards",
+        "localized": "tes armoires",
+        "proper": false
+      },
+      {
+        "original": "ses placards",
+        "localized": "ses armoires",
+        "proper": false
+      },
+      {
+        "original": "aux placards",
+        "localized": "aux armoires",
+        "proper": false
+      },
+      {
+        "original": "plusieurs placards",
+        "localized": "plusieurs armoires",
+        "proper": false
+      },
+      {
+        "original": "deux placards",
+        "localized": "deux armoires",
+        "proper": false
+      },
+      {
+        "original": "trois placards",
+        "localized": "trois armoires",
+        "proper": false
+      },
+      {
+        "original": "quelques placards",
+        "localized": "quelques armoires",
+        "proper": false
+      },
+      {
+        "original": "tous les placards",
+        "localized": "toutes les armoires",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le mobilier et les accords."
+  },
+  {
+    "original": "Robinet",
+    "localized": "Champlure",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "robinets",
+        "localized": "champlures",
+        "proper": false
+      },
+      {
+        "original": "un robinet",
+        "localized": "une champlure",
+        "proper": false
+      },
+      {
+        "original": "le robinet",
+        "localized": "la champlure",
+        "proper": false
+      },
+      {
+        "original": "ce robinet",
+        "localized": "cette champlure",
+        "proper": false
+      },
+      {
+        "original": "mon robinet",
+        "localized": "ma champlure",
+        "proper": false
+      },
+      {
+        "original": "ton robinet",
+        "localized": "ta champlure",
+        "proper": false
+      },
+      {
+        "original": "son robinet",
+        "localized": "sa champlure",
+        "proper": false
+      },
+      {
+        "original": "du robinet",
+        "localized": "de la champlure",
+        "proper": false
+      },
+      {
+        "original": "au robinet",
+        "localized": "à la champlure",
+        "proper": false
+      },
+      {
+        "original": "aucun robinet",
+        "localized": "aucune champlure",
+        "proper": false
+      },
+      {
+        "original": "tout robinet",
+        "localized": "toute champlure",
+        "proper": false
+      },
+      {
+        "original": "les robinets",
+        "localized": "les champlures",
+        "proper": false
+      },
+      {
+        "original": "des robinets",
+        "localized": "des champlures",
+        "proper": false
+      },
+      {
+        "original": "ces robinets",
+        "localized": "ces champlures",
+        "proper": false
+      },
+      {
+        "original": "mes robinets",
+        "localized": "mes champlures",
+        "proper": false
+      },
+      {
+        "original": "tes robinets",
+        "localized": "tes champlures",
+        "proper": false
+      },
+      {
+        "original": "ses robinets",
+        "localized": "ses champlures",
+        "proper": false
+      },
+      {
+        "original": "aux robinets",
+        "localized": "aux champlures",
+        "proper": false
+      },
+      {
+        "original": "plusieurs robinets",
+        "localized": "plusieurs champlures",
+        "proper": false
+      },
+      {
+        "original": "deux robinets",
+        "localized": "deux champlures",
+        "proper": false
+      },
+      {
+        "original": "trois robinets",
+        "localized": "trois champlures",
+        "proper": false
+      },
+      {
+        "original": "quelques robinets",
+        "localized": "quelques champlures",
+        "proper": false
+      },
+      {
+        "original": "tous les robinets",
+        "localized": "toutes les champlures",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le contexte et les accords."
+  },
+  {
+    "original": "Brouette",
+    "localized": "Barouette",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "brouettes",
+        "localized": "barouettes",
+        "proper": false
+      },
+      {
+        "original": "une brouette",
+        "localized": "une barouette",
+        "proper": false
+      },
+      {
+        "original": "la brouette",
+        "localized": "la barouette",
+        "proper": false
+      },
+      {
+        "original": "cette brouette",
+        "localized": "cette barouette",
+        "proper": false
+      },
+      {
+        "original": "ma brouette",
+        "localized": "ma barouette",
+        "proper": false
+      },
+      {
+        "original": "ta brouette",
+        "localized": "ta barouette",
+        "proper": false
+      },
+      {
+        "original": "sa brouette",
+        "localized": "sa barouette",
+        "proper": false
+      },
+      {
+        "original": "de la brouette",
+        "localized": "de la barouette",
+        "proper": false
+      },
+      {
+        "original": "à la brouette",
+        "localized": "à la barouette",
+        "proper": false
+      },
+      {
+        "original": "aucune brouette",
+        "localized": "aucune barouette",
+        "proper": false
+      },
+      {
+        "original": "toute brouette",
+        "localized": "toute barouette",
+        "proper": false
+      },
+      {
+        "original": "les brouettes",
+        "localized": "les barouettes",
+        "proper": false
+      },
+      {
+        "original": "des brouettes",
+        "localized": "des barouettes",
+        "proper": false
+      },
+      {
+        "original": "ces brouettes",
+        "localized": "ces barouettes",
+        "proper": false
+      },
+      {
+        "original": "mes brouettes",
+        "localized": "mes barouettes",
+        "proper": false
+      },
+      {
+        "original": "tes brouettes",
+        "localized": "tes barouettes",
+        "proper": false
+      },
+      {
+        "original": "ses brouettes",
+        "localized": "ses barouettes",
+        "proper": false
+      },
+      {
+        "original": "aux brouettes",
+        "localized": "aux barouettes",
+        "proper": false
+      },
+      {
+        "original": "plusieurs brouettes",
+        "localized": "plusieurs barouettes",
+        "proper": false
+      },
+      {
+        "original": "deux brouettes",
+        "localized": "deux barouettes",
+        "proper": false
+      },
+      {
+        "original": "trois brouettes",
+        "localized": "trois barouettes",
+        "proper": false
+      },
+      {
+        "original": "quelques brouettes",
+        "localized": "quelques barouettes",
+        "proper": false
+      },
+      {
+        "original": "toutes les brouettes",
+        "localized": "toutes les barouettes",
+        "proper": false
+      }
+    ],
+    "note": "Graphie québécoise retenue par le projet."
+  },
+  {
+    "original": "Moustique",
+    "localized": "Maringouin",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "moustiques",
+        "localized": "maringouins",
+        "proper": false
+      },
+      {
+        "original": "un moustique",
+        "localized": "un maringouin",
+        "proper": false
+      },
+      {
+        "original": "le moustique",
+        "localized": "le maringouin",
+        "proper": false
+      },
+      {
+        "original": "ce moustique",
+        "localized": "ce maringouin",
+        "proper": false
+      },
+      {
+        "original": "mon moustique",
+        "localized": "mon maringouin",
+        "proper": false
+      },
+      {
+        "original": "ton moustique",
+        "localized": "ton maringouin",
+        "proper": false
+      },
+      {
+        "original": "son moustique",
+        "localized": "son maringouin",
+        "proper": false
+      },
+      {
+        "original": "du moustique",
+        "localized": "du maringouin",
+        "proper": false
+      },
+      {
+        "original": "au moustique",
+        "localized": "au maringouin",
+        "proper": false
+      },
+      {
+        "original": "aucun moustique",
+        "localized": "aucun maringouin",
+        "proper": false
+      },
+      {
+        "original": "tout moustique",
+        "localized": "tout maringouin",
+        "proper": false
+      },
+      {
+        "original": "les moustiques",
+        "localized": "les maringouins",
+        "proper": false
+      },
+      {
+        "original": "des moustiques",
+        "localized": "des maringouins",
+        "proper": false
+      },
+      {
+        "original": "ces moustiques",
+        "localized": "ces maringouins",
+        "proper": false
+      },
+      {
+        "original": "mes moustiques",
+        "localized": "mes maringouins",
+        "proper": false
+      },
+      {
+        "original": "tes moustiques",
+        "localized": "tes maringouins",
+        "proper": false
+      },
+      {
+        "original": "ses moustiques",
+        "localized": "ses maringouins",
+        "proper": false
+      },
+      {
+        "original": "aux moustiques",
+        "localized": "aux maringouins",
+        "proper": false
+      },
+      {
+        "original": "plusieurs moustiques",
+        "localized": "plusieurs maringouins",
+        "proper": false
+      },
+      {
+        "original": "deux moustiques",
+        "localized": "deux maringouins",
+        "proper": false
+      },
+      {
+        "original": "trois moustiques",
+        "localized": "trois maringouins",
+        "proper": false
+      },
+      {
+        "original": "quelques moustiques",
+        "localized": "quelques maringouins",
+        "proper": false
+      },
+      {
+        "original": "tous les moustiques",
+        "localized": "tous les maringouins",
+        "proper": false
+      }
+    ],
+    "note": "Nom courant ; genre conservé."
+  },
+  {
+    "original": "Insecte",
+    "localized": "Bebitte",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "insectes",
+        "localized": "bebittes",
+        "proper": false
+      },
+      {
+        "original": "un insecte",
+        "localized": "une bebitte",
+        "proper": false
+      },
+      {
+        "original": "l'insecte",
+        "localized": "la bebitte",
+        "proper": false
+      },
+      {
+        "original": "l’insecte",
+        "localized": "la bebitte",
+        "proper": false
+      },
+      {
+        "original": "cet insecte",
+        "localized": "cette bebitte",
+        "proper": false
+      },
+      {
+        "original": "mon insecte",
+        "localized": "ma bebitte",
+        "proper": false
+      },
+      {
+        "original": "ton insecte",
+        "localized": "ta bebitte",
+        "proper": false
+      },
+      {
+        "original": "son insecte",
+        "localized": "sa bebitte",
+        "proper": false
+      },
+      {
+        "original": "de l'insecte",
+        "localized": "de la bebitte",
+        "proper": false
+      },
+      {
+        "original": "de l’insecte",
+        "localized": "de la bebitte",
+        "proper": false
+      },
+      {
+        "original": "à l'insecte",
+        "localized": "à la bebitte",
+        "proper": false
+      },
+      {
+        "original": "à l’insecte",
+        "localized": "à la bebitte",
+        "proper": false
+      },
+      {
+        "original": "aucun insecte",
+        "localized": "aucune bebitte",
+        "proper": false
+      },
+      {
+        "original": "tout insecte",
+        "localized": "toute bebitte",
+        "proper": false
+      },
+      {
+        "original": "les insectes",
+        "localized": "les bebittes",
+        "proper": false
+      },
+      {
+        "original": "des insectes",
+        "localized": "des bebittes",
+        "proper": false
+      },
+      {
+        "original": "ces insectes",
+        "localized": "ces bebittes",
+        "proper": false
+      },
+      {
+        "original": "mes insectes",
+        "localized": "mes bebittes",
+        "proper": false
+      },
+      {
+        "original": "tes insectes",
+        "localized": "tes bebittes",
+        "proper": false
+      },
+      {
+        "original": "ses insectes",
+        "localized": "ses bebittes",
+        "proper": false
+      },
+      {
+        "original": "aux insectes",
+        "localized": "aux bebittes",
+        "proper": false
+      },
+      {
+        "original": "plusieurs insectes",
+        "localized": "plusieurs bebittes",
+        "proper": false
+      },
+      {
+        "original": "deux insectes",
+        "localized": "deux bebittes",
+        "proper": false
+      },
+      {
+        "original": "trois insectes",
+        "localized": "trois bebittes",
+        "proper": false
+      },
+      {
+        "original": "quelques insectes",
+        "localized": "quelques bebittes",
+        "proper": false
+      },
+      {
+        "original": "tous les insectes",
+        "localized": "toutes les bebittes",
+        "proper": false
+      }
+    ],
+    "note": "Préserver les appellations de monstres et d'objets ; vérifier les accords."
+  },
+  {
+    "original": "Écureuil rayé",
+    "localized": "Suisse",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "écureuils rayés",
+        "localized": "suisses",
+        "proper": false
+      },
+      {
+        "original": "un écureuil rayé",
+        "localized": "un suisse",
+        "proper": false
+      },
+      {
+        "original": "l'écureuil rayé",
+        "localized": "le suisse",
+        "proper": false
+      },
+      {
+        "original": "l’écureuil rayé",
+        "localized": "le suisse",
+        "proper": false
+      },
+      {
+        "original": "cet écureuil rayé",
+        "localized": "ce suisse",
+        "proper": false
+      },
+      {
+        "original": "mon écureuil rayé",
+        "localized": "mon suisse",
+        "proper": false
+      },
+      {
+        "original": "ton écureuil rayé",
+        "localized": "ton suisse",
+        "proper": false
+      },
+      {
+        "original": "son écureuil rayé",
+        "localized": "son suisse",
+        "proper": false
+      },
+      {
+        "original": "de l'écureuil rayé",
+        "localized": "du suisse",
+        "proper": false
+      },
+      {
+        "original": "de l’écureuil rayé",
+        "localized": "du suisse",
+        "proper": false
+      },
+      {
+        "original": "à l'écureuil rayé",
+        "localized": "au suisse",
+        "proper": false
+      },
+      {
+        "original": "à l’écureuil rayé",
+        "localized": "au suisse",
+        "proper": false
+      },
+      {
+        "original": "aucun écureuil rayé",
+        "localized": "aucun suisse",
+        "proper": false
+      },
+      {
+        "original": "tout écureuil rayé",
+        "localized": "tout suisse",
+        "proper": false
+      },
+      {
+        "original": "les écureuils rayés",
+        "localized": "les suisses",
+        "proper": false
+      },
+      {
+        "original": "des écureuils rayés",
+        "localized": "des suisses",
+        "proper": false
+      },
+      {
+        "original": "ces écureuils rayés",
+        "localized": "ces suisses",
+        "proper": false
+      },
+      {
+        "original": "mes écureuils rayés",
+        "localized": "mes suisses",
+        "proper": false
+      },
+      {
+        "original": "tes écureuils rayés",
+        "localized": "tes suisses",
+        "proper": false
+      },
+      {
+        "original": "ses écureuils rayés",
+        "localized": "ses suisses",
+        "proper": false
+      },
+      {
+        "original": "aux écureuils rayés",
+        "localized": "aux suisses",
+        "proper": false
+      },
+      {
+        "original": "plusieurs écureuils rayés",
+        "localized": "plusieurs suisses",
+        "proper": false
+      },
+      {
+        "original": "deux écureuils rayés",
+        "localized": "deux suisses",
+        "proper": false
+      },
+      {
+        "original": "trois écureuils rayés",
+        "localized": "trois suisses",
+        "proper": false
+      },
+      {
+        "original": "quelques écureuils rayés",
+        "localized": "quelques suisses",
+        "proper": false
+      },
+      {
+        "original": "tous les écureuils rayés",
+        "localized": "tous les suisses",
+        "proper": false
+      }
+    ],
+    "note": "Nom populaire du tamia ; vérifier le contexte."
+  },
+  {
+    "original": "Putois",
+    "localized": "Moufette",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "un putois",
+        "localized": "une moufette",
+        "proper": false
+      },
+      {
+        "original": "le putois",
+        "localized": "la moufette",
+        "proper": false
+      },
+      {
+        "original": "ce putois",
+        "localized": "cette moufette",
+        "proper": false
+      },
+      {
+        "original": "mon putois",
+        "localized": "ma moufette",
+        "proper": false
+      },
+      {
+        "original": "ton putois",
+        "localized": "ta moufette",
+        "proper": false
+      },
+      {
+        "original": "son putois",
+        "localized": "sa moufette",
+        "proper": false
+      },
+      {
+        "original": "du putois",
+        "localized": "de la moufette",
+        "proper": false
+      },
+      {
+        "original": "au putois",
+        "localized": "à la moufette",
+        "proper": false
+      },
+      {
+        "original": "aucun putois",
+        "localized": "aucune moufette",
+        "proper": false
+      },
+      {
+        "original": "tout putois",
+        "localized": "toute moufette",
+        "proper": false
+      },
+      {
+        "original": "les putois",
+        "localized": "les moufettes",
+        "proper": false
+      },
+      {
+        "original": "des putois",
+        "localized": "des moufettes",
+        "proper": false
+      },
+      {
+        "original": "ces putois",
+        "localized": "ces moufettes",
+        "proper": false
+      },
+      {
+        "original": "mes putois",
+        "localized": "mes moufettes",
+        "proper": false
+      },
+      {
+        "original": "tes putois",
+        "localized": "tes moufettes",
+        "proper": false
+      },
+      {
+        "original": "ses putois",
+        "localized": "ses moufettes",
+        "proper": false
+      },
+      {
+        "original": "aux putois",
+        "localized": "aux moufettes",
+        "proper": false
+      },
+      {
+        "original": "plusieurs putois",
+        "localized": "plusieurs moufettes",
+        "proper": false
+      },
+      {
+        "original": "deux putois",
+        "localized": "deux moufettes",
+        "proper": false
+      },
+      {
+        "original": "trois putois",
+        "localized": "trois moufettes",
+        "proper": false
+      },
+      {
+        "original": "quelques putois",
+        "localized": "quelques moufettes",
+        "proper": false
+      },
+      {
+        "original": "tous les putois",
+        "localized": "toutes les moufettes",
+        "proper": false
+      }
+    ],
+    "note": "Adaptation culturelle, pas une équivalence zoologique ; le pluriel nu est ambigu."
+  },
+  {
+    "original": "Cheval",
+    "localized": "Joual",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "chevaux",
+        "localized": "jouaux",
+        "proper": false
+      },
+      {
+        "original": "un cheval",
+        "localized": "un joual",
+        "proper": false
+      },
+      {
+        "original": "le cheval",
+        "localized": "le joual",
+        "proper": false
+      },
+      {
+        "original": "ce cheval",
+        "localized": "ce joual",
+        "proper": false
+      },
+      {
+        "original": "mon cheval",
+        "localized": "mon joual",
+        "proper": false
+      },
+      {
+        "original": "ton cheval",
+        "localized": "ton joual",
+        "proper": false
+      },
+      {
+        "original": "son cheval",
+        "localized": "son joual",
+        "proper": false
+      },
+      {
+        "original": "du cheval",
+        "localized": "du joual",
+        "proper": false
+      },
+      {
+        "original": "au cheval",
+        "localized": "au joual",
+        "proper": false
+      },
+      {
+        "original": "aucun cheval",
+        "localized": "aucun joual",
+        "proper": false
+      },
+      {
+        "original": "tout cheval",
+        "localized": "tout joual",
+        "proper": false
+      },
+      {
+        "original": "les chevaux",
+        "localized": "les jouaux",
+        "proper": false
+      },
+      {
+        "original": "des chevaux",
+        "localized": "des jouaux",
+        "proper": false
+      },
+      {
+        "original": "ces chevaux",
+        "localized": "ces jouaux",
+        "proper": false
+      },
+      {
+        "original": "mes chevaux",
+        "localized": "mes jouaux",
+        "proper": false
+      },
+      {
+        "original": "tes chevaux",
+        "localized": "tes jouaux",
+        "proper": false
+      },
+      {
+        "original": "ses chevaux",
+        "localized": "ses jouaux",
+        "proper": false
+      },
+      {
+        "original": "aux chevaux",
+        "localized": "aux jouaux",
+        "proper": false
+      },
+      {
+        "original": "plusieurs chevaux",
+        "localized": "plusieurs jouaux",
+        "proper": false
+      },
+      {
+        "original": "deux chevaux",
+        "localized": "deux jouaux",
+        "proper": false
+      },
+      {
+        "original": "trois chevaux",
+        "localized": "trois jouaux",
+        "proper": false
+      },
+      {
+        "original": "quelques chevaux",
+        "localized": "quelques jouaux",
+        "proper": false
+      },
+      {
+        "original": "tous les chevaux",
+        "localized": "tous les jouaux",
+        "proper": false
+      }
+    ],
+    "note": "Registre populaire ; vérifier le contexte et le pluriel retenu."
+  },
+  {
+    "original": "Gamin",
+    "localized": "Ti-Cul",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "gamins",
+        "localized": "ti-culs",
+        "proper": false
+      },
+      {
+        "original": "gamine",
+        "localized": "ti-cul",
+        "proper": false
+      },
+      {
+        "original": "gamines",
+        "localized": "ti-culs",
+        "proper": false
+      },
+      {
+        "original": "une gamine",
+        "localized": "un ti-cul",
+        "proper": false
+      },
+      {
+        "original": "des gamines",
+        "localized": "des ti-culs",
+        "proper": false
+      },
+      {
+        "original": "un gamin",
+        "localized": "un ti-cul",
+        "proper": false
+      },
+      {
+        "original": "le gamin",
+        "localized": "le ti-cul",
+        "proper": false
+      },
+      {
+        "original": "ce gamin",
+        "localized": "ce ti-cul",
+        "proper": false
+      },
+      {
+        "original": "mon gamin",
+        "localized": "mon ti-cul",
+        "proper": false
+      },
+      {
+        "original": "ton gamin",
+        "localized": "ton ti-cul",
+        "proper": false
+      },
+      {
+        "original": "son gamin",
+        "localized": "son ti-cul",
+        "proper": false
+      },
+      {
+        "original": "du gamin",
+        "localized": "du ti-cul",
+        "proper": false
+      },
+      {
+        "original": "au gamin",
+        "localized": "au ti-cul",
+        "proper": false
+      },
+      {
+        "original": "aucun gamin",
+        "localized": "aucun ti-cul",
+        "proper": false
+      },
+      {
+        "original": "tout gamin",
+        "localized": "tout ti-cul",
+        "proper": false
+      },
+      {
+        "original": "les gamins",
+        "localized": "les ti-culs",
+        "proper": false
+      },
+      {
+        "original": "des gamins",
+        "localized": "des ti-culs",
+        "proper": false
+      },
+      {
+        "original": "ces gamins",
+        "localized": "ces ti-culs",
+        "proper": false
+      },
+      {
+        "original": "mes gamins",
+        "localized": "mes ti-culs",
+        "proper": false
+      },
+      {
+        "original": "tes gamins",
+        "localized": "tes ti-culs",
+        "proper": false
+      },
+      {
+        "original": "ses gamins",
+        "localized": "ses ti-culs",
+        "proper": false
+      },
+      {
+        "original": "aux gamins",
+        "localized": "aux ti-culs",
+        "proper": false
+      },
+      {
+        "original": "plusieurs gamins",
+        "localized": "plusieurs ti-culs",
+        "proper": false
+      },
+      {
+        "original": "deux gamins",
+        "localized": "deux ti-culs",
+        "proper": false
+      },
+      {
+        "original": "trois gamins",
+        "localized": "trois ti-culs",
+        "proper": false
+      },
+      {
+        "original": "quelques gamins",
+        "localized": "quelques ti-culs",
+        "proper": false
+      },
+      {
+        "original": "tous les gamins",
+        "localized": "tous les ti-culs",
+        "proper": false
+      }
+    ],
+    "note": "Registre familier, parfois péjoratif."
+  },
+  {
+    "original": "Garçon",
+    "localized": "Gars",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "garçons",
+        "localized": "gars",
+        "proper": false
+      },
+      {
+        "original": "un garçon",
+        "localized": "un gars",
+        "proper": false
+      },
+      {
+        "original": "le garçon",
+        "localized": "le gars",
+        "proper": false
+      },
+      {
+        "original": "ce garçon",
+        "localized": "ce gars",
+        "proper": false
+      },
+      {
+        "original": "mon garçon",
+        "localized": "mon gars",
+        "proper": false
+      },
+      {
+        "original": "ton garçon",
+        "localized": "ton gars",
+        "proper": false
+      },
+      {
+        "original": "son garçon",
+        "localized": "son gars",
+        "proper": false
+      },
+      {
+        "original": "du garçon",
+        "localized": "du gars",
+        "proper": false
+      },
+      {
+        "original": "au garçon",
+        "localized": "au gars",
+        "proper": false
+      },
+      {
+        "original": "aucun garçon",
+        "localized": "aucun gars",
+        "proper": false
+      },
+      {
+        "original": "tout garçon",
+        "localized": "tout gars",
+        "proper": false
+      },
+      {
+        "original": "les garçons",
+        "localized": "les gars",
+        "proper": false
+      },
+      {
+        "original": "des garçons",
+        "localized": "des gars",
+        "proper": false
+      },
+      {
+        "original": "ces garçons",
+        "localized": "ces gars",
+        "proper": false
+      },
+      {
+        "original": "mes garçons",
+        "localized": "mes gars",
+        "proper": false
+      },
+      {
+        "original": "tes garçons",
+        "localized": "tes gars",
+        "proper": false
+      },
+      {
+        "original": "ses garçons",
+        "localized": "ses gars",
+        "proper": false
+      },
+      {
+        "original": "aux garçons",
+        "localized": "aux gars",
+        "proper": false
+      },
+      {
+        "original": "plusieurs garçons",
+        "localized": "plusieurs gars",
+        "proper": false
+      },
+      {
+        "original": "deux garçons",
+        "localized": "deux gars",
+        "proper": false
+      },
+      {
+        "original": "trois garçons",
+        "localized": "trois gars",
+        "proper": false
+      },
+      {
+        "original": "quelques garçons",
+        "localized": "quelques gars",
+        "proper": false
+      },
+      {
+        "original": "tous les garçons",
+        "localized": "tous les gars",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier le registre, l'âge et les emplois comme serveur."
+  },
+  {
+    "original": "Fillette",
+    "localized": "Petite fille",
+    "automatic": true,
+    "proper": false,
+    "terms": [
+      {
+        "original": "fillettes",
+        "localized": "petites filles",
+        "proper": false
+      },
+      {
+        "original": "une fillette",
+        "localized": "une petite fille",
+        "proper": false
+      },
+      {
+        "original": "la fillette",
+        "localized": "la petite fille",
+        "proper": false
+      },
+      {
+        "original": "cette fillette",
+        "localized": "cette petite fille",
+        "proper": false
+      },
+      {
+        "original": "ma fillette",
+        "localized": "ma petite fille",
+        "proper": false
+      },
+      {
+        "original": "ta fillette",
+        "localized": "ta petite fille",
+        "proper": false
+      },
+      {
+        "original": "sa fillette",
+        "localized": "sa petite fille",
+        "proper": false
+      },
+      {
+        "original": "de la fillette",
+        "localized": "de la petite fille",
+        "proper": false
+      },
+      {
+        "original": "à la fillette",
+        "localized": "à la petite fille",
+        "proper": false
+      },
+      {
+        "original": "aucune fillette",
+        "localized": "aucune petite fille",
+        "proper": false
+      },
+      {
+        "original": "toute fillette",
+        "localized": "toute petite fille",
+        "proper": false
+      },
+      {
+        "original": "les fillettes",
+        "localized": "les petites filles",
+        "proper": false
+      },
+      {
+        "original": "des fillettes",
+        "localized": "des petites filles",
+        "proper": false
+      },
+      {
+        "original": "ces fillettes",
+        "localized": "ces petites filles",
+        "proper": false
+      },
+      {
+        "original": "mes fillettes",
+        "localized": "mes petites filles",
+        "proper": false
+      },
+      {
+        "original": "tes fillettes",
+        "localized": "tes petites filles",
+        "proper": false
+      },
+      {
+        "original": "ses fillettes",
+        "localized": "ses petites filles",
+        "proper": false
+      },
+      {
+        "original": "aux fillettes",
+        "localized": "aux petites filles",
+        "proper": false
+      },
+      {
+        "original": "plusieurs fillettes",
+        "localized": "plusieurs petites filles",
+        "proper": false
+      },
+      {
+        "original": "deux fillettes",
+        "localized": "deux petites filles",
+        "proper": false
+      },
+      {
+        "original": "trois fillettes",
+        "localized": "trois petites filles",
+        "proper": false
+      },
+      {
+        "original": "quelques fillettes",
+        "localized": "quelques petites filles",
+        "proper": false
+      },
+      {
+        "original": "toutes les fillettes",
+        "localized": "toutes les petites filles",
+        "proper": false
+      }
+    ],
+    "note": "Sens et genre conservés ; surveiller la largeur."
+  },
+  {
+    "original": "Camarade",
+    "localized": "Chum",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "camarades",
+        "localized": "chums",
+        "proper": false
+      },
+      {
+        "original": "une camarade",
+        "localized": "une chum",
+        "proper": false
+      },
+      {
+        "original": "la camarade",
+        "localized": "la chum",
+        "proper": false
+      },
+      {
+        "original": "cette camarade",
+        "localized": "cette chum",
+        "proper": false
+      },
+      {
+        "original": "ma camarade",
+        "localized": "ma chum",
+        "proper": false
+      },
+      {
+        "original": "ta camarade",
+        "localized": "ta chum",
+        "proper": false
+      },
+      {
+        "original": "sa camarade",
+        "localized": "sa chum",
+        "proper": false
+      },
+      {
+        "original": "un camarade",
+        "localized": "un chum",
+        "proper": false
+      },
+      {
+        "original": "le camarade",
+        "localized": "le chum",
+        "proper": false
+      },
+      {
+        "original": "ce camarade",
+        "localized": "ce chum",
+        "proper": false
+      },
+      {
+        "original": "mon camarade",
+        "localized": "mon chum",
+        "proper": false
+      },
+      {
+        "original": "ton camarade",
+        "localized": "ton chum",
+        "proper": false
+      },
+      {
+        "original": "son camarade",
+        "localized": "son chum",
+        "proper": false
+      },
+      {
+        "original": "du camarade",
+        "localized": "du chum",
+        "proper": false
+      },
+      {
+        "original": "au camarade",
+        "localized": "au chum",
+        "proper": false
+      },
+      {
+        "original": "aucun camarade",
+        "localized": "aucun chum",
+        "proper": false
+      },
+      {
+        "original": "tout camarade",
+        "localized": "tout chum",
+        "proper": false
+      },
+      {
+        "original": "les camarades",
+        "localized": "les chums",
+        "proper": false
+      },
+      {
+        "original": "des camarades",
+        "localized": "des chums",
+        "proper": false
+      },
+      {
+        "original": "ces camarades",
+        "localized": "ces chums",
+        "proper": false
+      },
+      {
+        "original": "mes camarades",
+        "localized": "mes chums",
+        "proper": false
+      },
+      {
+        "original": "tes camarades",
+        "localized": "tes chums",
+        "proper": false
+      },
+      {
+        "original": "ses camarades",
+        "localized": "ses chums",
+        "proper": false
+      },
+      {
+        "original": "aux camarades",
+        "localized": "aux chums",
+        "proper": false
+      },
+      {
+        "original": "plusieurs camarades",
+        "localized": "plusieurs chums",
+        "proper": false
+      },
+      {
+        "original": "deux camarades",
+        "localized": "deux chums",
+        "proper": false
+      },
+      {
+        "original": "trois camarades",
+        "localized": "trois chums",
+        "proper": false
+      },
+      {
+        "original": "quelques camarades",
+        "localized": "quelques chums",
+        "proper": false
+      },
+      {
+        "original": "tous les camarades",
+        "localized": "tous les chums",
+        "proper": false
+      }
+    ],
+    "note": "Relation amicale ou amoureuse selon le contexte."
+  },
+  {
+    "original": "Travail",
+    "localized": "Ouvrage",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "travaux",
+        "localized": "ouvrages",
+        "proper": false
+      },
+      {
+        "original": "un travail",
+        "localized": "un ouvrage",
+        "proper": false
+      },
+      {
+        "original": "le travail",
+        "localized": "l'ouvrage",
+        "proper": false
+      },
+      {
+        "original": "ce travail",
+        "localized": "cet ouvrage",
+        "proper": false
+      },
+      {
+        "original": "mon travail",
+        "localized": "mon ouvrage",
+        "proper": false
+      },
+      {
+        "original": "ton travail",
+        "localized": "ton ouvrage",
+        "proper": false
+      },
+      {
+        "original": "son travail",
+        "localized": "son ouvrage",
+        "proper": false
+      },
+      {
+        "original": "du travail",
+        "localized": "de l'ouvrage",
+        "proper": false
+      },
+      {
+        "original": "au travail",
+        "localized": "à l'ouvrage",
+        "proper": false
+      },
+      {
+        "original": "aucun travail",
+        "localized": "aucun ouvrage",
+        "proper": false
+      },
+      {
+        "original": "tout travail",
+        "localized": "tout ouvrage",
+        "proper": false
+      },
+      {
+        "original": "les travaux",
+        "localized": "les ouvrages",
+        "proper": false
+      },
+      {
+        "original": "des travaux",
+        "localized": "des ouvrages",
+        "proper": false
+      },
+      {
+        "original": "ces travaux",
+        "localized": "ces ouvrages",
+        "proper": false
+      },
+      {
+        "original": "mes travaux",
+        "localized": "mes ouvrages",
+        "proper": false
+      },
+      {
+        "original": "tes travaux",
+        "localized": "tes ouvrages",
+        "proper": false
+      },
+      {
+        "original": "ses travaux",
+        "localized": "ses ouvrages",
+        "proper": false
+      },
+      {
+        "original": "aux travaux",
+        "localized": "aux ouvrages",
+        "proper": false
+      },
+      {
+        "original": "plusieurs travaux",
+        "localized": "plusieurs ouvrages",
+        "proper": false
+      },
+      {
+        "original": "deux travaux",
+        "localized": "deux ouvrages",
+        "proper": false
+      },
+      {
+        "original": "trois travaux",
+        "localized": "trois ouvrages",
+        "proper": false
+      },
+      {
+        "original": "quelques travaux",
+        "localized": "quelques ouvrages",
+        "proper": false
+      },
+      {
+        "original": "tous les travaux",
+        "localized": "tous les ouvrages",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier s'il s'agit d'un emploi, d'une tâche, d'un effort ou d'un chantier."
+  },
+  {
+    "original": "Discuter",
+    "localized": "Jaser",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "je discute",
+        "localized": "je jase",
+        "proper": false
+      },
+      {
+        "original": "tu discutes",
+        "localized": "tu jases",
+        "proper": false
+      },
+      {
+        "original": "il discute",
+        "localized": "il jase",
+        "proper": false
+      },
+      {
+        "original": "elle discute",
+        "localized": "elle jase",
+        "proper": false
+      },
+      {
+        "original": "on discute",
+        "localized": "on jase",
+        "proper": false
+      },
+      {
+        "original": "nous discutons",
+        "localized": "nous jasons",
+        "proper": false
+      },
+      {
+        "original": "vous discutez",
+        "localized": "vous jasez",
+        "proper": false
+      },
+      {
+        "original": "ils discutent",
+        "localized": "ils jasent",
+        "proper": false
+      },
+      {
+        "original": "elles discutent",
+        "localized": "elles jasent",
+        "proper": false
+      },
+      {
+        "original": "discutons",
+        "localized": "jasons",
+        "proper": false
+      },
+      {
+        "original": "discutez",
+        "localized": "jasez",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier si le sens est converser, débattre ou contester."
+  },
+  {
+    "original": "Se disputer",
+    "localized": "Se chicaner",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "je me dispute",
+        "localized": "je me chicane",
+        "proper": false
+      },
+      {
+        "original": "tu te disputes",
+        "localized": "tu te chicanes",
+        "proper": false
+      },
+      {
+        "original": "il se dispute",
+        "localized": "il se chicane",
+        "proper": false
+      },
+      {
+        "original": "elle se dispute",
+        "localized": "elle se chicane",
+        "proper": false
+      },
+      {
+        "original": "on se dispute",
+        "localized": "on se chicane",
+        "proper": false
+      },
+      {
+        "original": "nous nous disputons",
+        "localized": "nous nous chicanons",
+        "proper": false
+      },
+      {
+        "original": "vous vous disputez",
+        "localized": "vous vous chicanez",
+        "proper": false
+      },
+      {
+        "original": "ils se disputent",
+        "localized": "ils se chicanent",
+        "proper": false
+      },
+      {
+        "original": "elles se disputent",
+        "localized": "elles se chicanent",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier si le sens est se quereller ou se disputer un objet."
+  },
+  {
+    "original": "Gronder",
+    "localized": "Chicaner",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "je gronde",
+        "localized": "je chicane",
+        "proper": false
+      },
+      {
+        "original": "tu grondes",
+        "localized": "tu chicanes",
+        "proper": false
+      },
+      {
+        "original": "il gronde",
+        "localized": "il chicane",
+        "proper": false
+      },
+      {
+        "original": "elle gronde",
+        "localized": "elle chicane",
+        "proper": false
+      },
+      {
+        "original": "on gronde",
+        "localized": "on chicane",
+        "proper": false
+      },
+      {
+        "original": "nous grondons",
+        "localized": "nous chicanons",
+        "proper": false
+      },
+      {
+        "original": "vous grondez",
+        "localized": "vous chicanez",
+        "proper": false
+      },
+      {
+        "original": "ils grondent",
+        "localized": "ils chicanent",
+        "proper": false
+      },
+      {
+        "original": "elles grondent",
+        "localized": "elles chicanent",
+        "proper": false
+      }
+    ],
+    "note": "Vérifier si le sens est réprimander, tonner ou grogner."
+  },
+  {
+    "original": "S'amuser",
+    "localized": "Avoir du fun",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "je m'amuse",
+        "localized": "j'ai du fun",
+        "proper": false
+      },
+      {
+        "original": "je m’amuse",
+        "localized": "j'ai du fun",
+        "proper": false
+      },
+      {
+        "original": "tu t'amuses",
+        "localized": "tu as du fun",
+        "proper": false
+      },
+      {
+        "original": "tu t’amuses",
+        "localized": "tu as du fun",
+        "proper": false
+      },
+      {
+        "original": "il s'amuse",
+        "localized": "il a du fun",
+        "proper": false
+      },
+      {
+        "original": "il s’amuse",
+        "localized": "il a du fun",
+        "proper": false
+      },
+      {
+        "original": "elle s'amuse",
+        "localized": "elle a du fun",
+        "proper": false
+      },
+      {
+        "original": "elle s’amuse",
+        "localized": "elle a du fun",
+        "proper": false
+      },
+      {
+        "original": "on s'amuse",
+        "localized": "on a du fun",
+        "proper": false
+      },
+      {
+        "original": "on s’amuse",
+        "localized": "on a du fun",
+        "proper": false
+      },
+      {
+        "original": "nous nous amusons",
+        "localized": "nous avons du fun",
+        "proper": false
+      },
+      {
+        "original": "vous vous amusez",
+        "localized": "vous avez du fun",
+        "proper": false
+      },
+      {
+        "original": "ils s'amusent",
+        "localized": "ils ont du fun",
+        "proper": false
+      },
+      {
+        "original": "ils s’amusent",
+        "localized": "ils ont du fun",
+        "proper": false
+      },
+      {
+        "original": "elles s'amusent",
+        "localized": "elles ont du fun",
+        "proper": false
+      },
+      {
+        "original": "elles s’amusent",
+        "localized": "elles ont du fun",
+        "proper": false
+      },
+      {
+        "original": "amuse-toi",
+        "localized": "aie du fun",
+        "proper": false
+      },
+      {
+        "original": "amusez-vous",
+        "localized": "ayez du fun",
+        "proper": false
+      }
+    ],
+    "note": "Registre familier ; vérifier le sens et la conjugaison."
+  },
+  {
+    "original": "Fatigué",
+    "localized": "Brûlé",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "fatiguée",
+        "localized": "brûlée",
+        "proper": false
+      },
+      {
+        "original": "fatigués",
+        "localized": "brûlés",
+        "proper": false
+      },
+      {
+        "original": "fatiguées",
+        "localized": "brûlées",
+        "proper": false
+      }
+    ],
+    "note": "Brûlé peut suggérer un épuisement plus intense ; vérifier le contexte."
+  },
+  {
+    "original": "Stupide",
+    "localized": "Épais",
+    "automatic": false,
+    "proper": false,
+    "terms": [
+      {
+        "original": "stupides",
+        "localized": "épais",
+        "proper": false
+      },
+      {
+        "original": "une personne stupide",
+        "localized": "une personne épaisse",
+        "proper": false
+      },
+      {
+        "original": "des personnes stupides",
+        "localized": "des personnes épaisses",
+        "proper": false
+      },
+      {
+        "original": "elle est stupide",
+        "localized": "elle est épaisse",
+        "proper": false
+      },
+      {
+        "original": "elles sont stupides",
+        "localized": "elles sont épaisses",
+        "proper": false
+      },
+      {
+        "original": "il est stupide",
+        "localized": "il est épais",
+        "proper": false
+      },
+      {
+        "original": "ils sont stupides",
+        "localized": "ils sont épais",
+        "proper": false
+      }
+    ],
+    "note": "Insulte familière ; vérifier le ton et le genre."
+  }
+]
