@@ -2,7 +2,17 @@
   "zel_00.bmg": {
     "sha256": "6ade84db0a1f25a69e2700655d0db025bbfa03756debd081a45019c670cf9120",
     "messages": {
-      "1402": "St-Lin"
+      "1402": "St-Lin",
+      "134": "{1a05000001}T'as obtenu un {1a06ff000001}gros cœur{1a06ff000000}!{1a05000002}\n{1a07000007000a}Ta vie augmente d'{1a06ff000001}un{1a06ff000000} cœur.\nTu retrouves {1a06ff000001}toutes tes forces{1a06ff000000}!",
+      "1150": "MAUDITE HERBE À POUX,\n{1a07ff00010052}allergie du Crépuscule{1a07000004005a}"
+    }
+  },
+  "zel_08.bmg": {
+    "sha256": "80498eaaec8fc8fdc7dedfb73f535324c66a0708d255372db63e5bc08ddda8fa",
+    "messages": {
+      "941": "Va pas par là!\nY'a un mur tout noir.\nImpossible de passer au travers!",
+      "942": "J'voulais livrer le courrier,\nmais j'ai pas pu passer.\nJ'suis ben mal pris...",
+      "943": "J'suis le facteur sans peur!\nOn me connaît surtout sous\nle nom de... {1a07000007002d}{1a06ff000002}le Facteur{1a06ff000000}.\n\nJ'viens pas du coin, mais j'ai\ntrouvé de l'ouvrage icitte :\nj'cours vite en maudit!"
     }
   }
 }

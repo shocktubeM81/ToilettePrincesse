@@ -1,5 +1,7 @@
 # ToilettePrincesse
 
+Correctifs et procédure du prochain essai : [v0.1.0-alpha.2](docs/alpha-2.md).
+
 Un projet de localisation en français québécois de Twilight Princess pour Dusklight. La même maudite belle aventure, mais avec du monde qui jase comme chez nous.
 
 ## État du projet

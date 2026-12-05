@@ -91,7 +91,14 @@
     "english": "Diababa",
     "original": "Dionéa",
     "localized": "Maudite Herbe à poux",
-    "automatic": true
+    "automatic": true,
+    "terms": [
+      {
+        "original": "Dionea",
+        "localized": "Maudite Herbe à poux",
+        "proper": true
+      }
+    ]
   },
   {
     "english": "Stallord",
