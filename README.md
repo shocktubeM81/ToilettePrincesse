@@ -240,3 +240,7 @@ Les rapports du glossaire signalent les lignes dont le nombre de caractères vis
 avec les textes avant/après et leurs retours à la ligne. Il s’agit d’un indicateur conservateur,
 pas d’une mesure en pixels : la police, les icônes, les textes dynamiques et le type de boîte
 peuvent modifier la largeur réelle. La validation dans Dusklight reste nécessaire.
+
+## Contribuer
+
+Les corrections de texte, essais en jeu et améliorations des outils sont les bienvenus. Consulte [CONTRIBUTING.md](CONTRIBUTING.md) pour travailler à partir de `dev`, préparer une pull request et lancer les tests. La [configuration GitHub](docs/github-configuration.md) décrit la protection prévue pour `main` et son activation.
